@@ -295,6 +295,7 @@
       "manchetes": [
         {
           "de": "f2",
+          "ate": "f2:Você",
           "texto": "SOZINHA *EM PLENO VOO*"
         }
       ],
@@ -357,7 +358,7 @@
           "de": "f3",
           "ate": "f3:fim+0.2",
           "tipo": "radio",
-          "titulo": "ALTO-FALANTE · CABINE",
+          "titulo": "CABINE",
           "quem": "breno"
         }
       ],
@@ -514,9 +515,9 @@
           "quem": "sofia",
           "faz": "estender_mao",
           "para": [
-            -1.1,
-            0.8,
-            1.2
+            0.05,
+            0.85,
+            1.05
           ],
           "de": "f6:atender"
         },
@@ -529,24 +530,24 @@
       "planos": [
         {
           "de": "f6",
-          "tipo": "medio",
-          "alvo": "sofia",
-          "camera": [
-            0.3,
-            1.2,
-            2.3
-          ],
-          "movimento": "travelling",
-          "intensidade": 0.2
-        },
-        {
-          "de": "f7",
           "tipo": "close",
           "alvo": "sofia",
           "camera": [
             0.18,
             1.3,
             1.45
+          ],
+          "movimento": "travelling",
+          "intensidade": 0.2
+        },
+        {
+          "de": "f7",
+          "tipo": "medio",
+          "alvo": "sofia",
+          "camera": [
+            0.25,
+            1.45,
+            2.4
           ],
           "movimento": "zoom_rapido",
           "intensidade": 0.2
@@ -963,7 +964,7 @@
           "titulo": "CELULAR DO 30C",
           "mensagens": [
             {
-              "de": "f17",
+              "de": "Você",
               "texto": "Eu tô no avião. Sozinha.",
               "eu": true
             }
@@ -976,11 +977,11 @@
           "titulo": "CELULAR DO 30C",
           "mensagens": [
             {
-              "de": "f18",
+              "de": "Comandante Rui",
               "texto": "Aqui é o comandante Rui. Fiquei em terra."
             },
             {
-              "de": "f19",
+              "de": "Comandante Rui",
               "texto": "Quem está pilotando é o copiloto BRENO."
             }
           ]
