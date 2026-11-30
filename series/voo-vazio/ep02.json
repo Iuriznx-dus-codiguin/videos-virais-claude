@@ -514,9 +514,9 @@
           "quem": "sofia",
           "faz": "estender_mao",
           "para": [
-            -1.16,
-            0.5,
-            1.1
+            -1.1,
+            0.8,
+            1.2
           ],
           "de": "f6:atender"
         },
@@ -532,9 +532,9 @@
           "tipo": "medio",
           "alvo": "sofia",
           "camera": [
-            0.25,
-            1.45,
-            2.4
+            0.3,
+            1.2,
+            2.3
           ],
           "movimento": "travelling",
           "intensidade": 0.2

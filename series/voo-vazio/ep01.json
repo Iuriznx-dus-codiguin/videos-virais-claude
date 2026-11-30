@@ -185,8 +185,8 @@
           "largura": 0.7,
           "intensidade": 0.3,
           "cor": "#FFF2C4",
-          "aparece": "f1:pleno",
-          "some": "f1:sumido"
+          "aparece": "f1:todo",
+          "some": "f1:fim"
         }
       ],
       "manchetes": [
@@ -213,6 +213,22 @@
           ],
           "movimento": "aproximar",
           "intensidade": 0.25
+        },
+        {
+          "de": "f1:todo",
+          "tipo": "geral",
+          "alvo": [
+            0.0,
+            0.6,
+            6.0
+          ],
+          "camera": [
+            0.2,
+            1.55,
+            -5.5
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.2
         }
       ],
       "efeitos": [
@@ -277,6 +293,18 @@
           "movimento": "travelling",
           "intensidade": 0.2,
           "transicao": "zoom"
+        },
+        {
+          "de": "f2:Você",
+          "tipo": "close",
+          "alvo": "sofia",
+          "camera": [
+            0.18,
+            1.3,
+            1.45
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.15
         }
       ]
     },
@@ -570,7 +598,7 @@
           "de": "f15",
           "ate": "f15:fim+0.2",
           "tipo": "radio",
-          "titulo": "ALTO-FALANTE · CABINE",
+          "titulo": "CABINE",
           "quem": "breno"
         }
       ],
@@ -787,7 +815,7 @@
           "de": "f20",
           "ate": "f20:fim+0.1",
           "tipo": "radio",
-          "titulo": "ALTO-FALANTE · CABINE",
+          "titulo": "CABINE",
           "quem": "breno"
         }
       ],
