@@ -1,0 +1,1274 @@
+{
+  "serie": "voo-vazio",
+  "parte": 2,
+  "titulo": "Os celulares",
+  "musica": "misterio",
+  "falas": [
+    {
+      "id": "f1",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Se todos os celulares de um avião vazio tocarem juntos, não atenda NENHUM.",
+      "tom": "tenso"
+    },
+    {
+      "id": "f2",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Meia-noite e vinte. Você acordou sozinha num avião em pleno voo.",
+      "tom": "serio"
+    },
+    {
+      "id": "f3",
+      "quem": "breno",
+      "off": true,
+      "texto": "Passageira do trinta e um C. Estou esperando.",
+      "tom": "interfone"
+    },
+    {
+      "id": "f4",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Você não aperta. Dez segundos de silêncio."
+    },
+    {
+      "id": "f5",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Aí, os cento e quarenta e cinco celulares tocam ao mesmo TEMPO.",
+      "tom": "tenso"
+    },
+    {
+      "id": "f6",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Seu primeiro instinto é atender o do banco da frente."
+    },
+    {
+      "id": "f7",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Não. Regra dois do bilhete: não atenda nenhum celular.",
+      "tom": "serio"
+    },
+    {
+      "id": "f8",
+      "quem": "narradora",
+      "off": true,
+      "texto": "A boa notícia: são os donos, ligando lá de baixo."
+    },
+    {
+      "id": "f9",
+      "quem": "narradora",
+      "off": true,
+      "texto": "A má notícia é o que um deles escreveu.",
+      "tom": "tenso"
+    },
+    {
+      "id": "f10",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Se alguém achar este celular: o avião foi ROUBADO.",
+      "tom": "tenso"
+    },
+    {
+      "id": "f11",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Às onze e quarenta, tocou um alarme de incêndio."
+    },
+    {
+      "id": "f12",
+      "quem": "narradora",
+      "off": true,
+      "texto": "O avião desceu numa pista na floresta e todo mundo correu."
+    },
+    {
+      "id": "f13",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Aí ele decolou de novo. VAZIO.",
+      "tom": "tenso"
+    },
+    {
+      "id": "f14",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Todo mundo desceu. Menos VOCÊ.",
+      "tom": "serio"
+    },
+    {
+      "id": "f15",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Você estava no banheiro do fundo, de fone. Não ouviu NADA."
+    },
+    {
+      "id": "f16",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Você responde ali mesmo, pelo wi-fi do avião."
+    },
+    {
+      "id": "f17",
+      "quem": "sofia",
+      "texto": "Eu tô no avião. Sozinha.",
+      "tom": "nervoso"
+    },
+    {
+      "id": "f18",
+      "quem": "rui",
+      "off": true,
+      "texto": "Aqui é o comandante Rui. Eu fiquei em terra.",
+      "tom": "interfone"
+    },
+    {
+      "id": "f19",
+      "quem": "rui",
+      "off": true,
+      "texto": "Quem está pilotando é o copiloto BRENO.",
+      "tom": "interfone"
+    },
+    {
+      "id": "f20",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Pelo menos agora você sabe quem é. E ele não sai da cabine.",
+      "tom": "aliviado"
+    },
+    {
+      "id": "f21",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Só que aí você ouve passos no corredor.",
+      "tom": "tenso"
+    },
+    {
+      "id": "f22",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Uma lanterna, conferindo banco por banco.",
+      "tom": "tenso"
+    },
+    {
+      "id": "f23",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Se o Breno está pilotando...",
+      "tom": "serio"
+    },
+    {
+      "id": "f24",
+      "quem": "narradora",
+      "off": true,
+      "texto": "quem está andando no CORREDOR?",
+      "tom": "tenso"
+    }
+  ],
+  "cenas": [
+    {
+      "id": "gancho",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "inicio",
+      "filtro": "frio",
+      "personagens": {
+        "sofia": {
+          "em": [
+            -0.62,
+            0.15
+          ],
+          "olhando": [
+            -0.62,
+            1.0,
+            6.0
+          ],
+          "expressao": "nervoso",
+          "escala": 0.55,
+          "pose": "sentado_banco"
+        }
+      },
+      "manchetes": [
+        {
+          "de": "inicio",
+          "ate": "f2",
+          "texto": "NÃO ATENDA *NENHUM*"
+        }
+      ],
+      "planos": [
+        {
+          "de": "inicio",
+          "tipo": "geral",
+          "alvo": [
+            -0.3,
+            0.6,
+            0.6
+          ],
+          "camera": [
+            0.0,
+            1.95,
+            5.2
+          ],
+          "movimento": "arco",
+          "intensidade": 0.25
+        }
+      ],
+      "efeitos": [
+        {
+          "de": "f1:NENHUM",
+          "ate": "f1:NENHUM+0.6",
+          "efeito": "linhas"
+        }
+      ],
+      "sons": [
+        {
+          "de": "inicio",
+          "som": "turbulencia",
+          "volume": 0.15
+        },
+        {
+          "de": "f1:juntos",
+          "som": "bip",
+          "volume": 0.3
+        },
+        {
+          "de": "f1:NENHUM",
+          "som": "impacto",
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "contexto",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f2",
+      "filtro": "frio",
+      "personagens": {
+        "sofia": {
+          "em": [
+            -0.62,
+            0.15
+          ],
+          "olhando": [
+            -0.62,
+            1.0,
+            6.0
+          ],
+          "expressao": "medo",
+          "escala": 0.55,
+          "pose": "sentado_banco"
+        }
+      },
+      "objetos": [
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            0.25,
+            1.7,
+            12.2
+          ],
+          "em": [
+            0.0,
+            10.4
+          ],
+          "alt": 0.2,
+          "largura": 0.7,
+          "intensidade": 0.3,
+          "cor": "#FFF2C4",
+          "aparece": "f2+0.4",
+          "some": "f2:Você"
+        }
+      ],
+      "relogio": {
+        "de": "f2",
+        "hora": "00:20"
+      },
+      "rotulos": [
+        {
+          "alvo": "sofia",
+          "texto": "VOCÊ · SOFIA, 16",
+          "de": "f2:Você+0.2",
+          "ate": "f2:fim+0.3"
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f2",
+          "texto": "SOZINHA *EM PLENO VOO*"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f2",
+          "tipo": "geral",
+          "alvo": [
+            0.0,
+            0.6,
+            6.0
+          ],
+          "camera": [
+            0.2,
+            1.55,
+            -5.5
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.2,
+          "transicao": "zoom"
+        },
+        {
+          "de": "f2:Você",
+          "tipo": "close",
+          "alvo": "sofia",
+          "camera": [
+            0.18,
+            1.3,
+            1.45
+          ],
+          "movimento": "travelling",
+          "intensidade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "toque",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f3",
+      "filtro": "frio",
+      "personagens": {
+        "sofia": {
+          "em": [
+            -0.62,
+            0.15
+          ],
+          "olhando": [
+            -0.62,
+            1.0,
+            6.0
+          ],
+          "expressao": "medo",
+          "escala": 0.55,
+          "pose": "sentado_banco"
+        }
+      },
+      "insercoes": [
+        {
+          "de": "f3",
+          "ate": "f3:fim+0.2",
+          "tipo": "radio",
+          "titulo": "ALTO-FALANTE · CABINE",
+          "quem": "breno"
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f3",
+          "ate": "f4",
+          "texto": "\"PASSAGEIRA DO *31C*\""
+        },
+        {
+          "de": "f4",
+          "ate": "f5",
+          "texto": "VOCÊ *NÃO APERTA*"
+        },
+        {
+          "de": "f5",
+          "texto": "145 CELULARES *TOCANDO*"
+        }
+      ],
+      "acoes": [
+        {
+          "quem": "sofia",
+          "faz": "medo",
+          "de": "f4"
+        },
+        {
+          "quem": "sofia",
+          "faz": "susto",
+          "de": "f5:TEMPO"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f3",
+          "tipo": "medio",
+          "alvo": "sofia",
+          "camera": [
+            0.25,
+            1.45,
+            2.4
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.15
+        },
+        {
+          "de": "f4",
+          "tipo": "close",
+          "alvo": "sofia",
+          "camera": [
+            0.18,
+            1.3,
+            1.45
+          ],
+          "movimento": "fixo"
+        },
+        {
+          "de": "f5",
+          "tipo": "geral",
+          "alvo": [
+            0.0,
+            0.6,
+            6.0
+          ],
+          "camera": [
+            0.2,
+            1.55,
+            -5.5
+          ],
+          "movimento": "zoom_rapido",
+          "intensidade": 0.25,
+          "transicao": "chicote"
+        }
+      ],
+      "efeitos": [
+        {
+          "de": "f5:TEMPO",
+          "ate": "f5:TEMPO+0.6",
+          "efeito": "linhas"
+        }
+      ],
+      "sons": [
+        {
+          "de": "f3",
+          "som": "chiado",
+          "volume": 0.2
+        },
+        {
+          "de": "f5:celulares",
+          "som": "bip",
+          "volume": 0.4
+        },
+        {
+          "de": "f5:TEMPO",
+          "som": "bip",
+          "volume": 0.45
+        },
+        {
+          "de": "f5:TEMPO+0.5",
+          "som": "tensao_sobe",
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "instinto",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f6",
+      "filtro": "frio",
+      "personagens": {
+        "sofia": {
+          "em": [
+            -0.62,
+            0.15
+          ],
+          "olhando": [
+            -0.62,
+            1.0,
+            6.0
+          ],
+          "expressao": "medo",
+          "escala": 0.55,
+          "pose": "sentado_banco"
+        }
+      },
+      "insercoes": [
+        {
+          "de": "f7:Regra",
+          "ate": "f7:fim+0.2",
+          "tipo": "bilhete",
+          "titulo": "NA SUA BANDEJA",
+          "linhas": [
+            "1. Não vá até a frente.",
+            "2. Não atenda nenhum celular.",
+            "3. Se chamarem seu nome,",
+            "    não responda.",
+            "— V."
+          ]
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f6",
+          "ate": "f7",
+          "texto": "*ATENDER* O DA FRENTE?"
+        },
+        {
+          "de": "f7",
+          "texto": "REGRA 2 — *NÃO ATENDA*"
+        }
+      ],
+      "acoes": [
+        {
+          "quem": "sofia",
+          "faz": "estender_mao",
+          "para": [
+            -1.16,
+            0.5,
+            1.1
+          ],
+          "de": "f6:atender"
+        },
+        {
+          "quem": "sofia",
+          "faz": "medo",
+          "de": "f7"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f6",
+          "tipo": "medio",
+          "alvo": "sofia",
+          "camera": [
+            0.25,
+            1.45,
+            2.4
+          ],
+          "movimento": "travelling",
+          "intensidade": 0.2
+        },
+        {
+          "de": "f7",
+          "tipo": "close",
+          "alvo": "sofia",
+          "camera": [
+            0.18,
+            1.3,
+            1.45
+          ],
+          "movimento": "zoom_rapido",
+          "intensidade": 0.2
+        }
+      ],
+      "sons": [
+        {
+          "de": "f7:Não",
+          "som": "impacto",
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "mensagem",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f8",
+      "filtro": "frio",
+      "personagens": {
+        "sofia": {
+          "em": [
+            -0.62,
+            0.15
+          ],
+          "olhando": [
+            -0.62,
+            1.0,
+            6.0
+          ],
+          "expressao": "medo",
+          "escala": 0.55,
+          "pose": "sentado_banco"
+        }
+      },
+      "insercoes": [
+        {
+          "de": "f10",
+          "ate": "f10:fim+0.3",
+          "tipo": "celular",
+          "titulo": "NOVA MENSAGEM",
+          "linhas": [
+            "Se alguém achar este celular:",
+            "o avião foi ROUBADO."
+          ]
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f8",
+          "ate": "f9",
+          "texto": "SÃO *OS DONOS* LIGANDO",
+          "cor": "#2FD27A"
+        },
+        {
+          "de": "f9",
+          "ate": "f10",
+          "texto": "O QUE *UM DELES* ESCREVEU"
+        },
+        {
+          "de": "f10",
+          "texto": "O AVIÃO FOI *ROUBADO*"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f8",
+          "tipo": "detalhe",
+          "alvo": [
+            0.62,
+            0.55,
+            2.05
+          ],
+          "camera": [
+            0.1,
+            1.15,
+            3.1
+          ],
+          "movimento": "travelling",
+          "intensidade": 0.2,
+          "transicao": "zoom"
+        },
+        {
+          "de": "f9",
+          "tipo": "close",
+          "alvo": "sofia",
+          "camera": [
+            0.18,
+            1.3,
+            1.45
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.2
+        }
+      ],
+      "sons": [
+        {
+          "de": "f10:ROUBADO",
+          "som": "impacto",
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "alarme",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f11",
+      "filtro": "sepia",
+      "personagens": {
+        "pax1": {
+          "em": [
+            0.0,
+            3.2
+          ],
+          "olhando": [
+            0.0,
+            1.0,
+            -10.0
+          ],
+          "escala": 0.55,
+          "expressao": "medo"
+        },
+        "pax2": {
+          "em": [
+            0.05,
+            4.6
+          ],
+          "olhando": [
+            0.0,
+            1.0,
+            -10.0
+          ],
+          "escala": 0.55,
+          "expressao": "medo"
+        },
+        "pax4": {
+          "em": [
+            -0.05,
+            6.0
+          ],
+          "olhando": [
+            0.0,
+            1.0,
+            -10.0
+          ],
+          "escala": 0.55,
+          "expressao": "medo"
+        }
+      },
+      "objetos": [
+        {
+          "tipo": "mascaras",
+          "em": [
+            0.89,
+            0.15
+          ],
+          "cai": "f11:alarme"
+        },
+        {
+          "tipo": "mascaras",
+          "em": [
+            -0.89,
+            1.1
+          ],
+          "cai": "f11:alarme+0.2"
+        }
+      ],
+      "relogio": {
+        "de": "f11",
+        "hora": "23:40"
+      },
+      "manchetes": [
+        {
+          "de": "f11",
+          "ate": "f12",
+          "texto": "ALARME DE *INCÊNDIO*"
+        },
+        {
+          "de": "f12",
+          "texto": "POUSO *NA FLORESTA*"
+        }
+      ],
+      "acoes": [
+        {
+          "quem": "pax1",
+          "faz": "correr",
+          "para": [
+            0.0,
+            -3.4
+          ],
+          "de": "f12"
+        },
+        {
+          "quem": "pax2",
+          "faz": "correr",
+          "para": [
+            0.0,
+            -2.2
+          ],
+          "de": "f12+0.3"
+        },
+        {
+          "quem": "pax4",
+          "faz": "correr",
+          "para": [
+            0.0,
+            -1.0
+          ],
+          "de": "f12+0.6"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f11",
+          "tipo": "geral",
+          "alvo": [
+            0.0,
+            0.8,
+            4.0
+          ],
+          "camera": [
+            0.25,
+            1.5,
+            -6.5
+          ],
+          "movimento": "tremer",
+          "intensidade": 0.3,
+          "transicao": "desfoque"
+        }
+      ],
+      "efeitos": [
+        {
+          "de": "f11:alarme",
+          "ate": "f12",
+          "efeito": "piscar"
+        }
+      ],
+      "sons": [
+        {
+          "de": "f11:alarme",
+          "som": "alarme",
+          "volume": 0.35
+        }
+      ]
+    },
+    {
+      "id": "menos_voce",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f13",
+      "filtro": "frio",
+      "personagens": {
+        "sofia": {
+          "em": [
+            -0.62,
+            0.15
+          ],
+          "olhando": [
+            -0.62,
+            1.0,
+            6.0
+          ],
+          "expressao": "medo",
+          "escala": 0.55,
+          "pose": "sentado_banco"
+        }
+      },
+      "relogio": {
+        "de": "f13",
+        "hora": "00:23"
+      },
+      "manchetes": [
+        {
+          "de": "f13",
+          "ate": "f14",
+          "texto": "DECOLOU *VAZIO*"
+        },
+        {
+          "de": "f14",
+          "texto": "MENOS *VOCÊ*"
+        }
+      ],
+      "acoes": [
+        {
+          "quem": "sofia",
+          "expressao": "surpreso",
+          "de": "f14"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f13",
+          "tipo": "geral",
+          "alvo": [
+            -0.3,
+            0.6,
+            0.6
+          ],
+          "camera": [
+            0.0,
+            1.95,
+            5.2
+          ],
+          "movimento": "afastar",
+          "intensidade": 0.3,
+          "transicao": "desfoque"
+        },
+        {
+          "de": "f14",
+          "tipo": "close",
+          "alvo": "sofia",
+          "lado": "frente",
+          "camera": [
+            0.18,
+            1.3,
+            1.45
+          ],
+          "movimento": "zoom_rapido",
+          "intensidade": 0.25
+        }
+      ],
+      "efeitos": [
+        {
+          "de": "f14:VOCÊ",
+          "ate": "f14:VOCÊ+0.6",
+          "efeito": "linhas"
+        }
+      ],
+      "sons": [
+        {
+          "de": "f13:VAZIO",
+          "som": "impacto",
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "banheiro",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f15",
+      "filtro": "sepia",
+      "personagens": {
+        "sofia": {
+          "em": [
+            0.0,
+            -11.4
+          ],
+          "olhando": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "escala": 0.55,
+          "pose": "sentado",
+          "expressao": "neutro",
+          "olhos_fechados": true
+        }
+      },
+      "relogio": {
+        "de": "f15",
+        "hora": "23:40"
+      },
+      "manchetes": [
+        {
+          "de": "f15",
+          "texto": "NO BANHEIRO *DO FUNDO*"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f15",
+          "tipo": "medio",
+          "alvo": "sofia",
+          "camera": [
+            0.25,
+            1.2,
+            -8.3
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.2,
+          "transicao": "desfoque"
+        }
+      ]
+    },
+    {
+      "id": "rui",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f16",
+      "filtro": "frio",
+      "personagens": {
+        "sofia": {
+          "em": [
+            -0.62,
+            0.15
+          ],
+          "olhando": [
+            -0.62,
+            1.0,
+            6.0
+          ],
+          "expressao": "nervoso",
+          "escala": 0.55,
+          "pose": "sentado_banco"
+        }
+      },
+      "insercoes": [
+        {
+          "de": "f16:responde",
+          "ate": "f17:fim+0.2",
+          "tipo": "celular",
+          "titulo": "CELULAR DO 30C",
+          "mensagens": [
+            {
+              "de": "f17",
+              "texto": "Eu tô no avião. Sozinha.",
+              "eu": true
+            }
+          ]
+        },
+        {
+          "de": "f18",
+          "ate": "f19:fim+0.3",
+          "tipo": "celular",
+          "titulo": "CELULAR DO 30C",
+          "mensagens": [
+            {
+              "de": "f18",
+              "texto": "Aqui é o comandante Rui. Fiquei em terra."
+            },
+            {
+              "de": "f19",
+              "texto": "Quem está pilotando é o copiloto BRENO."
+            }
+          ]
+        }
+      ],
+      "relogio": {
+        "de": "f16",
+        "hora": "00:24"
+      },
+      "manchetes": [
+        {
+          "de": "f16",
+          "ate": "f18",
+          "texto": "PELO *WI-FI* DO AVIÃO"
+        },
+        {
+          "de": "f18",
+          "ate": "f19",
+          "texto": "*COMANDANTE RUI* · EM TERRA",
+          "cor": "#2FD27A"
+        },
+        {
+          "de": "f19",
+          "texto": "QUEM PILOTA: *O COPILOTO*"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f16",
+          "tipo": "close",
+          "alvo": "sofia",
+          "camera": [
+            0.18,
+            1.3,
+            1.45
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.15,
+          "transicao": "desfoque"
+        }
+      ],
+      "sons": [
+        {
+          "de": "f18",
+          "som": "ding",
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "alivio",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f20",
+      "personagens": {
+        "sofia": {
+          "em": [
+            -0.62,
+            0.15
+          ],
+          "olhando": [
+            -0.62,
+            1.0,
+            6.0
+          ],
+          "expressao": "aliviado",
+          "escala": 0.55,
+          "pose": "sentado_banco"
+        }
+      },
+      "manchetes": [
+        {
+          "de": "f20",
+          "texto": "UM HOMEM SÓ, *TRANCADO*",
+          "cor": "#2FD27A"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f20",
+          "tipo": "medio",
+          "alvo": "sofia",
+          "camera": [
+            0.25,
+            1.45,
+            2.4
+          ],
+          "movimento": "travelling",
+          "intensidade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "virada",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f21",
+      "filtro": "dramatico",
+      "personagens": {
+        "sofia": {
+          "em": [
+            -0.62,
+            0.15
+          ],
+          "olhando": [
+            -0.62,
+            1.0,
+            6.0
+          ],
+          "expressao": "medo",
+          "escala": 0.55,
+          "pose": "sentado_banco"
+        },
+        "diego": {
+          "em": [
+            0.0,
+            7.4
+          ],
+          "olhando": [
+            -0.9,
+            0.6,
+            6.2
+          ],
+          "escala": 0.55,
+          "segura": "lanterna",
+          "expressao": "desconfiado"
+        }
+      },
+      "objetos": [
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            0.12,
+            1.05,
+            7.2
+          ],
+          "em": [
+            -0.9,
+            6.0
+          ],
+          "alt": 0.45,
+          "largura": 0.45,
+          "intensidade": 0.45,
+          "cor": "#FFF2C4",
+          "varrer": 35,
+          "aparece": "f22",
+          "some": "fim"
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f21",
+          "ate": "f22",
+          "texto": "*PASSOS* NO CORREDOR"
+        },
+        {
+          "de": "f22",
+          "ate": "f23",
+          "texto": "BANCO POR *BANCO*"
+        },
+        {
+          "de": "f23",
+          "texto": "QUEM ESTÁ *NO CORREDOR*?"
+        }
+      ],
+      "acoes": [
+        {
+          "quem": "sofia",
+          "faz": "susto",
+          "de": "f21:passos"
+        },
+        {
+          "quem": "diego",
+          "faz": "acender",
+          "de": "f22"
+        },
+        {
+          "quem": "diego",
+          "faz": "erguer",
+          "para": [
+            -0.9,
+            0.6,
+            6.0
+          ],
+          "de": "f22+0.3"
+        },
+        {
+          "quem": "sofia",
+          "faz": "medo",
+          "de": "f23"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f21",
+          "tipo": "close",
+          "alvo": "sofia",
+          "camera": [
+            0.18,
+            1.3,
+            1.45
+          ],
+          "movimento": "tremer",
+          "intensidade": 0.25,
+          "transicao": "chicote"
+        },
+        {
+          "de": "f22",
+          "tipo": "geral",
+          "alvo": [
+            0.0,
+            0.8,
+            7.0
+          ],
+          "camera": [
+            0.3,
+            1.2,
+            1.05
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.25
+        },
+        {
+          "de": "f23",
+          "tipo": "close",
+          "alvo": "sofia",
+          "lado": "frente",
+          "camera": [
+            0.18,
+            1.3,
+            1.45
+          ],
+          "movimento": "dolly_zoom",
+          "intensidade": 0.8,
+          "transicao": "zoom"
+        }
+      ],
+      "efeitos": [
+        {
+          "de": "f21",
+          "ate": "fim",
+          "efeito": "barras"
+        },
+        {
+          "de": "f24:CORREDOR",
+          "ate": "f24:CORREDOR+0.6",
+          "efeito": "linhas"
+        }
+      ],
+      "sons": [
+        {
+          "de": "f21:passos",
+          "som": "passo_gigante",
+          "volume": 0.15
+        },
+        {
+          "de": "f21:fim",
+          "som": "passo_gigante",
+          "volume": 0.18
+        },
+        {
+          "de": "f22",
+          "som": "clique",
+          "volume": 0.3
+        },
+        {
+          "de": "f24:CORREDOR",
+          "som": "impacto",
+          "volume": 0.4
+        }
+      ]
+    }
+  ],
+  "chamada": {
+    "pergunta": "Se escondia no banheiro ou embaixo dos bancos?",
+    "texto": "COMENTA",
+    "destaque": "PARTE 3"
+  },
+  "postagem": {
+    "titulo": "Todos os celulares do avião tocaram juntos",
+    "descricao": "Você tem 16 anos e acorda sozinha num avião em pleno voo. De repente, os 145 celulares deixados nos bancos tocam ao mesmo tempo, e uma mensagem conta o que aconteceu com os passageiros.",
+    "hashtags": [
+      "aviao",
+      "misterio",
+      "suspense",
+      "animacao"
+    ],
+    "comentario": "Eu ia pra baixo dos bancos, banheiro é beco sem saída. E você: banheiro ou embaixo dos bancos?",
+    "capa": "f14:VOCÊ+0.3"
+  }
+}
