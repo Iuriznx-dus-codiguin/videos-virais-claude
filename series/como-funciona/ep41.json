@@ -1,0 +1,2986 @@
+{
+ "serie": "como-funciona",
+ "parte": 41,
+ "titulo": "Construa um navio de aço que flutua",
+ "musica": "curiosidade",
+ "modelos": {
+  "navio": [
+   {
+    "id": "areia",
+    "forma": "caixa",
+    "tam": [
+     0.6,
+     0.02,
+     0.34
+    ],
+    "pos": [
+     0,
+     0.01,
+     0
+    ],
+    "cor": "#D7B98E"
+   },
+   {
+    "id": "fundo_mar",
+    "forma": "caixa",
+    "tam": [
+     0.6,
+     0.16,
+     0.01
+    ],
+    "pos": [
+     0,
+     0.1,
+     -0.175
+    ],
+    "cor": "#0B3D6B",
+    "sem_contorno": true
+   },
+   {
+    "id": "seixo0",
+    "forma": "esfera",
+    "tam": [
+     0.022
+    ],
+    "pos": [
+     0.22,
+     0.0288,
+     -0.1
+    ],
+    "cor": "#8D8D8D"
+   },
+   {
+    "id": "seixo1",
+    "forma": "esfera",
+    "tam": [
+     0.018
+    ],
+    "pos": [
+     -0.24,
+     0.0272,
+     0.08
+    ],
+    "cor": "#8D8D8D"
+   },
+   {
+    "id": "seixo2",
+    "forma": "esfera",
+    "tam": [
+     0.014
+    ],
+    "pos": [
+     0.26,
+     0.0256,
+     0.11
+    ],
+    "cor": "#8D8D8D"
+   },
+   {
+    "id": "mar",
+    "forma": "caixa",
+    "tam": [
+     0.6,
+     0.15,
+     0.34
+    ],
+    "pos": [
+     0,
+     0.095,
+     0
+    ],
+    "cor": "#29B6F6",
+    "opacidade": 0.42,
+    "sem_contorno": true
+   },
+   {
+    "id": "bloco",
+    "forma": "caixa",
+    "tam": [
+     0.09,
+     0.05,
+     0.07
+    ],
+    "pos": [
+     -0.06,
+     0.3,
+     0
+    ],
+    "cor": "#78909C"
+   },
+   {
+    "id": "bloco2",
+    "forma": "caixa",
+    "tam": [
+     0.06,
+     0.035,
+     0.05
+    ],
+    "pos": [
+     -0.19,
+     0.27,
+     0.12
+    ],
+    "cor": "#78909C",
+    "oculta": true
+   },
+   {
+    "id": "barco",
+    "forma": "esfera",
+    "tam": [
+     0.003
+    ],
+    "pos": [
+     -0.06,
+     0.3,
+     0
+    ],
+    "cor": "#C62828",
+    "sem_contorno": true
+   },
+   {
+    "id": "fundo",
+    "forma": "caixa",
+    "tam": [
+     0.28,
+     0.008,
+     0.11
+    ],
+    "pos": [
+     0,
+     -0.024,
+     0
+    ],
+    "cor": "#C62828",
+    "pai": "barco",
+    "oculta": true
+   },
+   {
+    "id": "parede_tras",
+    "forma": "caixa",
+    "tam": [
+     0.28,
+     0.09,
+     0.006
+    ],
+    "pos": [
+     0,
+     0.017,
+     -0.052
+    ],
+    "cor": "#CFD8DC",
+    "pai": "barco",
+    "oculta": true
+   },
+   {
+    "id": "parede_frente",
+    "forma": "caixa",
+    "tam": [
+     0.28,
+     0.09,
+     0.006
+    ],
+    "pos": [
+     0,
+     0.017,
+     0.052
+    ],
+    "cor": "#F5F5F5",
+    "pai": "barco",
+    "oculta": true
+   },
+   {
+    "id": "parede_popa",
+    "forma": "caixa",
+    "tam": [
+     0.006,
+     0.09,
+     0.11
+    ],
+    "pos": [
+     -0.137,
+     0.017,
+     0
+    ],
+    "cor": "#E0E0E0",
+    "pai": "barco",
+    "oculta": true
+   },
+   {
+    "id": "parede_proa",
+    "forma": "caixa",
+    "tam": [
+     0.006,
+     0.09,
+     0.11
+    ],
+    "pos": [
+     0.137,
+     0.017,
+     0
+    ],
+    "cor": "#E0E0E0",
+    "pai": "barco",
+    "oculta": true
+   },
+   {
+    "id": "faixa",
+    "forma": "caixa",
+    "tam": [
+     0.282,
+     0.012,
+     0.112
+    ],
+    "pos": [
+     0,
+     -0.014,
+     0
+    ],
+    "cor": "#C62828",
+    "pai": "barco",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "proa",
+    "forma": "caixa",
+    "tam": [
+     0.0778,
+     0.09,
+     0.0778
+    ],
+    "pos": [
+     0.14,
+     0.017,
+     0
+    ],
+    "giro": [
+     0,
+     45,
+     0
+    ],
+    "cor": "#F5F5F5",
+    "pai": "barco",
+    "oculta": true
+   },
+   {
+    "id": "conves",
+    "forma": "caixa",
+    "tam": [
+     0.28,
+     0.006,
+     0.11
+    ],
+    "pos": [
+     0,
+     0.065,
+     0
+    ],
+    "cor": "#8D6E63",
+    "pai": "barco",
+    "oculta": true
+   },
+   {
+    "id": "ponte",
+    "forma": "caixa",
+    "tam": [
+     0.05,
+     0.045,
+     0.085
+    ],
+    "pos": [
+     -0.105,
+     0.0905,
+     0
+    ],
+    "cor": "#ECEFF1",
+    "pai": "barco",
+    "oculta": true
+   },
+   {
+    "id": "janelas",
+    "forma": "caixa",
+    "tam": [
+     0.052,
+     0.01,
+     0.087
+    ],
+    "pos": [
+     0,
+     0.01,
+     0
+    ],
+    "cor": "#263238",
+    "pai": "ponte",
+    "sem_contorno": true
+   },
+   {
+    "id": "chamine",
+    "forma": "cilindro",
+    "tam": [
+     0.011,
+     0.035
+    ],
+    "pos": [
+     0,
+     0.04,
+     -0.015
+    ],
+    "cor": "#E53935",
+    "pai": "ponte"
+   },
+   {
+    "id": "agua_afastada",
+    "forma": "caixa",
+    "tam": [
+     0.28,
+     0.028,
+     0.11
+    ],
+    "pos": [
+     0,
+     -0.014,
+     0
+    ],
+    "cor": "#FFFFFF",
+    "opacidade": 0.45,
+    "pai": "barco",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "seta0",
+    "forma": "seta",
+    "tam": [
+     0.05,
+     0.005
+    ],
+    "pos": [
+     -0.085,
+     -0.068,
+     0.067
+    ],
+    "cor": "#FFD600",
+    "pai": "barco",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "seta1",
+    "forma": "seta",
+    "tam": [
+     0.05,
+     0.005
+    ],
+    "pos": [
+     0,
+     -0.068,
+     0.067
+    ],
+    "cor": "#FFD600",
+    "pai": "barco",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "seta2",
+    "forma": "seta",
+    "tam": [
+     0.05,
+     0.005
+    ],
+    "pos": [
+     0.085,
+     -0.068,
+     0.067
+    ],
+    "cor": "#FFD600",
+    "pai": "barco",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "carga_i0",
+    "forma": "caixa",
+    "tam": [
+     0.065,
+     0.03,
+     0.08
+    ],
+    "pos": [
+     -0.085,
+     -0.005,
+     0
+    ],
+    "cor": "#E53935",
+    "pai": "barco",
+    "oculta": true
+   },
+   {
+    "id": "carga_i1",
+    "forma": "caixa",
+    "tam": [
+     0.065,
+     0.03,
+     0.08
+    ],
+    "pos": [
+     0,
+     -0.005,
+     0
+    ],
+    "cor": "#1E88E5",
+    "pai": "barco",
+    "oculta": true
+   },
+   {
+    "id": "carga_i2",
+    "forma": "caixa",
+    "tam": [
+     0.065,
+     0.03,
+     0.08
+    ],
+    "pos": [
+     0.085,
+     -0.005,
+     0
+    ],
+    "cor": "#FDD835",
+    "pai": "barco",
+    "oculta": true
+   },
+   {
+    "id": "agua_i",
+    "forma": "caixa",
+    "tam": [
+     0.266,
+     0.07,
+     0.096
+    ],
+    "pos": [
+     0,
+     0.015,
+     0
+    ],
+    "cor": "#00E5FF",
+    "opacidade": 0.8,
+    "pai": "barco",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "carga_c00",
+    "forma": "caixa",
+    "tam": [
+     0.055,
+     0.028,
+     0.09
+    ],
+    "pos": [
+     -0.06,
+     0.083,
+     0
+    ],
+    "cor": "#E53935",
+    "pai": "barco",
+    "oculta": true
+   },
+   {
+    "id": "carga_c01",
+    "forma": "caixa",
+    "tam": [
+     0.055,
+     0.028,
+     0.09
+    ],
+    "pos": [
+     0.0,
+     0.083,
+     0
+    ],
+    "cor": "#1E88E5",
+    "pai": "barco",
+    "oculta": true
+   },
+   {
+    "id": "carga_c02",
+    "forma": "caixa",
+    "tam": [
+     0.055,
+     0.028,
+     0.09
+    ],
+    "pos": [
+     0.06,
+     0.083,
+     0
+    ],
+    "cor": "#FDD835",
+    "pai": "barco",
+    "oculta": true
+   },
+   {
+    "id": "carga_c10",
+    "forma": "caixa",
+    "tam": [
+     0.055,
+     0.028,
+     0.09
+    ],
+    "pos": [
+     -0.06,
+     0.113,
+     0
+    ],
+    "cor": "#FDD835",
+    "pai": "barco",
+    "oculta": true
+   },
+   {
+    "id": "carga_c11",
+    "forma": "caixa",
+    "tam": [
+     0.055,
+     0.028,
+     0.09
+    ],
+    "pos": [
+     0.0,
+     0.113,
+     0
+    ],
+    "cor": "#43A047",
+    "pai": "barco",
+    "oculta": true
+   },
+   {
+    "id": "carga_c12",
+    "forma": "caixa",
+    "tam": [
+     0.055,
+     0.028,
+     0.09
+    ],
+    "pos": [
+     0.06,
+     0.113,
+     0
+    ],
+    "cor": "#FB8C00",
+    "pai": "barco",
+    "oculta": true
+   },
+   {
+    "id": "carga_c20",
+    "forma": "caixa",
+    "tam": [
+     0.055,
+     0.028,
+     0.09
+    ],
+    "pos": [
+     -0.06,
+     0.143,
+     0
+    ],
+    "cor": "#FB8C00",
+    "pai": "barco",
+    "oculta": true
+   },
+   {
+    "id": "carga_c21",
+    "forma": "caixa",
+    "tam": [
+     0.055,
+     0.028,
+     0.09
+    ],
+    "pos": [
+     0.0,
+     0.143,
+     0
+    ],
+    "cor": "#8E24AA",
+    "pai": "barco",
+    "oculta": true
+   },
+   {
+    "id": "carga_c22",
+    "forma": "caixa",
+    "tam": [
+     0.055,
+     0.028,
+     0.09
+    ],
+    "pos": [
+     0.06,
+     0.143,
+     0
+    ],
+    "cor": "#E53935",
+    "pai": "barco",
+    "oculta": true
+   },
+   {
+    "id": "lastro",
+    "forma": "caixa",
+    "tam": [
+     0.266,
+     0.016,
+     0.096
+    ],
+    "pos": [
+     0,
+     -0.012,
+     0
+    ],
+    "cor": "#0D47A1",
+    "opacidade": 0.85,
+    "pai": "barco",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "furo",
+    "forma": "cilindro",
+    "tam": [
+     0.012,
+     0.004
+    ],
+    "pos": [
+     0.1,
+     -0.008,
+     0.057
+    ],
+    "giro": [
+     90,
+     0,
+     0
+    ],
+    "cor": "#111111",
+    "pai": "barco",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "agua_f",
+    "forma": "caixa",
+    "tam": [
+     0.266,
+     0.062,
+     0.096
+    ],
+    "pos": [
+     0,
+     0.027,
+     0
+    ],
+    "cor": "#00E5FF",
+    "opacidade": 0.8,
+    "pai": "barco",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "baixa0",
+    "forma": "caixa",
+    "tam": [
+     0.005,
+     0.048,
+     0.096
+    ],
+    "pos": [
+     -0.07,
+     0.004,
+     0
+    ],
+    "cor": "#FFB300",
+    "pai": "barco",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "alta0",
+    "forma": "caixa",
+    "tam": [
+     0.005,
+     0.082,
+     0.096
+    ],
+    "pos": [
+     -0.07,
+     0.021,
+     0
+    ],
+    "cor": "#FFB300",
+    "pai": "barco",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "baixa1",
+    "forma": "caixa",
+    "tam": [
+     0.005,
+     0.048,
+     0.096
+    ],
+    "pos": [
+     0,
+     0.004,
+     0
+    ],
+    "cor": "#FFB300",
+    "pai": "barco",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "alta1",
+    "forma": "caixa",
+    "tam": [
+     0.005,
+     0.082,
+     0.096
+    ],
+    "pos": [
+     0,
+     0.021,
+     0
+    ],
+    "cor": "#FFB300",
+    "pai": "barco",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "baixa2",
+    "forma": "caixa",
+    "tam": [
+     0.005,
+     0.048,
+     0.096
+    ],
+    "pos": [
+     0.07,
+     0.004,
+     0
+    ],
+    "cor": "#FFB300",
+    "pai": "barco",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "alta2",
+    "forma": "caixa",
+    "tam": [
+     0.005,
+     0.082,
+     0.096
+    ],
+    "pos": [
+     0.07,
+     0.021,
+     0
+    ],
+    "cor": "#FFB300",
+    "pai": "barco",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "agua_s0",
+    "forma": "caixa",
+    "tam": [
+     0.058,
+     0.032,
+     0.096
+    ],
+    "pos": [
+     0.102,
+     0.012,
+     0
+    ],
+    "cor": "#00E5FF",
+    "opacidade": 0.8,
+    "pai": "barco",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "agua_s1",
+    "forma": "caixa",
+    "tam": [
+     0.064,
+     0.032,
+     0.096
+    ],
+    "pos": [
+     0.035,
+     0.012,
+     0
+    ],
+    "cor": "#00E5FF",
+    "opacidade": 0.8,
+    "pai": "barco",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "agua_s2",
+    "forma": "caixa",
+    "tam": [
+     0.064,
+     0.032,
+     0.096
+    ],
+    "pos": [
+     -0.035,
+     0.012,
+     0
+    ],
+    "cor": "#00E5FF",
+    "opacidade": 0.8,
+    "pai": "barco",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "ar",
+    "forma": "caixa",
+    "tam": [
+     0.266,
+     0.062,
+     0.096
+    ],
+    "pos": [
+     0,
+     0.027,
+     0
+    ],
+    "cor": "#FFFFFF",
+    "opacidade": 0.4,
+    "pai": "barco",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "pedra",
+    "forma": "esfera",
+    "tam": [
+     0.042
+    ],
+    "pos": [
+     0.13,
+     0.053,
+     0.0
+    ],
+    "cor": "#5D4037",
+    "oculta": true
+   }
+  ]
+ },
+ "falas": [
+  {
+   "id": "f1",
+   "quem": "tito",
+   "texto": "Um bloco de aço afunda feito pedra. Dá para fazer o aço FLUTUAR?",
+   "tom": "surpreso"
+  },
+  {
+   "id": "f2",
+   "quem": "tito",
+   "texto": "Se você martelar esse bloco numa chapa e dobrar as bordas, vira uma bacia. E ela FLUTUA!"
+  },
+  {
+   "id": "f3",
+   "quem": "tito",
+   "texto": "É que a bacia afasta muita água, e a água empurra ela de volta para cima: é o EMPUXO."
+  },
+  {
+   "id": "f4",
+   "quem": "tito",
+   "texto": "MAS é só pôr a carga, que ela afunda mais, e a primeira onda entra por cima da BORDA.",
+   "tom": "tenso"
+  },
+  {
+   "id": "f5",
+   "quem": "tito",
+   "texto": "Então, você fecha a bacia por cima com um CONVÉS, um teto de aço onde vai a carga.",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f6",
+   "quem": "tito",
+   "texto": "SÓ QUE com a carga lá no alto, vem uma onda de lado, e o barco TOMBA.",
+   "tom": "tenso"
+  },
+  {
+   "id": "f7",
+   "quem": "tito",
+   "texto": "Então, você enche tanques lá no fundo com água do mar, o LASTRO, e o barco volta em pé, igual um joão-bobo.",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f8",
+   "quem": "tito",
+   "texto": "E SE o casco bater numa pedra? A água entra pelo FURO e enche tudo.",
+   "tom": "tenso"
+  },
+  {
+   "id": "f9",
+   "quem": "tito",
+   "texto": "Então, você divide o casco em salas fechadas, os COMPARTIMENTOS: se uma enche, as outras seguram o barco.",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f10",
+   "quem": "tito",
+   "texto": "MAS essas paredes precisam ir até o TETO. No Titanic, elas eram baixas.",
+   "tom": "tenso"
+  },
+  {
+   "id": "f11",
+   "quem": "tito",
+   "texto": "A frente afundou, e a água foi passando por CIMA delas, de uma sala para a outra.",
+   "tom": "tenso"
+  },
+  {
+   "id": "f12",
+   "quem": "tito",
+   "texto": "Então, você sobe cada parede até o convés, bem FECHADA, e o barco aguenta o furo.",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f13",
+   "quem": "tito",
+   "texto": "E repara: o aço pesa quase OITO vezes mais que a água.",
+   "tom": "surpreso"
+  },
+  {
+   "id": "f14",
+   "quem": "tito",
+   "texto": "O barco só flutua porque o casco é enorme e vai cheio de AR, igual à bacia do começo.",
+   "pausa_depois": 0.3
+  },
+  {
+   "id": "f15",
+   "quem": "tito",
+   "texto": "Parabéns! Você construiu um navio de aço que flutua!",
+   "tom": "feliz"
+  }
+ ],
+ "chamada": {
+  "pergunta": "E agora, topa construir um elevador de navio?",
+  "texto": "Comenta",
+  "destaque": "ECLUSA"
+ },
+ "postagem": {
+  "titulo": "Como funciona o navio? Por que o aço flutua",
+  "descricao": "Como um navio de aço flutua: o empuxo da água, o casco oco, o convés, o lastro no fundo e os compartimentos que seguram o navio quando o casco fura.",
+  "hashtags": [
+   "comofunciona",
+   "navio",
+   "fisica",
+   "engenharia",
+   "curiosidades"
+  ],
+  "comentario": "Eu achava que navio flutuava porque era leve. O aço pesa quase oito vezes mais que a água! Você sabia?",
+  "capa": "f6:tomba+0.5"
+ },
+ "cenas": [
+  {
+   "id": "construcao",
+   "cenario": "estudio",
+   "ambiente": "estudio",
+   "filtro": "vivo",
+   "personagens": {
+    "tito": {
+     "em": "apresentador",
+     "olhando": "maquete",
+     "expressao": "desconfiado"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "maquete",
+     "modelo": "navio",
+     "em": "pedestal"
+    },
+    {
+     "tipo": "particulas",
+     "particula": "bolhas",
+     "em": [
+      -0.06,
+      0.0
+     ],
+     "alt": 1.05,
+     "raio": 0.05,
+     "altura": 0.12,
+     "quantas": 14,
+     "aparece": "inicio+0.35",
+     "some": "f2"
+    },
+    {
+     "tipo": "particulas",
+     "particula": "bolhas",
+     "em": [
+      -0.06,
+      0.0
+     ],
+     "alt": 1.0799999999999998,
+     "raio": 0.12,
+     "altura": 0.08,
+     "quantas": 18,
+     "aparece": "f4:borda",
+     "some": "f5"
+    },
+    {
+     "tipo": "particulas",
+     "particula": "bolhas",
+     "em": [
+      0.065,
+      0.065
+     ],
+     "alt": 1.0999999999999999,
+     "raio": 0.025,
+     "altura": 0.06,
+     "quantas": 12,
+     "aparece": "f8:pedra+0.1",
+     "some": "f9"
+    },
+    {
+     "tipo": "particulas",
+     "particula": "bolhas",
+     "em": [
+      -0.19,
+      0.12
+     ],
+     "alt": 1.05,
+     "raio": 0.04,
+     "altura": 0.1,
+     "quantas": 10,
+     "aparece": "f13:aco+0.3",
+     "some": "f14"
+    },
+    {
+     "tipo": "particulas",
+     "particula": "confete",
+     "em": [
+      0,
+      0
+     ],
+     "alt": 1.5,
+     "raio": 1.4,
+     "aparece": "f15:parabens"
+    }
+   ],
+   "cartoes": [
+    {
+     "de": "f3:empuxo",
+     "ate": "f3:fim+0.6",
+     "grande": "EMPUXO",
+     "pequeno": "a água empurra para cima"
+    },
+    {
+     "de": "f10:titanic",
+     "ate": "f10:fim+0.5",
+     "grande": "TITANIC",
+     "pequeno": "afundou em 1912"
+    },
+    {
+     "de": "f13:oito",
+     "ate": "f13:fim+0.5",
+     "grande": "7,8 x",
+     "pequeno": "mais pesado que a água"
+    }
+   ],
+   "animacoes": [
+    {
+     "peca": "bloco",
+     "faz": "mover",
+     "desloc": [
+      0,
+      -0.13,
+      0
+     ],
+     "de": "inicio",
+     "ate": "inicio+0.35"
+    },
+    {
+     "peca": "bloco",
+     "faz": "mover",
+     "desloc": [
+      0,
+      -0.125,
+      0
+     ],
+     "de": "inicio+0.35",
+     "ate": "f1:pedra"
+    },
+    {
+     "peca": "bloco",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": 12,
+     "de": "inicio+0.35",
+     "ate": "f1:pedra"
+    },
+    {
+     "peca": "bloco",
+     "faz": "sumir",
+     "de": "f2:martelar"
+    },
+    {
+     "peca": "fundo",
+     "faz": "aparecer",
+     "de": "f2:chapa"
+    },
+    {
+     "peca": "parede_tras",
+     "faz": "crescer",
+     "de": "f2:dobrar+0.0",
+     "ate": "f2:bordas+0.3"
+    },
+    {
+     "peca": "parede_frente",
+     "faz": "crescer",
+     "de": "f2:dobrar+0.05",
+     "ate": "f2:bordas+0.3"
+    },
+    {
+     "peca": "parede_popa",
+     "faz": "crescer",
+     "de": "f2:dobrar+0.1",
+     "ate": "f2:bordas+0.3"
+    },
+    {
+     "peca": "parede_proa",
+     "faz": "crescer",
+     "de": "f2:dobrar+0.15",
+     "ate": "f2:bordas+0.3"
+    },
+    {
+     "peca": "barco",
+     "faz": "mover",
+     "desloc": [
+      0,
+      -0.13,
+      0
+     ],
+     "de": "f2:vira",
+     "ate": "f2:bacia+0.2"
+    },
+    {
+     "peca": "barco",
+     "faz": "mover",
+     "desloc": [
+      0,
+      0.008,
+      0
+     ],
+     "de": "f2:flutua",
+     "ate": "f2:flutua+0.3"
+    },
+    {
+     "peca": "barco",
+     "faz": "mover",
+     "desloc": [
+      0,
+      -0.008,
+      0
+     ],
+     "de": "f2:flutua+0.3",
+     "ate": "f2:fim+0.2"
+    },
+    {
+     "peca": "agua_afastada",
+     "faz": "aparecer",
+     "de": "f3:afasta"
+    },
+    {
+     "peca": "seta0",
+     "faz": "aparecer",
+     "de": "f3:empurra+0.0"
+    },
+    {
+     "peca": "seta0",
+     "faz": "pulsar",
+     "intensidade": 0.6,
+     "de": "f3:cima",
+     "ate": "f3:fim+0.3"
+    },
+    {
+     "peca": "seta0",
+     "faz": "sumir",
+     "de": "f4"
+    },
+    {
+     "peca": "seta1",
+     "faz": "aparecer",
+     "de": "f3:empurra+0.1"
+    },
+    {
+     "peca": "seta1",
+     "faz": "pulsar",
+     "intensidade": 0.6,
+     "de": "f3:cima",
+     "ate": "f3:fim+0.3"
+    },
+    {
+     "peca": "seta1",
+     "faz": "sumir",
+     "de": "f4"
+    },
+    {
+     "peca": "seta2",
+     "faz": "aparecer",
+     "de": "f3:empurra+0.2"
+    },
+    {
+     "peca": "seta2",
+     "faz": "pulsar",
+     "intensidade": 0.6,
+     "de": "f3:cima",
+     "ate": "f3:fim+0.3"
+    },
+    {
+     "peca": "seta2",
+     "faz": "sumir",
+     "de": "f4"
+    },
+    {
+     "peca": "agua_afastada",
+     "faz": "sumir",
+     "de": "f4"
+    },
+    {
+     "peca": "carga_i0",
+     "faz": "aparecer",
+     "de": "f4:carga+0.0"
+    },
+    {
+     "peca": "carga_i1",
+     "faz": "aparecer",
+     "de": "f4:carga+0.12"
+    },
+    {
+     "peca": "carga_i2",
+     "faz": "aparecer",
+     "de": "f4:carga+0.24"
+    },
+    {
+     "peca": "barco",
+     "faz": "mover",
+     "desloc": [
+      0,
+      -0.045,
+      0
+     ],
+     "de": "f4:afunda",
+     "ate": "f4:mais+0.3"
+    },
+    {
+     "peca": "navio",
+     "faz": "fluxo",
+     "tipo": "agua",
+     "quantidade": 12,
+     "velocidade": 0.8,
+     "intensidade": 0.28,
+     "de": "f4:onda",
+     "ate": "f4:fim+0.3",
+     "caminho": [
+      [
+       -0.1,
+       0.17500000000000002,
+       0.15
+      ],
+      [
+       -0.08,
+       0.2,
+       0.065
+      ],
+      [
+       -0.06,
+       0.165,
+       0.0
+      ],
+      [
+       -0.039999999999999994,
+       0.15000000000000002,
+       -0.03
+      ]
+     ]
+    },
+    {
+     "peca": "agua_i",
+     "faz": "crescer",
+     "de": "f4:entra",
+     "ate": "f4:borda+0.6"
+    },
+    {
+     "peca": "barco",
+     "faz": "mover",
+     "desloc": [
+      0,
+      -0.05,
+      0
+     ],
+     "de": "f4:borda",
+     "ate": "f4:fim+0.4"
+    },
+    {
+     "peca": "barco",
+     "faz": "tremer",
+     "intensidade": 0.25,
+     "de": "f4:borda",
+     "ate": "f4:fim+0.3"
+    },
+    {
+     "peca": "agua_i",
+     "faz": "sumir",
+     "de": "f5"
+    },
+    {
+     "peca": "carga_i0",
+     "faz": "sumir",
+     "de": "f5"
+    },
+    {
+     "peca": "carga_i1",
+     "faz": "sumir",
+     "de": "f5"
+    },
+    {
+     "peca": "carga_i2",
+     "faz": "sumir",
+     "de": "f5"
+    },
+    {
+     "peca": "barco",
+     "faz": "mover",
+     "desloc": [
+      0,
+      0.065,
+      0
+     ],
+     "de": "f5",
+     "ate": "f5+0.3"
+    },
+    {
+     "peca": "conves",
+     "faz": "aparecer",
+     "de": "f5:conves"
+    },
+    {
+     "peca": "proa",
+     "faz": "aparecer",
+     "de": "f5:conves+0.15"
+    },
+    {
+     "peca": "faixa",
+     "faz": "aparecer",
+     "de": "f5:conves+0.15"
+    },
+    {
+     "peca": "ponte",
+     "faz": "aparecer",
+     "de": "f5:teto"
+    },
+    {
+     "peca": "carga_c00",
+     "faz": "aparecer",
+     "de": "f5:carga+0.0"
+    },
+    {
+     "peca": "carga_c01",
+     "faz": "aparecer",
+     "de": "f5:carga+0.1"
+    },
+    {
+     "peca": "carga_c02",
+     "faz": "aparecer",
+     "de": "f5:carga+0.2"
+    },
+    {
+     "peca": "carga_c10",
+     "faz": "aparecer",
+     "de": "f6:carga+0.0"
+    },
+    {
+     "peca": "carga_c11",
+     "faz": "aparecer",
+     "de": "f6:carga+0.08"
+    },
+    {
+     "peca": "carga_c12",
+     "faz": "aparecer",
+     "de": "f6:carga+0.16"
+    },
+    {
+     "peca": "carga_c20",
+     "faz": "aparecer",
+     "de": "f6:alto+0.0"
+    },
+    {
+     "peca": "carga_c21",
+     "faz": "aparecer",
+     "de": "f6:alto+0.08"
+    },
+    {
+     "peca": "carga_c22",
+     "faz": "aparecer",
+     "de": "f6:alto+0.16"
+    },
+    {
+     "peca": "barco",
+     "faz": "mover",
+     "desloc": [
+      0,
+      -0.005,
+      0
+     ],
+     "de": "f6:carga",
+     "ate": "f6:alto+0.3"
+    },
+    {
+     "peca": "navio",
+     "faz": "fluxo",
+     "tipo": "agua",
+     "quantidade": 12,
+     "velocidade": 0.9,
+     "intensidade": 0.3,
+     "de": "f6:onda",
+     "ate": "f6:tomba+0.5",
+     "caminho": [
+      [
+       -0.14,
+       0.18000000000000002,
+       -0.16
+      ],
+      [
+       -0.1,
+       0.22000000000000003,
+       -0.1
+      ],
+      [
+       -0.06,
+       0.24000000000000002,
+       -0.05
+      ]
+     ]
+    },
+    {
+     "peca": "barco",
+     "faz": "girar_para",
+     "eixo": "x",
+     "angulo": 16.0,
+     "de": "f6:onda",
+     "ate": "f6:lado"
+    },
+    {
+     "peca": "barco",
+     "faz": "girar_para",
+     "eixo": "x",
+     "angulo": 46,
+     "de": "f6:tomba",
+     "ate": "f6:tomba+0.6"
+    },
+    {
+     "peca": "barco",
+     "faz": "girar_para",
+     "eixo": "x",
+     "angulo": -62,
+     "de": "f7",
+     "ate": "f7+0.25"
+    },
+    {
+     "peca": "parede_frente",
+     "faz": "transparente",
+     "opacidade": 0.22,
+     "de": "f7+0.1",
+     "ate": "f7:tanques"
+    },
+    {
+     "peca": "proa",
+     "faz": "transparente",
+     "opacidade": 0.22,
+     "de": "f7+0.1",
+     "ate": "f7:tanques"
+    },
+    {
+     "peca": "faixa",
+     "faz": "transparente",
+     "opacidade": 0.22,
+     "de": "f7+0.1",
+     "ate": "f7:tanques"
+    },
+    {
+     "peca": "lastro",
+     "faz": "crescer",
+     "de": "f7:fundo",
+     "ate": "f7:lastro"
+    },
+    {
+     "peca": "barco",
+     "faz": "mover",
+     "desloc": [
+      0,
+      -0.01,
+      0
+     ],
+     "de": "f7:mar",
+     "ate": "f7:lastro"
+    },
+    {
+     "peca": "barco",
+     "faz": "girar_para",
+     "eixo": "x",
+     "angulo": 22,
+     "de": "f7:barco",
+     "ate": "f7:volta"
+    },
+    {
+     "peca": "barco",
+     "faz": "girar_para",
+     "eixo": "x",
+     "angulo": -36,
+     "de": "f7:volta",
+     "ate": "f7:igual"
+    },
+    {
+     "peca": "barco",
+     "faz": "girar_para",
+     "eixo": "x",
+     "angulo": 21,
+     "de": "f7:igual",
+     "ate": "f7:joao"
+    },
+    {
+     "peca": "barco",
+     "faz": "girar_para",
+     "eixo": "x",
+     "angulo": -7,
+     "de": "f7:joao",
+     "ate": "f7:fim+0.3"
+    },
+    {
+     "peca": "pedra",
+     "faz": "aparecer",
+     "de": "f8"
+    },
+    {
+     "peca": "barco",
+     "faz": "mover",
+     "desloc": [
+      0.025,
+      0,
+      0
+     ],
+     "de": "f8:casco",
+     "ate": "f8:pedra"
+    },
+    {
+     "peca": "barco",
+     "faz": "tremer",
+     "intensidade": 0.3,
+     "de": "f8:pedra",
+     "ate": "f8:pedra+0.5"
+    },
+    {
+     "peca": "furo",
+     "faz": "aparecer",
+     "de": "f8:pedra+0.1"
+    },
+    {
+     "peca": "barco",
+     "faz": "fluxo",
+     "tipo": "agua",
+     "quantidade": 10,
+     "velocidade": 1.0,
+     "intensidade": 0.28,
+     "de": "f8:agua",
+     "ate": "f9",
+     "caminho": [
+      [
+       0.1,
+       -0.008,
+       0.11499999999999999
+      ],
+      [
+       0.1,
+       -0.008,
+       0.045
+      ],
+      [
+       0.05,
+       0.009999999999999998,
+       0.0
+      ]
+     ]
+    },
+    {
+     "peca": "agua_f",
+     "faz": "crescer",
+     "de": "f8:furo",
+     "ate": "f8:tudo+0.5"
+    },
+    {
+     "peca": "barco",
+     "faz": "mover",
+     "desloc": [
+      0,
+      -0.05,
+      0
+     ],
+     "de": "f8:enche",
+     "ate": "f8:fim+0.4"
+    },
+    {
+     "peca": "barco",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": -9.0,
+     "de": "f8:enche",
+     "ate": "f8:fim+0.4"
+    },
+    {
+     "peca": "agua_f",
+     "faz": "sumir",
+     "de": "f9"
+    },
+    {
+     "peca": "barco",
+     "faz": "mover",
+     "desloc": [
+      0,
+      0.05,
+      0
+     ],
+     "de": "f9",
+     "ate": "f9+0.25"
+    },
+    {
+     "peca": "barco",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": 9,
+     "de": "f9",
+     "ate": "f9+0.25"
+    },
+    {
+     "peca": "baixa0",
+     "faz": "crescer",
+     "de": "f9:salas+0.0",
+     "ate": "f9:salas+0.5"
+    },
+    {
+     "peca": "baixa1",
+     "faz": "crescer",
+     "de": "f9:salas+0.12",
+     "ate": "f9:salas+0.62"
+    },
+    {
+     "peca": "baixa2",
+     "faz": "crescer",
+     "de": "f9:salas+0.24",
+     "ate": "f9:salas+0.74"
+    },
+    {
+     "peca": "agua_s0",
+     "faz": "crescer",
+     "de": "f9:enche",
+     "ate": "f9:outras"
+    },
+    {
+     "peca": "barco",
+     "faz": "mover",
+     "desloc": [
+      0,
+      -0.007,
+      0
+     ],
+     "de": "f9:enche",
+     "ate": "f9:outras"
+    },
+    {
+     "peca": "barco",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": -4,
+     "de": "f9:enche",
+     "ate": "f9:outras"
+    },
+    {
+     "peca": "barco",
+     "faz": "mover",
+     "desloc": [
+      0,
+      -0.014,
+      0
+     ],
+     "de": "f11:frente",
+     "ate": "f11:afundou+0.4"
+    },
+    {
+     "peca": "barco",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": -6,
+     "de": "f11:frente",
+     "ate": "f11:afundou+0.4"
+    },
+    {
+     "peca": "barco",
+     "faz": "fluxo",
+     "tipo": "agua",
+     "quantidade": 8,
+     "velocidade": 0.8,
+     "intensidade": 0.25,
+     "de": "f11:cima",
+     "ate": "f11:fim+0.3",
+     "caminho": [
+      [
+       0.1,
+       0.024,
+       0.0
+      ],
+      [
+       0.07,
+       0.04,
+       0.0
+      ],
+      [
+       0.04000000000000001,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "peca": "agua_s1",
+     "faz": "crescer",
+     "de": "f11:cima",
+     "ate": "f11:sala"
+    },
+    {
+     "peca": "barco",
+     "faz": "fluxo",
+     "tipo": "agua",
+     "quantidade": 8,
+     "velocidade": 0.8,
+     "intensidade": 0.25,
+     "de": "f11:sala",
+     "ate": "f12",
+     "caminho": [
+      [
+       0.03,
+       0.024,
+       0.0
+      ],
+      [
+       0.0,
+       0.04,
+       0.0
+      ],
+      [
+       -0.03,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "peca": "agua_s2",
+     "faz": "crescer",
+     "de": "f11:outra",
+     "ate": "f11:fim+0.4"
+    },
+    {
+     "peca": "barco",
+     "faz": "mover",
+     "desloc": [
+      0,
+      -0.014,
+      0
+     ],
+     "de": "f11:outra",
+     "ate": "f11:fim+0.4"
+    },
+    {
+     "peca": "barco",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": -5,
+     "de": "f11:outra",
+     "ate": "f11:fim+0.4"
+    },
+    {
+     "peca": "agua_s1",
+     "faz": "sumir",
+     "de": "f12"
+    },
+    {
+     "peca": "agua_s2",
+     "faz": "sumir",
+     "de": "f12"
+    },
+    {
+     "peca": "barco",
+     "faz": "mover",
+     "desloc": [
+      0,
+      0.028,
+      0
+     ],
+     "de": "f12",
+     "ate": "f12+0.25"
+    },
+    {
+     "peca": "barco",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": 11,
+     "de": "f12",
+     "ate": "f12+0.25"
+    },
+    {
+     "peca": "baixa0",
+     "faz": "sumir",
+     "de": "f12:parede+0.0"
+    },
+    {
+     "peca": "alta0",
+     "faz": "crescer",
+     "de": "f12:parede+0.0",
+     "ate": "f12:conves+0.0"
+    },
+    {
+     "peca": "baixa1",
+     "faz": "sumir",
+     "de": "f12:parede+0.1"
+    },
+    {
+     "peca": "alta1",
+     "faz": "crescer",
+     "de": "f12:parede+0.1",
+     "ate": "f12:conves+0.1"
+    },
+    {
+     "peca": "baixa2",
+     "faz": "sumir",
+     "de": "f12:parede+0.2"
+    },
+    {
+     "peca": "alta2",
+     "faz": "crescer",
+     "de": "f12:parede+0.2",
+     "ate": "f12:conves+0.2"
+    },
+    {
+     "peca": "barco",
+     "faz": "tremer",
+     "intensidade": 0.12,
+     "de": "f12:aguenta",
+     "ate": "f12:fim"
+    },
+    {
+     "peca": "agua_s0",
+     "faz": "sumir",
+     "de": "f13"
+    },
+    {
+     "peca": "furo",
+     "faz": "sumir",
+     "de": "f13"
+    },
+    {
+     "peca": "pedra",
+     "faz": "sumir",
+     "de": "f13"
+    },
+    {
+     "peca": "barco",
+     "faz": "mover",
+     "desloc": [
+      0,
+      0.007,
+      0
+     ],
+     "de": "f13",
+     "ate": "f13+0.3"
+    },
+    {
+     "peca": "barco",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": 4,
+     "de": "f13",
+     "ate": "f13+0.3"
+    },
+    {
+     "peca": "bloco2",
+     "faz": "aparecer",
+     "de": "f13+0.1"
+    },
+    {
+     "peca": "bloco2",
+     "faz": "mover",
+     "desloc": [
+      0,
+      -0.1,
+      0
+     ],
+     "de": "f13:aco",
+     "ate": "f13:aco+0.3"
+    },
+    {
+     "peca": "bloco2",
+     "faz": "mover",
+     "desloc": [
+      0,
+      -0.1325,
+      0
+     ],
+     "de": "f13:aco+0.3",
+     "ate": "f13:agua"
+    },
+    {
+     "peca": "ar",
+     "faz": "aparecer",
+     "de": "f14:ar"
+    },
+    {
+     "peca": "ar",
+     "faz": "pulsar",
+     "intensidade": 0.5,
+     "de": "f14:ar",
+     "ate": "f14:fim+0.3"
+    },
+    {
+     "peca": "parede_frente",
+     "faz": "transparente",
+     "opacidade": 1,
+     "de": "f15",
+     "ate": "f15+0.4"
+    },
+    {
+     "peca": "proa",
+     "faz": "transparente",
+     "opacidade": 1,
+     "de": "f15",
+     "ate": "f15+0.4"
+    },
+    {
+     "peca": "faixa",
+     "faz": "transparente",
+     "opacidade": 1,
+     "de": "f15",
+     "ate": "f15+0.4"
+    },
+    {
+     "peca": "ar",
+     "faz": "sumir",
+     "de": "f15"
+    },
+    {
+     "peca": "barco",
+     "faz": "mover",
+     "desloc": [
+      0.03,
+      0,
+      0
+     ],
+     "de": "f15:navio",
+     "ate": "f15:fim+1.5"
+    }
+   ],
+   "acoes": [
+    {
+     "quem": "tito",
+     "olhar": "maquete",
+     "expressao": "desconfiado",
+     "de": "inicio"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "surpreso",
+     "de": "f1:da-0.3"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "fundo",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f2:bacia"
+    },
+    {
+     "quem": "tito",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f3"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "carga_i1",
+     "olhar": "maquete",
+     "expressao": "desconfiado",
+     "de": "f4:carga"
+    },
+    {
+     "quem": "tito",
+     "faz": "susto",
+     "olhar": "maquete",
+     "expressao": "medo",
+     "de": "f4:borda"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "nervoso",
+     "de": "f4:fim"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "conves",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f5:conves"
+    },
+    {
+     "quem": "tito",
+     "olhar": "maquete",
+     "expressao": "desconfiado",
+     "de": "f6"
+    },
+    {
+     "quem": "tito",
+     "faz": "maos_na_cabeca",
+     "olhar": "maquete",
+     "expressao": "medo",
+     "de": "f6:tomba",
+     "ate": "f7"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "lastro",
+     "olhar": "maquete",
+     "expressao": "determinado",
+     "de": "f7:lastro"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "nervoso",
+     "de": "f8"
+    },
+    {
+     "quem": "tito",
+     "faz": "susto",
+     "olhar": "camera",
+     "expressao": "medo",
+     "de": "f8:pedra"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "baixa1",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f9:compartimentos"
+    },
+    {
+     "quem": "tito",
+     "faz": "bracos_cruzados",
+     "olhar": "camera",
+     "expressao": "serio",
+     "de": "f10",
+     "ate": "f11"
+    },
+    {
+     "quem": "tito",
+     "faz": "maos_na_cabeca",
+     "olhar": "maquete",
+     "expressao": "medo",
+     "de": "f11:cima",
+     "ate": "f12"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "alta2",
+     "olhar": "maquete",
+     "expressao": "aliviado",
+     "de": "f12:parede"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "surpreso",
+     "de": "f13"
+    },
+    {
+     "quem": "tito",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f14"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "feliz",
+     "de": "f14:fim+0.1"
+    },
+    {
+     "quem": "tito",
+     "faz": "acenar",
+     "olhar": "camera",
+     "expressao": "feliz",
+     "de": "f15:parabens"
+    }
+   ],
+   "planos": [
+    {
+     "de": "inicio",
+     "tipo": "detalhe",
+     "camera": [
+      -0.274,
+      1.338,
+      0.658
+     ],
+     "alvo": [
+      -0.06,
+      1.14,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.3
+    },
+    {
+     "de": "f1:da-0.3",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "zoom_rapido",
+     "transicao": "chicote"
+    },
+    {
+     "de": "f2",
+     "tipo": "detalhe",
+     "camera": [
+      -0.394,
+      1.497,
+      0.684
+     ],
+     "alvo": [
+      -0.06,
+      1.25,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.3
+    },
+    {
+     "de": "f2:vira",
+     "tipo": "detalhe",
+     "camera": [
+      0.117,
+      1.495,
+      0.709
+     ],
+     "alvo": [
+      -0.06,
+      1.17,
+      0.0
+     ],
+     "movimento": "descer",
+     "intensidade": 0.3
+    },
+    {
+     "de": "f3",
+     "tipo": "detalhe",
+     "camera": [
+      -0.149,
+      1.179,
+      0.844
+     ],
+     "alvo": [
+      -0.06,
+      1.135,
+      0.0
+     ],
+     "movimento": "subir",
+     "intensidade": 0.3
+    },
+    {
+     "de": "f3:empuxo",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "travelling",
+     "intensidade": 0.25
+    },
+    {
+     "de": "f4",
+     "tipo": "detalhe",
+     "camera": [
+      -0.353,
+      1.53,
+      0.551
+     ],
+     "alvo": [
+      -0.06,
+      1.17,
+      0.0
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f4:onda",
+     "tipo": "detalhe",
+     "camera": [
+      0.077,
+      1.399,
+      0.643
+     ],
+     "alvo": [
+      -0.06,
+      1.16,
+      0.0
+     ],
+     "movimento": "tremer"
+    },
+    {
+     "de": "f4:fim",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "zoom_rapido",
+     "transicao": "chicote"
+    },
+    {
+     "de": "f5",
+     "tipo": "detalhe",
+     "camera": [
+      -0.539,
+      1.525,
+      0.74
+     ],
+     "alvo": [
+      -0.04,
+      1.2,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.35,
+     "transicao": "varrer"
+    },
+    {
+     "de": "f5:teto",
+     "tipo": "detalhe",
+     "camera": [
+      0.287,
+      1.493,
+      1.006
+     ],
+     "alvo": [
+      -0.04,
+      1.19,
+      0.0
+     ],
+     "movimento": "subir",
+     "intensidade": 0.3
+    },
+    {
+     "de": "f6",
+     "tipo": "detalhe",
+     "camera": [
+      -0.359,
+      1.458,
+      0.821
+     ],
+     "alvo": [
+      -0.06,
+      1.24,
+      0.0
+     ],
+     "movimento": "subir",
+     "intensidade": 0.3
+    },
+    {
+     "de": "f6:onda",
+     "tipo": "detalhe",
+     "camera": [
+      -0.791,
+      1.35,
+      0.103
+     ],
+     "alvo": [
+      -0.06,
+      1.22,
+      0.0
+     ],
+     "movimento": "tremer"
+    },
+    {
+     "de": "f6:tomba+0.6",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "zoom_rapido",
+     "transicao": "chicote"
+    },
+    {
+     "de": "f7",
+     "tipo": "detalhe",
+     "camera": [
+      -0.151,
+      1.257,
+      0.786
+     ],
+     "alvo": [
+      -0.04,
+      1.16,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.3,
+     "transicao": "varrer"
+    },
+    {
+     "de": "f7:barco",
+     "tipo": "detalhe",
+     "camera": [
+      -0.791,
+      1.35,
+      0.103
+     ],
+     "alvo": [
+      -0.06,
+      1.22,
+      0.0
+     ],
+     "movimento": "fixo"
+    },
+    {
+     "de": "f8",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "dolly_zoom",
+     "transicao": "chicote"
+    },
+    {
+     "de": "f8:pedra",
+     "tipo": "detalhe",
+     "camera": [
+      -0.085,
+      1.115,
+      0.587
+     ],
+     "alvo": [
+      0.04,
+      1.105,
+      0.0
+     ],
+     "movimento": "tremer"
+    },
+    {
+     "de": "f8:furo",
+     "tipo": "detalhe",
+     "camera": [
+      0.114,
+      1.147,
+      0.516
+     ],
+     "alvo": [
+      0.06,
+      1.12,
+      0.0
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f8:enche",
+     "tipo": "detalhe",
+     "camera": [
+      0.287,
+      1.493,
+      1.006
+     ],
+     "alvo": [
+      -0.04,
+      1.19,
+      0.0
+     ],
+     "movimento": "tremer"
+    },
+    {
+     "de": "f9",
+     "tipo": "detalhe",
+     "camera": [
+      -0.151,
+      1.257,
+      0.786
+     ],
+     "alvo": [
+      -0.04,
+      1.16,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": -0.3,
+     "transicao": "varrer"
+    },
+    {
+     "de": "f9:enche",
+     "tipo": "detalhe",
+     "camera": [
+      0.174,
+      1.18,
+      0.697
+     ],
+     "alvo": [
+      0.0,
+      1.13,
+      0.0
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f10",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "zoom_rapido",
+     "transicao": "chicote"
+    },
+    {
+     "de": "f10:titanic",
+     "tipo": "detalhe",
+     "camera": [
+      -0.157,
+      1.183,
+      0.643
+     ],
+     "alvo": [
+      -0.02,
+      1.125,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.25
+    },
+    {
+     "de": "f11",
+     "tipo": "detalhe",
+     "camera": [
+      -0.04,
+      1.382,
+      1.034
+     ],
+     "alvo": [
+      -0.04,
+      1.2,
+      0.0
+     ],
+     "movimento": "tremer"
+    },
+    {
+     "de": "f11:cima",
+     "tipo": "detalhe",
+     "camera": [
+      -0.157,
+      1.183,
+      0.643
+     ],
+     "alvo": [
+      -0.02,
+      1.125,
+      0.0
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f11:outra",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "travelling",
+     "intensidade": 0.25,
+     "transicao": "chicote"
+    },
+    {
+     "de": "f12",
+     "tipo": "detalhe",
+     "camera": [
+      -0.151,
+      1.257,
+      0.786
+     ],
+     "alvo": [
+      -0.04,
+      1.16,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.3,
+     "transicao": "varrer"
+    },
+    {
+     "de": "f12:fechada",
+     "tipo": "detalhe",
+     "camera": [
+      0.287,
+      1.493,
+      1.006
+     ],
+     "alvo": [
+      -0.04,
+      1.19,
+      0.0
+     ],
+     "movimento": "subir",
+     "intensidade": 0.25
+    },
+    {
+     "de": "f13",
+     "tipo": "detalhe",
+     "camera": [
+      -0.4,
+      1.236,
+      0.661
+     ],
+     "alvo": [
+      -0.15,
+      1.15,
+      0.1
+     ],
+     "movimento": "aproximar",
+     "transicao": "chicote"
+    },
+    {
+     "de": "f14",
+     "tipo": "detalhe",
+     "camera": [
+      -0.257,
+      1.313,
+      0.809
+     ],
+     "alvo": [
+      -0.04,
+      1.165,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.3,
+     "transicao": "desfoque"
+    },
+    {
+     "de": "f15",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "travelling",
+     "intensidade": 0.25,
+     "transicao": "chicote"
+    },
+    {
+     "de": "f15:navio",
+     "tipo": "detalhe",
+     "camera": [
+      0.335,
+      1.44,
+      0.855
+     ],
+     "alvo": [
+      -0.01,
+      1.21,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.4
+    }
+   ],
+   "sons": [
+    {
+     "de": "inicio+0.35",
+     "som": "agua",
+     "volume": 0.8
+    },
+    {
+     "de": "f1:pedra",
+     "som": "queda",
+     "volume": 0.5
+    },
+    {
+     "de": "f2:martelar",
+     "som": "impacto",
+     "volume": 0.6
+    },
+    {
+     "de": "f2:chapa",
+     "som": "clique",
+     "volume": 0.6
+    },
+    {
+     "de": "f2:dobrar",
+     "som": "engrenagem",
+     "volume": 0.5
+    },
+    {
+     "de": "f2:bacia+0.1",
+     "som": "agua",
+     "volume": 0.6
+    },
+    {
+     "de": "f2:flutua",
+     "som": "ding",
+     "volume": 0.7
+    },
+    {
+     "de": "f3:empurra",
+     "som": "pop",
+     "volume": 0.6
+    },
+    {
+     "de": "f3:empuxo",
+     "som": "ding",
+     "volume": 0.6
+    },
+    {
+     "de": "f4:carga",
+     "som": "pop",
+     "volume": 0.5
+    },
+    {
+     "de": "f4:afunda",
+     "som": "tensao_sobe",
+     "volume": 0.5
+    },
+    {
+     "de": "f4:onda",
+     "som": "agua",
+     "volume": 0.8
+    },
+    {
+     "de": "f4:borda",
+     "som": "impacto",
+     "volume": 0.9
+    },
+    {
+     "de": "f5:conves",
+     "som": "clique",
+     "volume": 0.7
+    },
+    {
+     "de": "f5:teto",
+     "som": "pop",
+     "volume": 0.6
+    },
+    {
+     "de": "f5:carga",
+     "som": "pop",
+     "volume": 0.6
+    },
+    {
+     "de": "f6:carga",
+     "som": "pop",
+     "volume": 0.5
+    },
+    {
+     "de": "f6:alto",
+     "som": "pop",
+     "volume": 0.5
+    },
+    {
+     "de": "f6:onda",
+     "som": "agua",
+     "volume": 0.8
+    },
+    {
+     "de": "f6:lado",
+     "som": "tensao_sobe",
+     "volume": 0.5
+    },
+    {
+     "de": "f6:tomba",
+     "som": "impacto",
+     "volume": 1.0
+    },
+    {
+     "de": "f6:tomba+0.2",
+     "som": "queda",
+     "volume": 0.6
+    },
+    {
+     "de": "f7:tanques",
+     "som": "agua",
+     "volume": 0.6
+    },
+    {
+     "de": "f7:lastro",
+     "som": "ding",
+     "volume": 0.6
+    },
+    {
+     "de": "f7:volta",
+     "som": "pop",
+     "volume": 0.4
+    },
+    {
+     "de": "f8:pedra",
+     "som": "impacto",
+     "volume": 1.0
+    },
+    {
+     "de": "f8:furo",
+     "som": "agua",
+     "volume": 0.9
+    },
+    {
+     "de": "f8:enche",
+     "som": "alarme",
+     "volume": 0.5
+    },
+    {
+     "de": "f9:salas",
+     "som": "clique",
+     "volume": 0.6
+    },
+    {
+     "de": "f9:enche",
+     "som": "agua",
+     "volume": 0.6
+    },
+    {
+     "de": "f9:outras",
+     "som": "ding",
+     "volume": 0.6
+    },
+    {
+     "de": "f10:teto",
+     "som": "tensao_sobe",
+     "volume": 0.5
+    },
+    {
+     "de": "f11:afundou",
+     "som": "queda",
+     "volume": 0.6
+    },
+    {
+     "de": "f11:cima",
+     "som": "agua",
+     "volume": 0.8
+    },
+    {
+     "de": "f11:outra",
+     "som": "agua",
+     "volume": 0.7
+    },
+    {
+     "de": "f12:parede",
+     "som": "engrenagem",
+     "volume": 0.6
+    },
+    {
+     "de": "f12:fechada",
+     "som": "ding",
+     "volume": 0.7
+    },
+    {
+     "de": "f13:aco+0.3",
+     "som": "agua",
+     "volume": 0.7
+    },
+    {
+     "de": "f13:oito",
+     "som": "clique",
+     "volume": 0.5
+    },
+    {
+     "de": "f14:ar",
+     "som": "pop",
+     "volume": 0.7
+    },
+    {
+     "de": "f15:parabens",
+     "som": "ding",
+     "volume": 0.9
+    },
+    {
+     "de": "f15:navio",
+     "som": "buzina",
+     "volume": 0.6
+    }
+   ],
+   "efeitos": [
+    {
+     "de": "f2:flutua",
+     "ate": "f2:fim+0.3",
+     "efeito": "circular",
+     "alvo": "fundo"
+    },
+    {
+     "de": "f3:afasta",
+     "ate": "f3:empuxo",
+     "efeito": "circular",
+     "alvo": "agua_afastada"
+    },
+    {
+     "de": "f4:borda",
+     "efeito": "zoom_soco"
+    },
+    {
+     "de": "f4:borda",
+     "ate": "f4:borda+0.5",
+     "efeito": "tremor",
+     "intensidade": 0.5
+    },
+    {
+     "de": "f5:conves",
+     "ate": "f5:teto",
+     "efeito": "circular",
+     "alvo": "conves"
+    },
+    {
+     "de": "f6:tomba",
+     "efeito": "zoom_soco"
+    },
+    {
+     "de": "f6:tomba",
+     "ate": "f6:tomba+0.6",
+     "efeito": "tremor",
+     "intensidade": 0.6
+    },
+    {
+     "de": "f6:tomba",
+     "ate": "f6:fim+0.3",
+     "efeito": "linhas",
+     "cor": "#FFE14A",
+     "intensidade": 0.6
+    },
+    {
+     "de": "f7:lastro",
+     "ate": "f7:barco",
+     "efeito": "circular",
+     "alvo": "lastro"
+    },
+    {
+     "de": "f8:pedra",
+     "efeito": "zoom_soco"
+    },
+    {
+     "de": "f8:pedra",
+     "ate": "f8:pedra+0.5",
+     "efeito": "tremor",
+     "intensidade": 0.6
+    },
+    {
+     "de": "f8:enche",
+     "ate": "f9",
+     "efeito": "letreiro",
+     "texto": "VAZOU!",
+     "cor": "#FF3B30",
+     "altura": 0.2
+    },
+    {
+     "de": "f9:compartimentos",
+     "ate": "f9:enche",
+     "efeito": "circular",
+     "alvo": "baixa1"
+    },
+    {
+     "de": "f11:cima",
+     "efeito": "zoom_soco"
+    },
+    {
+     "de": "f12:parede",
+     "ate": "f12:fechada",
+     "efeito": "circular",
+     "alvo": "alta2"
+    },
+    {
+     "de": "f14:ar",
+     "ate": "f14:igual",
+     "efeito": "circular",
+     "alvo": "ar"
+    },
+    {
+     "de": "f15:parabens",
+     "ate": "f15:fim+0.6",
+     "efeito": "linhas",
+     "intensidade": 0.6
+    }
+   ],
+   "rotulos": [
+    {
+     "alvo": "bloco",
+     "texto": "Aço",
+     "de": "inicio+0.2",
+     "ate": "f1:da"
+    },
+    {
+     "alvo": "fundo",
+     "texto": "Bacia",
+     "de": "f2:bacia",
+     "ate": "f2:fim"
+    },
+    {
+     "alvo": "agua_afastada",
+     "texto": "Água afastada",
+     "de": "f3:afasta",
+     "ate": "f3:empuxo"
+    },
+    {
+     "alvo": "parede_frente",
+     "texto": "Borda",
+     "de": "f4:borda",
+     "ate": "f4:fim"
+    },
+    {
+     "alvo": "conves",
+     "texto": "Convés",
+     "de": "f5:conves",
+     "ate": "f5:carga"
+    },
+    {
+     "alvo": "lastro",
+     "texto": "Lastro",
+     "de": "f7:lastro",
+     "ate": "f7:fim"
+    },
+    {
+     "alvo": "furo",
+     "texto": "Furo",
+     "de": "f8:furo",
+     "ate": "f8:enche"
+    },
+    {
+     "alvo": "baixa1",
+     "texto": "Salas fechadas",
+     "de": "f9:salas",
+     "ate": "f9:enche"
+    },
+    {
+     "alvo": "alta2",
+     "texto": "Até o convés",
+     "de": "f12:parede",
+     "ate": "f12:fim"
+    },
+    {
+     "alvo": "ar",
+     "texto": "Ar",
+     "de": "f14:ar",
+     "ate": "f14:fim"
+    }
+   ]
+  }
+ ]
+}
