@@ -174,12 +174,12 @@
         "diego": {
           "em": [
             0.0,
-            11.0
+            9.0
           ],
           "olhando": [
             0.9,
             0.6,
-            9.5
+            7.5
           ],
           "escala": 0.55,
           "segura": "lanterna",
@@ -192,11 +192,11 @@
           "de": [
             0.12,
             1.05,
-            10.8
+            8.8
           ],
           "em": [
             0.9,
-            9.6
+            7.6
           ],
           "alt": 0.45,
           "largura": 0.45,
@@ -212,7 +212,7 @@
           "para": [
             0.9,
             0.6,
-            9.6
+            7.6
           ],
           "de": "inicio"
         }
@@ -231,15 +231,15 @@
           "alvo": [
             0.0,
             0.8,
-            9.0
+            8.0
           ],
           "camera": [
-            0.3,
-            1.2,
-            1.05
+            0.05,
+            1.5,
+            0.6
           ],
           "movimento": "arco",
-          "intensidade": 0.2
+          "intensidade": 0.12
         }
       ],
       "efeitos": [
@@ -322,6 +322,7 @@
       "manchetes": [
         {
           "de": "f2",
+          "ate": "f2:Você",
           "texto": "A *ÚNICA* PASSAGEIRA"
         }
       ],
@@ -841,7 +842,7 @@
       "personagens": {
         "sofia": {
           "em": [
-            0.05,
+            0.2,
             -11.7
           ],
           "olhando": [
@@ -854,11 +855,11 @@
         },
         "vera": {
           "em": [
-            -0.18,
+            -0.3,
             -12.6
           ],
           "olhando": [
-            0.05,
+            0.2,
             0.5,
             -11.7
           ],
@@ -900,7 +901,7 @@
           "quem": "vera",
           "faz": "puxar",
           "para": [
-            0.05,
+            0.2,
             0.4,
             -11.7
           ],
@@ -912,14 +913,14 @@
           "de": "f12",
           "tipo": "medio",
           "alvo": [
-            -0.05,
-            0.6,
-            -12.1
+            0.0,
+            0.9,
+            -12.2
           ],
           "camera": [
-            0.3,
-            1.1,
-            -9.3
+            -0.35,
+            1.3,
+            -9.0
           ],
           "movimento": "zoom_rapido",
           "intensidade": 0.25
@@ -949,7 +950,7 @@
       "personagens": {
         "sofia": {
           "em": [
-            0.15,
+            0.25,
             -11.85
           ],
           "olhando": [
@@ -962,7 +963,7 @@
         },
         "vera": {
           "em": [
-            -0.18,
+            -0.3,
             -12.6
           ],
           "olhando": [
@@ -992,10 +993,6 @@
           "cor": "#FFE2A8"
         }
       ],
-      "relogio": {
-        "de": "f13",
-        "hora": "00:44"
-      },
       "rotulos": [
         {
           "alvo": "vera",
@@ -1009,11 +1006,6 @@
           "de": "f13",
           "ate": "f15",
           "texto": "A *V.* DO BILHETE"
-        },
-        {
-          "de": "f15",
-          "texto": "A CHEFE DAS *COMISSÁRIAS*",
-          "cor": "#2FD27A"
         }
       ],
       "acoes": [
@@ -1029,8 +1021,8 @@
           "tipo": "close",
           "alvo": "sofia",
           "camera": [
-            0.35,
-            0.7,
+            -0.35,
+            0.75,
             -10.2
           ],
           "movimento": "aproximar",
@@ -1042,9 +1034,9 @@
           "tipo": "close",
           "alvo": "vera",
           "camera": [
-            -0.35,
-            1.45,
-            -10.4
+            0.4,
+            1.4,
+            -10.3
           ],
           "movimento": "travelling",
           "intensidade": 0.15
@@ -1053,14 +1045,14 @@
           "de": "f15",
           "tipo": "medio",
           "alvo": [
-            -0.03,
+            0.0,
             0.9,
             -12.3
           ],
           "camera": [
-            0.05,
-            1.05,
-            -9.3
+            0.1,
+            1.25,
+            -8.6
           ],
           "movimento": "fixo"
         }
@@ -1134,14 +1126,18 @@
       "planos": [
         {
           "de": "f16",
-          "tipo": "aberto",
-          "alvo": "sofia",
+          "tipo": "medio",
+          "alvo": [
+            0.05,
+            0.85,
+            -1.6
+          ],
           "camera": [
             0.05,
-            1.3,
-            2.2
+            1.35,
+            2.6
           ],
-          "movimento": "acompanhar",
+          "movimento": "afastar",
           "intensidade": 0.2,
           "transicao": "desfoque"
         }
@@ -1270,7 +1266,7 @@
       "personagens": {
         "sofia": {
           "em": [
-            0.15,
+            0.25,
             -11.85
           ],
           "olhando": [
@@ -1283,7 +1279,7 @@
         },
         "vera": {
           "em": [
-            -0.18,
+            -0.3,
             -12.6
           ],
           "olhando": [
@@ -1313,6 +1309,10 @@
           "cor": "#FFE2A8"
         }
       ],
+      "relogio": {
+        "de": "f19",
+        "hora": "00:45"
+      },
       "manchetes": [
         {
           "de": "f19",
@@ -1337,9 +1337,9 @@
           "tipo": "close",
           "alvo": "vera",
           "camera": [
-            -0.35,
-            1.45,
-            -10.4
+            0.4,
+            1.4,
+            -10.3
           ],
           "movimento": "aproximar",
           "intensidade": 0.15
@@ -1386,7 +1386,7 @@
       "personagens": {
         "sofia": {
           "em": [
-            0.15,
+            0.25,
             -11.85
           ],
           "olhando": [
@@ -1399,7 +1399,7 @@
         },
         "vera": {
           "em": [
-            -0.18,
+            -0.3,
             -12.6
           ],
           "olhando": [
@@ -1462,17 +1462,17 @@
           "de": "f21",
           "tipo": "medio",
           "alvo": [
-            -0.03,
-            0.55,
-            -12.35
+            0.0,
+            0.9,
+            -12.3
           ],
           "camera": [
-            0.05,
-            1.05,
-            -9.3
+            0.1,
+            1.25,
+            -8.6
           ],
           "movimento": "arco",
-          "intensidade": 0.15
+          "intensidade": 0.12
         }
       ],
       "sons": [
@@ -1492,7 +1492,7 @@
       "personagens": {
         "sofia": {
           "em": [
-            0.15,
+            0.25,
             -11.85
           ],
           "olhando": [
@@ -1505,7 +1505,7 @@
         },
         "vera": {
           "em": [
-            -0.18,
+            -0.3,
             -12.6
           ],
           "olhando": [
@@ -1587,8 +1587,8 @@
           "tipo": "close",
           "alvo": "sofia",
           "camera": [
-            0.35,
-            0.7,
+            -0.35,
+            0.75,
             -10.2
           ],
           "movimento": "fixo"
@@ -1598,9 +1598,9 @@
           "tipo": "close",
           "alvo": "vera",
           "camera": [
-            -0.35,
-            1.45,
-            -10.4
+            0.4,
+            1.4,
+            -10.3
           ],
           "movimento": "aproximar",
           "intensidade": 0.2,
@@ -1612,12 +1612,12 @@
           "alvo": "sofia",
           "lado": "frente",
           "camera": [
-            0.4,
-            0.55,
-            -10.3
+            -0.35,
+            0.75,
+            -10.2
           ],
           "movimento": "dolly_zoom",
-          "intensidade": 0.6
+          "intensidade": 0.7
         }
       ],
       "efeitos": [
