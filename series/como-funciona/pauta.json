@@ -713,7 +713,8 @@
     "compartimentos fechados"
    ],
    "gancho": "Um navio de aço gigante flutua porque é quase todo ar por dentro.",
-   "status": "roteiro"
+   "status": "produzido",
+   "dia": "2026-12-01"
   },
   {
    "n": 42,
@@ -729,7 +730,7 @@
     "nível do rio"
    ],
    "gancho": "O navio sobe dezenas de metros sem motor nenhum, só com a água do próprio rio.",
-   "status": "pendente"
+   "status": "roteiro"
   },
   {
    "n": 43,
