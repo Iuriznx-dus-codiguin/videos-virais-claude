@@ -142,7 +142,8 @@
       "personalidade": "experiente, tranquilo, decidido",
       "voz": {
         "descricao": "homem brasileiro de 60 anos, voz grave e tranquila",
-        "instruct": "male, elderly, low pitch"
+        "instruct": "male, elderly, low pitch",
+        "semente": 1
       },
       "etiqueta": "CELULAR · COMANDANTE RUI",
       "visual": {
