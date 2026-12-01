@@ -1067,8 +1067,8 @@
           "alvo": "sofia",
           "camera": [
             0.25,
-            1.45,
-            2.4
+            1.7,
+            2.6
           ],
           "movimento": "travelling",
           "intensidade": 0.15

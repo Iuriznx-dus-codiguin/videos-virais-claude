@@ -691,8 +691,8 @@
           ],
           "camera": [
             0.2,
-            1.15,
-            -6.0
+            1.0,
+            -9.3
           ],
           "movimento": "aproximar",
           "intensidade": 0.25
@@ -949,13 +949,13 @@
       "personagens": {
         "sofia": {
           "em": [
-            0.12,
-            -12.15
+            0.15,
+            -11.85
           ],
           "olhando": [
             0.0,
-            0.9,
-            -9.8
+            0.8,
+            -8.0
           ],
           "escala": 0.55,
           "expressao": "nervoso"
@@ -967,8 +967,8 @@
           ],
           "olhando": [
             0.1,
-            0.9,
-            -9.8
+            1.0,
+            -8.0
           ],
           "escala": 0.55,
           "expressao": "serio"
@@ -1019,12 +1019,7 @@
       "acoes": [
         {
           "quem": "sofia",
-          "faz": "medo",
-          "de": "f13"
-        },
-        {
-          "quem": "vera",
-          "faz": "agachar",
+          "faz": "esconder",
           "de": "f13"
         }
       ],
@@ -1035,8 +1030,8 @@
           "alvo": "sofia",
           "camera": [
             0.35,
-            0.95,
-            -10.5
+            0.7,
+            -10.2
           ],
           "movimento": "aproximar",
           "intensidade": 0.15,
@@ -1047,9 +1042,9 @@
           "tipo": "close",
           "alvo": "vera",
           "camera": [
-            -0.3,
-            1.05,
-            -10.6
+            -0.35,
+            1.45,
+            -10.4
           ],
           "movimento": "travelling",
           "intensidade": 0.15
@@ -1057,11 +1052,15 @@
         {
           "de": "f15",
           "tipo": "medio",
-          "alvo": "vera",
+          "alvo": [
+            -0.03,
+            0.9,
+            -12.3
+          ],
           "camera": [
-            -0.25,
-            1.15,
-            -9.9
+            0.05,
+            1.05,
+            -9.3
           ],
           "movimento": "fixo"
         }
@@ -1076,8 +1075,8 @@
       "personagens": {
         "sofia": {
           "em": [
-            0.0,
-            -3.0
+            -0.2,
+            -3.2
           ],
           "olhando": [
             0.0,
@@ -1090,8 +1089,8 @@
         },
         "vera": {
           "em": [
-            0.05,
-            -3.9
+            0.3,
+            -3.0
           ],
           "olhando": [
             0.0,
@@ -1117,8 +1116,8 @@
           "quem": "sofia",
           "faz": "andar",
           "para": [
-            0.0,
-            -0.6
+            -0.2,
+            -0.8
           ],
           "de": "f16"
         },
@@ -1126,8 +1125,8 @@
           "quem": "vera",
           "faz": "andar",
           "para": [
-            0.05,
-            -1.5
+            0.3,
+            -0.6
           ],
           "de": "f16"
         }
@@ -1135,12 +1134,12 @@
       "planos": [
         {
           "de": "f16",
-          "tipo": "medio",
+          "tipo": "aberto",
           "alvo": "sofia",
           "camera": [
-            0.2,
+            0.05,
             1.3,
-            1.9
+            2.2
           ],
           "movimento": "acompanhar",
           "intensidade": 0.2,
@@ -1271,13 +1270,13 @@
       "personagens": {
         "sofia": {
           "em": [
-            0.12,
-            -12.15
+            0.15,
+            -11.85
           ],
           "olhando": [
             0.0,
-            0.9,
-            -9.8
+            0.8,
+            -8.0
           ],
           "escala": 0.55,
           "expressao": "surpreso"
@@ -1289,8 +1288,8 @@
           ],
           "olhando": [
             0.1,
-            0.9,
-            -9.8
+            1.0,
+            -8.0
           ],
           "escala": 0.55,
           "expressao": "serio"
@@ -1327,8 +1326,8 @@
       ],
       "acoes": [
         {
-          "quem": "vera",
-          "faz": "agachar",
+          "quem": "sofia",
+          "faz": "esconder",
           "de": "f19"
         }
       ],
@@ -1338,9 +1337,9 @@
           "tipo": "close",
           "alvo": "vera",
           "camera": [
-            -0.3,
-            1.05,
-            -10.6
+            -0.35,
+            1.45,
+            -10.4
           ],
           "movimento": "aproximar",
           "intensidade": 0.15
@@ -1387,13 +1386,13 @@
       "personagens": {
         "sofia": {
           "em": [
-            0.12,
-            -12.15
+            0.15,
+            -11.85
           ],
           "olhando": [
             0.0,
-            0.9,
-            -9.8
+            0.8,
+            -8.0
           ],
           "escala": 0.55,
           "expressao": "aliviado"
@@ -1405,8 +1404,8 @@
           ],
           "olhando": [
             0.1,
-            0.9,
-            -9.8
+            1.0,
+            -8.0
           ],
           "escala": 0.55,
           "expressao": "aliviado"
@@ -1453,8 +1452,8 @@
       ],
       "acoes": [
         {
-          "quem": "vera",
-          "faz": "agachar",
+          "quem": "sofia",
+          "faz": "esconder",
           "de": "f21"
         }
       ],
@@ -1470,7 +1469,7 @@
           "camera": [
             0.05,
             1.05,
-            -9.6
+            -9.3
           ],
           "movimento": "arco",
           "intensidade": 0.15
@@ -1493,13 +1492,13 @@
       "personagens": {
         "sofia": {
           "em": [
-            0.12,
-            -12.15
+            0.15,
+            -11.85
           ],
           "olhando": [
             0.0,
-            0.9,
-            -9.8
+            0.8,
+            -8.0
           ],
           "escala": 0.55,
           "expressao": "medo"
@@ -1511,8 +1510,8 @@
           ],
           "olhando": [
             0.1,
-            0.9,
-            -9.8
+            1.0,
+            -8.0
           ],
           "escala": 0.55,
           "expressao": "serio"
@@ -1572,13 +1571,13 @@
       ],
       "acoes": [
         {
-          "quem": "vera",
-          "faz": "agachar",
+          "quem": "sofia",
+          "faz": "esconder",
           "de": "f22"
         },
         {
           "quem": "sofia",
-          "faz": "medo",
+          "expressao": "medo",
           "de": "f24"
         }
       ],
@@ -1589,8 +1588,8 @@
           "alvo": "sofia",
           "camera": [
             0.35,
-            0.95,
-            -10.5
+            0.7,
+            -10.2
           ],
           "movimento": "fixo"
         },
@@ -1599,9 +1598,9 @@
           "tipo": "close",
           "alvo": "vera",
           "camera": [
-            -0.3,
-            1.05,
-            -10.6
+            -0.35,
+            1.45,
+            -10.4
           ],
           "movimento": "aproximar",
           "intensidade": 0.2,
@@ -1613,12 +1612,12 @@
           "alvo": "sofia",
           "lado": "frente",
           "camera": [
-            0.35,
-            0.95,
-            -10.5
+            0.4,
+            0.55,
+            -10.3
           ],
           "movimento": "dolly_zoom",
-          "intensidade": 0.8
+          "intensidade": 0.6
         }
       ],
       "efeitos": [
