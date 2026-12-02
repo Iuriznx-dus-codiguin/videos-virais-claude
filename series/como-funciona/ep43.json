@@ -1,0 +1,3960 @@
+{
+ "serie": "como-funciona",
+ "parte": 43,
+ "titulo": "Como a garrafa sabe se é quente ou gelado?",
+ "musica": "curiosidade",
+ "personagens": {
+  "dewar_inv": {
+   "nome": "James Dewar",
+   "papel": "cientista escocês; em 1892, em Londres, fez o primeiro frasco de vácuo (um pote de vidro dentro de outro, sem ar no meio) para guardar oxigênio líquido; não patenteou; não fala",
+   "visual": {
+    "altura": 1,
+    "corpo": "#37474F",
+    "cabeca": "#F5D6C0",
+    "olhos": "redondos",
+    "sobrancelhas": "grossas",
+    "acessorios": [
+     {
+      "tipo": "cabelo_curto",
+      "cor": "#E0E0E0"
+     },
+     {
+      "tipo": "bigode",
+      "cor": "#EEEEEE"
+     },
+     {
+      "tipo": "colete",
+      "cor": "#263238"
+     }
+    ]
+   }
+  }
+ },
+ "modelos": {
+  "duas_garrafas": [
+   {
+    "id": "corpo_a",
+    "forma": "cilindro",
+    "tam": [
+     0.042,
+     0.2
+    ],
+    "pos": [
+     -0.065,
+     0.1,
+     -0.03
+    ],
+    "cor": "#C62828"
+   },
+   {
+    "id": "faixa_a",
+    "forma": "cilindro",
+    "tam": [
+     0.0435,
+     0.022
+    ],
+    "pos": [
+     -0.065,
+     0.05,
+     -0.03
+    ],
+    "cor": "#ECEFF1",
+    "sem_contorno": true
+   },
+   {
+    "id": "ombro_a",
+    "forma": "cilindro",
+    "tam": [
+     0.03,
+     0.025,
+     0.042
+    ],
+    "pos": [
+     -0.065,
+     0.2125,
+     -0.03
+    ],
+    "cor": "#C62828"
+   },
+   {
+    "id": "tampa_a",
+    "forma": "cilindro",
+    "tam": [
+     0.033,
+     0.042
+    ],
+    "pos": [
+     -0.065,
+     0.246,
+     -0.03
+    ],
+    "cor": "#ECEFF1"
+   },
+   {
+    "id": "corpo_b",
+    "forma": "cilindro",
+    "tam": [
+     0.042,
+     0.2
+    ],
+    "pos": [
+     0.065,
+     0.1,
+     -0.03
+    ],
+    "cor": "#C62828"
+   },
+   {
+    "id": "faixa_b",
+    "forma": "cilindro",
+    "tam": [
+     0.0435,
+     0.022
+    ],
+    "pos": [
+     0.065,
+     0.05,
+     -0.03
+    ],
+    "cor": "#ECEFF1",
+    "sem_contorno": true
+   },
+   {
+    "id": "ombro_b",
+    "forma": "cilindro",
+    "tam": [
+     0.03,
+     0.025,
+     0.042
+    ],
+    "pos": [
+     0.065,
+     0.2125,
+     -0.03
+    ],
+    "cor": "#C62828"
+   },
+   {
+    "id": "tampa_b",
+    "forma": "cilindro",
+    "tam": [
+     0.033,
+     0.042
+    ],
+    "pos": [
+     0.065,
+     0.246,
+     -0.03
+    ],
+    "cor": "#ECEFF1"
+   },
+   {
+    "id": "xicara",
+    "forma": "cilindro",
+    "tam": [
+     0.032,
+     0.042,
+     0.025
+    ],
+    "pos": [
+     -0.065,
+     0.021,
+     0.075
+    ],
+    "cor": "#FAFAFA"
+   },
+   {
+    "id": "cafe_xic",
+    "forma": "cilindro",
+    "tam": [
+     0.0295,
+     0.004
+    ],
+    "pos": [
+     -0.065,
+     0.04,
+     0.075
+    ],
+    "cor": "#5D4037",
+    "sem_contorno": true
+   },
+   {
+    "id": "asa",
+    "forma": "toro",
+    "tam": [
+     0.012,
+     0.004
+    ],
+    "pos": [
+     -0.101,
+     0.022,
+     0.075
+    ],
+    "giro": [
+     90,
+     0,
+     0
+    ],
+    "cor": "#FAFAFA"
+   },
+   {
+    "id": "fumaca_0",
+    "forma": "esfera",
+    "tam": [
+     0.011
+    ],
+    "pos": [
+     -0.069,
+     0.065,
+     0.075
+    ],
+    "cor": "#FFFFFF",
+    "opacidade": 0.7,
+    "sem_contorno": true
+   },
+   {
+    "id": "fumaca_1",
+    "forma": "esfera",
+    "tam": [
+     0.01
+    ],
+    "pos": [
+     -0.059000000000000004,
+     0.095,
+     0.075
+    ],
+    "cor": "#FFFFFF",
+    "opacidade": 0.7,
+    "sem_contorno": true
+   },
+   {
+    "id": "fumaca_2",
+    "forma": "esfera",
+    "tam": [
+     0.009
+    ],
+    "pos": [
+     -0.068,
+     0.125,
+     0.075
+    ],
+    "cor": "#FFFFFF",
+    "opacidade": 0.7,
+    "sem_contorno": true
+   },
+   {
+    "id": "copo",
+    "forma": "cilindro",
+    "tam": [
+     0.03,
+     0.07,
+     0.026
+    ],
+    "pos": [
+     0.065,
+     0.035,
+     0.075
+    ],
+    "cor": "#B3E5FC",
+    "opacidade": 0.4,
+    "sem_contorno": true
+   },
+   {
+    "id": "suco_copo",
+    "forma": "cilindro",
+    "tam": [
+     0.027,
+     0.05,
+     0.024
+    ],
+    "pos": [
+     0.065,
+     0.027,
+     0.075
+    ],
+    "cor": "#FFA726"
+   },
+   {
+    "id": "gelo_0",
+    "forma": "caixa",
+    "tam": [
+     0.017,
+     0.017,
+     0.017
+    ],
+    "pos": [
+     0.055,
+     0.056,
+     0.079
+    ],
+    "giro": [
+     15,
+     15,
+     0
+    ],
+    "cor": "#E1F5FE",
+    "opacidade": 0.9
+   },
+   {
+    "id": "gelo_1",
+    "forma": "caixa",
+    "tam": [
+     0.017,
+     0.017,
+     0.017
+    ],
+    "pos": [
+     0.074,
+     0.056,
+     0.071
+    ],
+    "giro": [
+     -20,
+     -20,
+     0
+    ],
+    "cor": "#E1F5FE",
+    "opacidade": 0.9
+   },
+   {
+    "id": "gelo_2",
+    "forma": "caixa",
+    "tam": [
+     0.017,
+     0.017,
+     0.017
+    ],
+    "pos": [
+     0.066,
+     0.056,
+     0.087
+    ],
+    "giro": [
+     35,
+     35,
+     0
+    ],
+    "cor": "#E1F5FE",
+    "opacidade": 0.9
+   }
+  ],
+  "potes_1892": [
+   {
+    "id": "tabua",
+    "forma": "caixa",
+    "tam": [
+     0.24,
+     0.03,
+     0.1
+    ],
+    "pos": [
+     0,
+     0.015,
+     0
+    ],
+    "cor": "#6D4C41"
+   },
+   {
+    "id": "pote",
+    "forma": "cilindro",
+    "tam": [
+     0.03,
+     0.09
+    ],
+    "pos": [
+     -0.055,
+     0.075,
+     0
+    ],
+    "cor": "#B3E5FC",
+    "opacidade": 0.35,
+    "sem_contorno": true
+   },
+   {
+    "id": "liquido",
+    "forma": "cilindro",
+    "tam": [
+     0.026,
+     0.065
+    ],
+    "pos": [
+     -0.055,
+     0.0625,
+     0
+    ],
+    "cor": "#29B6F6",
+    "sem_contorno": true
+   },
+   {
+    "id": "dewar",
+    "forma": "cilindro",
+    "tam": [
+     0.04,
+     0.1
+    ],
+    "pos": [
+     0.055,
+     0.08,
+     0
+    ],
+    "cor": "#4FC3F7",
+    "opacidade": 0.3,
+    "sem_contorno": true,
+    "oculta": true
+   },
+   {
+    "id": "dewar_dentro",
+    "forma": "cilindro",
+    "tam": [
+     0.026,
+     0.092
+    ],
+    "pos": [
+     0,
+     0.004,
+     0
+    ],
+    "cor": "#B3E5FC",
+    "opacidade": 0.4,
+    "sem_contorno": true,
+    "pai": "dewar"
+   },
+   {
+    "id": "dewar_liq",
+    "forma": "cilindro",
+    "tam": [
+     0.023,
+     0.065
+    ],
+    "pos": [
+     0,
+     -0.012,
+     0
+    ],
+    "cor": "#29B6F6",
+    "sem_contorno": true,
+    "pai": "dewar"
+   },
+   {
+    "id": "dewar_tampo",
+    "forma": "cilindro",
+    "tam": [
+     0.04,
+     0.006
+    ],
+    "pos": [
+     0,
+     0.053,
+     0
+    ],
+    "cor": "#4FC3F7",
+    "pai": "dewar",
+    "sem_contorno": true
+   },
+   {
+    "id": "ar_of0",
+    "forma": "esfera",
+    "tam": [
+     0.0045
+    ],
+    "pos": [
+     -0.0257,
+     -0.03,
+     0.0215
+    ],
+    "cor": "#607D8B",
+    "pai": "dewar"
+   },
+   {
+    "id": "ar_of1",
+    "forma": "esfera",
+    "tam": [
+     0.0045
+    ],
+    "pos": [
+     -0.0087,
+     0.012,
+     0.0324
+    ],
+    "cor": "#607D8B",
+    "pai": "dewar"
+   },
+   {
+    "id": "ar_of2",
+    "forma": "esfera",
+    "tam": [
+     0.0045
+    ],
+    "pos": [
+     0.0115,
+     -0.012,
+     0.0315
+    ],
+    "cor": "#607D8B",
+    "pai": "dewar"
+   },
+   {
+    "id": "ar_of3",
+    "forma": "esfera",
+    "tam": [
+     0.0045
+    ],
+    "pos": [
+     0.0257,
+     0.025,
+     0.0215
+    ],
+    "cor": "#607D8B",
+    "pai": "dewar"
+   },
+   {
+    "id": "ar_of4",
+    "forma": "esfera",
+    "tam": [
+     0.0045
+    ],
+    "pos": [
+     -0.0192,
+     0.035,
+     0.0274
+    ],
+    "cor": "#607D8B",
+    "pai": "dewar"
+   },
+   {
+    "id": "ar_of5",
+    "forma": "esfera",
+    "tam": [
+     0.0045
+    ],
+    "pos": [
+     0.0192,
+     -0.035,
+     0.0274
+    ],
+    "cor": "#607D8B",
+    "pai": "dewar"
+   },
+   {
+    "id": "mangueira",
+    "forma": "tubo",
+    "tam": [
+     0.003
+    ],
+    "pos": [
+     0.115,
+     0.0815,
+     0.0
+    ],
+    "caminho": [
+     [
+      -0.03,
+      0.0465,
+      0.0
+     ],
+     [
+      0.0,
+      0.0685,
+      0.0
+     ],
+     [
+      0.025,
+      0.0185,
+      0.0
+     ],
+     [
+      0.03,
+      -0.0465,
+      0.0
+     ]
+    ],
+    "cor": "#5D4037",
+    "sem_contorno": true,
+    "oculta": true
+   }
+  ],
+  "garrafa_corte": [
+   {
+    "id": "fundo",
+    "forma": "caixa",
+    "tam": [
+     0.166,
+     0.34,
+     0.004
+    ],
+    "pos": [
+     0.0,
+     0.19,
+     -0.052
+    ],
+    "cor": "#1C2B33",
+    "sem_contorno": true
+   },
+   {
+    "id": "casca_d",
+    "forma": "caixa",
+    "tam": [
+     0.017,
+     0.3,
+     0.05
+    ],
+    "pos": [
+     0.0915,
+     0.15,
+     -0.025
+    ],
+    "cor": "#C62828"
+   },
+   {
+    "id": "casca_e",
+    "forma": "caixa",
+    "tam": [
+     0.017,
+     0.3,
+     0.05
+    ],
+    "pos": [
+     -0.0915,
+     0.15,
+     -0.025
+    ],
+    "cor": "#C62828"
+   },
+   {
+    "id": "casca_fundo",
+    "forma": "caixa",
+    "tam": [
+     0.2,
+     0.02,
+     0.05
+    ],
+    "pos": [
+     0.0,
+     0.01,
+     -0.025
+    ],
+    "cor": "#B71C1C"
+   },
+   {
+    "id": "casca_ombro_d",
+    "forma": "caixa",
+    "tam": [
+     0.061,
+     0.012,
+     0.05
+    ],
+    "pos": [
+     0.072,
+     0.3175,
+     -0.025
+    ],
+    "giro": [
+     0,
+     0,
+     -35.2
+    ],
+    "cor": "#C62828"
+   },
+   {
+    "id": "casca_ombro_e",
+    "forma": "caixa",
+    "tam": [
+     0.061,
+     0.012,
+     0.05
+    ],
+    "pos": [
+     -0.072,
+     0.3175,
+     -0.025
+    ],
+    "giro": [
+     0,
+     0,
+     35.2
+    ],
+    "cor": "#C62828"
+   },
+   {
+    "id": "casca_boca_d",
+    "forma": "caixa",
+    "tam": [
+     0.012,
+     0.043,
+     0.05
+    ],
+    "pos": [
+     0.046,
+     0.3465,
+     -0.025
+    ],
+    "cor": "#C62828"
+   },
+   {
+    "id": "casca_boca_e",
+    "forma": "caixa",
+    "tam": [
+     0.012,
+     0.043,
+     0.05
+    ],
+    "pos": [
+     -0.046,
+     0.3465,
+     -0.025
+    ],
+    "cor": "#C62828"
+   },
+   {
+    "id": "vidro_fora_d",
+    "forma": "caixa",
+    "tam": [
+     0.008,
+     0.252,
+     0.05
+    ],
+    "pos": [
+     0.079,
+     0.154,
+     -0.025
+    ],
+    "cor": "#4FC3F7",
+    "sem_contorno": true
+   },
+   {
+    "id": "vidro_fora_e",
+    "forma": "caixa",
+    "tam": [
+     0.008,
+     0.252,
+     0.05
+    ],
+    "pos": [
+     -0.079,
+     0.154,
+     -0.025
+    ],
+    "cor": "#4FC3F7",
+    "sem_contorno": true
+   },
+   {
+    "id": "vidro_fora_fundo",
+    "forma": "caixa",
+    "tam": [
+     0.166,
+     0.008,
+     0.05
+    ],
+    "pos": [
+     0.0,
+     0.024,
+     -0.025
+    ],
+    "cor": "#4FC3F7",
+    "sem_contorno": true
+   },
+   {
+    "id": "ombro_fora_d",
+    "forma": "caixa",
+    "tam": [
+     0.06,
+     0.008,
+     0.05
+    ],
+    "pos": [
+     0.0565,
+     0.294,
+     -0.025
+    ],
+    "giro": [
+     0,
+     0,
+     -35.4
+    ],
+    "cor": "#4FC3F7",
+    "sem_contorno": true
+   },
+   {
+    "id": "ombro_fora_e",
+    "forma": "caixa",
+    "tam": [
+     0.06,
+     0.008,
+     0.05
+    ],
+    "pos": [
+     -0.0565,
+     0.294,
+     -0.025
+    ],
+    "giro": [
+     0,
+     0,
+     35.4
+    ],
+    "cor": "#4FC3F7",
+    "sem_contorno": true
+   },
+   {
+    "id": "vidro_dentro_d",
+    "forma": "caixa",
+    "tam": [
+     0.008,
+     0.225,
+     0.05
+    ],
+    "pos": [
+     0.051,
+     0.1575,
+     -0.025
+    ],
+    "cor": "#4FC3F7",
+    "sem_contorno": true
+   },
+   {
+    "id": "vidro_dentro_e",
+    "forma": "caixa",
+    "tam": [
+     0.008,
+     0.225,
+     0.05
+    ],
+    "pos": [
+     -0.051,
+     0.1575,
+     -0.025
+    ],
+    "cor": "#4FC3F7",
+    "sem_contorno": true
+   },
+   {
+    "id": "vidro_dentro_fundo",
+    "forma": "caixa",
+    "tam": [
+     0.11,
+     0.008,
+     0.05
+    ],
+    "pos": [
+     0.0,
+     0.049,
+     -0.025
+    ],
+    "cor": "#4FC3F7",
+    "sem_contorno": true
+   },
+   {
+    "id": "ombro_dentro_d",
+    "forma": "caixa",
+    "tam": [
+     0.0398,
+     0.008,
+     0.05
+    ],
+    "pos": [
+     0.0405,
+     0.282,
+     -0.025
+    ],
+    "giro": [
+     0,
+     0,
+     -53.1
+    ],
+    "cor": "#4FC3F7",
+    "sem_contorno": true
+   },
+   {
+    "id": "ombro_dentro_e",
+    "forma": "caixa",
+    "tam": [
+     0.0398,
+     0.008,
+     0.05
+    ],
+    "pos": [
+     -0.0405,
+     0.282,
+     -0.025
+    ],
+    "giro": [
+     0,
+     0,
+     53.1
+    ],
+    "cor": "#4FC3F7",
+    "sem_contorno": true
+   },
+   {
+    "id": "gargalo_d",
+    "forma": "caixa",
+    "tam": [
+     0.009,
+     0.067,
+     0.05
+    ],
+    "pos": [
+     0.0325,
+     0.3285,
+     -0.025
+    ],
+    "cor": "#29B6F6",
+    "sem_contorno": true
+   },
+   {
+    "id": "gargalo_e",
+    "forma": "caixa",
+    "tam": [
+     0.009,
+     0.067,
+     0.05
+    ],
+    "pos": [
+     -0.0325,
+     0.3285,
+     -0.025
+    ],
+    "cor": "#29B6F6",
+    "sem_contorno": true
+   },
+   {
+    "id": "ar_fundo_d",
+    "forma": "caixa",
+    "tam": [
+     0.02,
+     0.244,
+     0.04
+    ],
+    "pos": [
+     0.065,
+     0.15,
+     -0.026
+    ],
+    "cor": "#90A4AE",
+    "sem_contorno": true
+   },
+   {
+    "id": "ar_fundo_e",
+    "forma": "caixa",
+    "tam": [
+     0.02,
+     0.244,
+     0.04
+    ],
+    "pos": [
+     -0.065,
+     0.15,
+     -0.026
+    ],
+    "cor": "#90A4AE",
+    "sem_contorno": true
+   },
+   {
+    "id": "ar_fundo_baixo",
+    "forma": "caixa",
+    "tam": [
+     0.15,
+     0.017,
+     0.04
+    ],
+    "pos": [
+     0.0,
+     0.0365,
+     -0.026
+    ],
+    "cor": "#90A4AE",
+    "sem_contorno": true
+   },
+   {
+    "id": "ar0",
+    "forma": "esfera",
+    "tam": [
+     0.0055
+    ],
+    "pos": [
+     0.065,
+     0.07,
+     0.004
+    ],
+    "cor": "#FFFFFF"
+   },
+   {
+    "id": "ar1",
+    "forma": "esfera",
+    "tam": [
+     0.0055
+    ],
+    "pos": [
+     0.065,
+     0.12,
+     0.004
+    ],
+    "cor": "#FFFFFF"
+   },
+   {
+    "id": "ar2",
+    "forma": "esfera",
+    "tam": [
+     0.0055
+    ],
+    "pos": [
+     0.065,
+     0.17,
+     0.004
+    ],
+    "cor": "#FFFFFF"
+   },
+   {
+    "id": "ar3",
+    "forma": "esfera",
+    "tam": [
+     0.0055
+    ],
+    "pos": [
+     0.065,
+     0.22,
+     0.004
+    ],
+    "cor": "#FFFFFF"
+   },
+   {
+    "id": "ar4",
+    "forma": "esfera",
+    "tam": [
+     0.0055
+    ],
+    "pos": [
+     -0.065,
+     0.09,
+     0.004
+    ],
+    "cor": "#FFFFFF"
+   },
+   {
+    "id": "ar5",
+    "forma": "esfera",
+    "tam": [
+     0.0055
+    ],
+    "pos": [
+     -0.065,
+     0.14,
+     0.004
+    ],
+    "cor": "#FFFFFF"
+   },
+   {
+    "id": "ar6",
+    "forma": "esfera",
+    "tam": [
+     0.0055
+    ],
+    "pos": [
+     -0.065,
+     0.19,
+     0.004
+    ],
+    "cor": "#FFFFFF"
+   },
+   {
+    "id": "ar7",
+    "forma": "esfera",
+    "tam": [
+     0.0055
+    ],
+    "pos": [
+     -0.065,
+     0.24,
+     0.004
+    ],
+    "cor": "#FFFFFF"
+   },
+   {
+    "id": "ar8",
+    "forma": "esfera",
+    "tam": [
+     0.0055
+    ],
+    "pos": [
+     0.025,
+     0.037,
+     0.004
+    ],
+    "cor": "#FFFFFF"
+   },
+   {
+    "id": "ar9",
+    "forma": "esfera",
+    "tam": [
+     0.0055
+    ],
+    "pos": [
+     -0.025,
+     0.037,
+     0.004
+    ],
+    "cor": "#FFFFFF"
+   },
+   {
+    "id": "cafe",
+    "forma": "caixa",
+    "tam": [
+     0.094,
+     0.197,
+     0.05
+    ],
+    "pos": [
+     0.0,
+     0.1515,
+     -0.025
+    ],
+    "cor": "#5D4037"
+   },
+   {
+    "id": "suco",
+    "forma": "caixa",
+    "tam": [
+     0.094,
+     0.197,
+     0.05
+    ],
+    "pos": [
+     0.0,
+     0.1515,
+     -0.025
+    ],
+    "cor": "#FFA726",
+    "oculta": true
+   },
+   {
+    "id": "gelo_gc0",
+    "forma": "caixa",
+    "tam": [
+     0.022,
+     0.022,
+     0.022
+    ],
+    "pos": [
+     -0.022,
+     0.0805,
+     0.006
+    ],
+    "giro": [
+     0,
+     0,
+     15
+    ],
+    "cor": "#E1F5FE",
+    "pai": "suco"
+   },
+   {
+    "id": "gelo_gc1",
+    "forma": "caixa",
+    "tam": [
+     0.022,
+     0.022,
+     0.022
+    ],
+    "pos": [
+     0.018,
+     0.0765,
+     0.006
+    ],
+    "giro": [
+     0,
+     0,
+     -20
+    ],
+    "cor": "#E1F5FE",
+    "pai": "suco"
+   },
+   {
+    "id": "gelo_gc2",
+    "forma": "caixa",
+    "tam": [
+     0.022,
+     0.022,
+     0.022
+    ],
+    "pos": [
+     0.0,
+     0.0535,
+     0.006
+    ],
+    "giro": [
+     0,
+     0,
+     35
+    ],
+    "cor": "#E1F5FE",
+    "pai": "suco"
+   },
+   {
+    "id": "espelho_in_d",
+    "forma": "caixa",
+    "tam": [
+     0.0045,
+     0.225,
+     0.05
+    ],
+    "pos": [
+     0.0572,
+     0.1575,
+     -0.025
+    ],
+    "cor": "#FFFFFF",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "espelho_in_e",
+    "forma": "caixa",
+    "tam": [
+     0.0045,
+     0.225,
+     0.05
+    ],
+    "pos": [
+     -0.0572,
+     0.1575,
+     -0.025
+    ],
+    "cor": "#FFFFFF",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "espelho_out_d",
+    "forma": "caixa",
+    "tam": [
+     0.0045,
+     0.252,
+     0.05
+    ],
+    "pos": [
+     0.0727,
+     0.154,
+     -0.025
+    ],
+    "cor": "#FFFFFF",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "espelho_out_e",
+    "forma": "caixa",
+    "tam": [
+     0.0045,
+     0.252,
+     0.05
+    ],
+    "pos": [
+     -0.0727,
+     0.154,
+     -0.025
+    ],
+    "cor": "#FFFFFF",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "tampa",
+    "forma": "caixa",
+    "tam": [
+     0.054,
+     0.06,
+     0.05
+    ],
+    "pos": [
+     0.0,
+     0.4,
+     -0.025
+    ],
+    "cor": "#546E7A",
+    "oculta": true
+   },
+   {
+    "id": "tampa_topo",
+    "forma": "caixa",
+    "tam": [
+     0.11,
+     0.026,
+     0.05
+    ],
+    "pos": [
+     0,
+     0.043,
+     0
+    ],
+    "cor": "#37474F",
+    "pai": "tampa"
+   },
+   {
+    "id": "redonda",
+    "forma": "cilindro",
+    "tam": [
+     0.103,
+     0.3
+    ],
+    "pos": [
+     0,
+     0.15,
+     -0.025
+    ],
+    "cor": "#C62828"
+   },
+   {
+    "id": "redonda_faixa",
+    "forma": "cilindro",
+    "tam": [
+     0.1045,
+     0.03
+    ],
+    "pos": [
+     0,
+     -0.08,
+     0
+    ],
+    "cor": "#ECEFF1",
+    "sem_contorno": true,
+    "pai": "redonda"
+   },
+   {
+    "id": "redonda_ombro",
+    "forma": "cilindro",
+    "tam": [
+     0.055,
+     0.035,
+     0.103
+    ],
+    "pos": [
+     0,
+     0.1675,
+     0
+    ],
+    "cor": "#C62828",
+    "pai": "redonda"
+   },
+   {
+    "id": "redonda_tampa",
+    "forma": "cilindro",
+    "tam": [
+     0.058,
+     0.055
+    ],
+    "pos": [
+     0,
+     0.2125,
+     0
+    ],
+    "cor": "#ECEFF1",
+    "pai": "redonda"
+   },
+   {
+    "id": "seta0",
+    "forma": "seta",
+    "tam": [
+     0.048,
+     0.0055
+    ],
+    "pos": [
+     0.059,
+     0.09,
+     0.014
+    ],
+    "giro": [
+     0,
+     0,
+     -90
+    ],
+    "cor": "#FF6D00",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "seta1",
+    "forma": "seta",
+    "tam": [
+     0.048,
+     0.0055
+    ],
+    "pos": [
+     0.059,
+     0.15,
+     0.014
+    ],
+    "giro": [
+     0,
+     0,
+     -90
+    ],
+    "cor": "#FF6D00",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "seta2",
+    "forma": "seta",
+    "tam": [
+     0.048,
+     0.0055
+    ],
+    "pos": [
+     0.059,
+     0.21,
+     0.014
+    ],
+    "giro": [
+     0,
+     0,
+     -90
+    ],
+    "cor": "#FF6D00",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "seta3",
+    "forma": "seta",
+    "tam": [
+     0.048,
+     0.0055
+    ],
+    "pos": [
+     -0.059,
+     0.12,
+     0.014
+    ],
+    "giro": [
+     0,
+     0,
+     90
+    ],
+    "cor": "#FF6D00",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "seta4",
+    "forma": "seta",
+    "tam": [
+     0.048,
+     0.0055
+    ],
+    "pos": [
+     -0.059,
+     0.18,
+     0.014
+    ],
+    "giro": [
+     0,
+     0,
+     90
+    ],
+    "cor": "#FF6D00",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "seta5",
+    "forma": "seta",
+    "tam": [
+     0.048,
+     0.0055
+    ],
+    "pos": [
+     -0.059,
+     0.235,
+     0.014
+    ],
+    "giro": [
+     0,
+     0,
+     90
+    ],
+    "cor": "#FF6D00",
+    "oculta": true,
+    "sem_contorno": true
+   }
+  ]
+ },
+ "falas": [
+  {
+   "id": "f1",
+   "quem": "tito",
+   "texto": "A mesma garrafa segura café QUENTE e suco GELADO. Como ela sabe qual é qual?",
+   "tom": "surpreso"
+  },
+  {
+   "id": "f2",
+   "quem": "tito",
+   "texto": "Tudo começou num laboratório, com um frio de mais de cento e oitenta graus abaixo de ZERO.",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f3",
+   "quem": "tito",
+   "texto": "Em 1892, em Londres, James Dewar transformava o oxigênio em LÍQUIDO, de tão gelado.",
+   "off": true
+  },
+  {
+   "id": "f4",
+   "quem": "tito",
+   "texto": "MAS num pote comum, o calor da sala entrava, e o líquido fervia e SUMIA.",
+   "off": true,
+   "tom": "tenso"
+  },
+  {
+   "id": "f5",
+   "quem": "tito",
+   "texto": "Então ele pôs um pote dentro do outro e tirou todo o AR do meio. E o líquido parou de ferver.",
+   "off": true,
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f6",
+   "quem": "tito",
+   "texto": "Funciona assim: o calor passa ENCOSTANDO, do café para o vidro, do vidro para o ar, e daí para fora."
+  },
+  {
+   "id": "f7",
+   "quem": "tito",
+   "texto": "Sem ar no meio, o calor não tem em que encostar. Esse espaço vazio é o VÁCUO.",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f8",
+   "quem": "tito",
+   "texto": "MAS o calor também VOA, igual ao calor do sol, que atravessa o espaço vazio.",
+   "tom": "tenso"
+  },
+  {
+   "id": "f9",
+   "quem": "tito",
+   "texto": "Por isso o vidro é ESPELHADO por dentro: o calor bate e volta para o café."
+  },
+  {
+   "id": "f10",
+   "quem": "tito",
+   "texto": "SÓ QUE os dois vidros se juntam lá em cima, no gargalo. E por ali o calor ESCAPA.",
+   "tom": "tenso"
+  },
+  {
+   "id": "f11",
+   "quem": "tito",
+   "texto": "Por isso o gargalo é fininho, e a TAMPA é grossa, para tapar essa saída.",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f12",
+   "quem": "tito",
+   "texto": "E com suco gelado, é o contrário: o calor de FORA bate no espelho e não entra."
+  },
+  {
+   "id": "f13",
+   "quem": "tito",
+   "texto": "MAS o Dewar não patenteou. Dois alemães patentearam a garrafa e venderam com o nome THERMOS.",
+   "off": true
+  },
+  {
+   "id": "f14",
+   "quem": "tito",
+   "texto": "Ele foi à justiça contra eles. E PERDEU.",
+   "off": true,
+   "tom": "surpreso",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f15",
+   "quem": "tito",
+   "texto": "A garrafa nunca soube o que tem dentro. Ela só não deixa o calor PASSAR, nem para sair, nem para entrar.",
+   "tom": "feliz"
+  }
+ ],
+ "chamada": {
+  "pergunta": "E o cinto de segurança? Por que ele só trava no tranco?",
+  "texto": "Comenta",
+  "destaque": "CINTO"
+ },
+ "postagem": {
+  "titulo": "Como funciona a garrafa térmica? O truque do vácuo",
+  "descricao": "Como funciona a garrafa térmica por dentro: o vácuo entre dois vidros, o espelho que devolve o calor e a tampa no gargalo. E James Dewar, que inventou a garrafa em 1892 para guardar oxigênio líquido e perdeu o nome dela na justiça.",
+  "hashtags": [
+   "comofunciona",
+   "garrafatermica",
+   "vacuo",
+   "ciencia",
+   "curiosidades"
+  ],
+  "comentario": "O inventor da garrafa térmica não patenteou e ficou sem o nome dela. Você conhecia essa história?",
+  "capa": "f10:escapa+0.2"
+ },
+ "cenas": [
+  {
+   "id": "gancho",
+   "cenario": "estudio",
+   "ambiente": "estudio",
+   "filtro": "vivo",
+   "personagens": {
+    "tito": {
+     "em": "apresentador",
+     "olhando": "maquete",
+     "expressao": "desconfiado"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "maquete",
+     "modelo": "duas_garrafas",
+     "em": "pedestal"
+    }
+   ],
+   "cartoes": [
+    {
+     "de": "f2:frio",
+     "ate": "f2:fim+0.2",
+     "grande": "# °C",
+     "contar": [
+      20,
+      -183
+     ],
+     "pequeno": "oxigênio líquido"
+    }
+   ],
+   "animacoes": [
+    {
+     "peca": "duas_garrafas",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 8,
+     "velocidade": 0.45,
+     "intensidade": 0.24,
+     "de": "inicio",
+     "ate": "f2:fim+0.5",
+     "caminho": [
+      [
+       -0.065,
+       0.05,
+       0.075
+      ],
+      [
+       -0.057,
+       0.09,
+       0.075
+      ],
+      [
+       -0.071,
+       0.13,
+       0.075
+      ],
+      [
+       -0.061,
+       0.18,
+       0.075
+      ]
+     ]
+    },
+    {
+     "peca": "duas_garrafas",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 6,
+     "velocidade": 0.38,
+     "intensidade": 0.2,
+     "de": "inicio",
+     "ate": "f2:fim+0.5",
+     "caminho": [
+      [
+       -0.053,
+       0.06,
+       0.069
+      ],
+      [
+       -0.045,
+       0.1,
+       0.069
+      ],
+      [
+       -0.059,
+       0.14,
+       0.069
+      ],
+      [
+       -0.049,
+       0.19,
+       0.069
+      ]
+     ]
+    },
+    {
+     "peca": "gelo_0",
+     "faz": "tremer",
+     "intensidade": 0.25,
+     "de": "inicio",
+     "ate": "f1:fim"
+    },
+    {
+     "peca": "gelo_1",
+     "faz": "tremer",
+     "intensidade": 0.25,
+     "de": "inicio",
+     "ate": "f1:fim"
+    },
+    {
+     "peca": "gelo_2",
+     "faz": "tremer",
+     "intensidade": 0.25,
+     "de": "inicio",
+     "ate": "f1:fim"
+    },
+    {
+     "peca": "fumaca_0",
+     "faz": "sumir",
+     "de": "inicio+1.40"
+    },
+    {
+     "peca": "fumaca_1",
+     "faz": "sumir",
+     "de": "inicio+1.55"
+    },
+    {
+     "peca": "fumaca_2",
+     "faz": "sumir",
+     "de": "inicio+1.70"
+    }
+   ],
+   "acoes": [
+    {
+     "quem": "tito",
+     "olhar": "maquete",
+     "expressao": "desconfiado",
+     "de": "inicio"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "xicara",
+     "olhar": "maquete",
+     "expressao": "surpreso",
+     "de": "f1:quente"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "desconfiado",
+     "de": "f1:como"
+    },
+    {
+     "quem": "tito",
+     "faz": "tremer",
+     "olhar": "camera",
+     "expressao": "surpreso",
+     "de": "f2:frio",
+     "ate": "f2:fim"
+    }
+   ],
+   "planos": [
+    {
+     "de": "inicio",
+     "tipo": "detalhe",
+     "camera": [
+      0.132,
+      1.272,
+      0.781
+     ],
+     "alvo": [
+      0.0,
+      1.11,
+      0.03
+     ],
+     "movimento": "arco",
+     "intensidade": 0.4
+    },
+    {
+     "de": "f1:quente",
+     "tipo": "detalhe",
+     "camera": [
+      -0.065,
+      1.156,
+      0.521
+     ],
+     "alvo": [
+      -0.065,
+      1.045,
+      0.075
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f1:gelado",
+     "tipo": "detalhe",
+     "camera": [
+      0.065,
+      1.151,
+      0.502
+     ],
+     "alvo": [
+      0.065,
+      1.045,
+      0.075
+     ],
+     "movimento": "arco",
+     "intensidade": -0.35
+    },
+    {
+     "de": "f1:como",
+     "tipo": "detalhe",
+     "camera": [
+      -0.238,
+      1.294,
+      0.956
+     ],
+     "alvo": [
+      0.0,
+      1.12,
+      0.0
+     ],
+     "movimento": "zoom_rapido"
+    },
+    {
+     "de": "f2",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "travelling",
+     "intensidade": 0.3,
+     "transicao": "chicote"
+    }
+   ],
+   "sons": [
+    {
+     "de": "inicio",
+     "som": "clique",
+     "volume": 0.5
+    },
+    {
+     "de": "f1:quente",
+     "som": "chiado",
+     "volume": 0.35
+    },
+    {
+     "de": "f1:gelado",
+     "som": "clique",
+     "volume": 0.6
+    },
+    {
+     "de": "f1:como",
+     "som": "pop",
+     "volume": 0.6
+    },
+    {
+     "de": "f2:frio",
+     "som": "sopro",
+     "volume": 0.6
+    }
+   ],
+   "efeitos": [
+    {
+     "de": "f1:como",
+     "efeito": "zoom_soco"
+    },
+    {
+     "de": "f2:frio",
+     "ate": "f2:fim",
+     "efeito": "vinheta",
+     "intensidade": 0.4
+    }
+   ],
+   "rotulos": [
+    {
+     "alvo": "xicara",
+     "texto": "Quente",
+     "de": "f1:quente",
+     "ate": "f1:como"
+    },
+    {
+     "alvo": "copo",
+     "texto": "Gelado",
+     "de": "f1:gelado",
+     "ate": "f1:como"
+    }
+   ]
+  },
+  {
+   "id": "londres_1892",
+   "cenario": "oficina",
+   "ambiente": "oficina",
+   "filtro": "sepia",
+   "de": "f3",
+   "personagens": {
+    "dewar_inv": {
+     "em": [
+      -1.0,
+      -0.3
+     ],
+     "olhando": [
+      1.2,
+      2.2,
+      3.0
+     ],
+     "expressao": "serio"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "maquete",
+     "modelo": "potes_1892",
+     "em": [
+      0,
+      -1.05
+     ],
+     "alt": 0.92,
+     "escala": 1.5
+    }
+   ],
+   "cartoes": [
+    {
+     "de": "f3:dewar",
+     "ate": "f3:fim",
+     "grande": "1892",
+     "pequeno": "James Dewar · Londres"
+    }
+   ],
+   "animacoes": [
+    {
+     "peca": "potes_1892",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 6,
+     "velocidade": 0.3,
+     "intensidade": 0.22,
+     "de": "f3:oxigenio",
+     "ate": "f4:sala",
+     "caminho": [
+      [
+       -0.027,
+       0.122,
+       0.012
+      ],
+      [
+       -0.019,
+       0.09,
+       0.016
+      ],
+      [
+       -0.015,
+       0.05,
+       0.02
+      ],
+      [
+       -0.005,
+       0.034,
+       0.03
+      ]
+     ]
+    },
+    {
+     "peca": "potes_1892",
+     "faz": "fluxo",
+     "tipo": "calor",
+     "quantidade": 6,
+     "velocidade": 0.6,
+     "intensidade": 0.28,
+     "de": "f4:calor",
+     "ate": "f4:fim",
+     "caminho": [
+      [
+       0.045,
+       0.07,
+       0.03
+      ],
+      [
+       -0.025,
+       0.065,
+       0.01
+      ]
+     ]
+    },
+    {
+     "peca": "potes_1892",
+     "faz": "fluxo",
+     "tipo": "calor",
+     "quantidade": 6,
+     "velocidade": 0.6,
+     "intensidade": 0.28,
+     "de": "f4:calor+0.2",
+     "ate": "f4:fim",
+     "caminho": [
+      [
+       -0.145,
+       0.09,
+       0.03
+      ],
+      [
+       -0.085,
+       0.08,
+       0.01
+      ]
+     ]
+    },
+    {
+     "peca": "potes_1892",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 12,
+     "velocidade": 0.9,
+     "intensidade": 0.28,
+     "de": "f4:fervia",
+     "ate": "f5:pote",
+     "caminho": [
+      [
+       -0.055,
+       0.04,
+       0.004
+      ],
+      [
+       -0.055,
+       0.1,
+       0.004
+      ],
+      [
+       -0.051,
+       0.15,
+       0.0
+      ],
+      [
+       -0.043,
+       0.21,
+       0.0
+      ]
+     ]
+    },
+    {
+     "peca": "liquido",
+     "faz": "tremer",
+     "intensidade": 0.3,
+     "de": "f4:fervia",
+     "ate": "f4:fim"
+    },
+    {
+     "peca": "liquido",
+     "faz": "mover",
+     "desloc": [
+      0,
+      -0.05,
+      0
+     ],
+     "de": "f4:fervia",
+     "ate": "f4:fim+0.3"
+    },
+    {
+     "peca": "dewar",
+     "faz": "aparecer",
+     "de": "f5:pote"
+    },
+    {
+     "peca": "mangueira",
+     "faz": "aparecer",
+     "de": "f5:tirou"
+    },
+    {
+     "peca": "mangueira",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 8,
+     "velocidade": 0.9,
+     "intensidade": 0.25,
+     "de": "f5:tirou",
+     "ate": "f5:fim+0.4"
+    },
+    {
+     "peca": "ar_of0",
+     "faz": "sumir",
+     "de": "f5:ar+0.00"
+    },
+    {
+     "peca": "ar_of1",
+     "faz": "sumir",
+     "de": "f5:ar+0.12"
+    },
+    {
+     "peca": "ar_of2",
+     "faz": "sumir",
+     "de": "f5:ar+0.24"
+    },
+    {
+     "peca": "ar_of3",
+     "faz": "sumir",
+     "de": "f5:ar+0.36"
+    },
+    {
+     "peca": "ar_of4",
+     "faz": "sumir",
+     "de": "f5:ar+0.48"
+    },
+    {
+     "peca": "ar_of5",
+     "faz": "sumir",
+     "de": "f5:ar+0.60"
+    }
+   ],
+   "acoes": [
+    {
+     "quem": "dewar_inv",
+     "faz": "virar",
+     "para": [
+      0.45,
+      2.75,
+      3.3
+     ],
+     "olhar": "camera",
+     "expressao": "serio",
+     "de": "f3"
+    },
+    {
+     "quem": "dewar_inv",
+     "faz": "estender_mao",
+     "para": "potes_1892",
+     "olhar": "potes_1892",
+     "expressao": "feliz",
+     "de": "f3:liquido"
+    },
+    {
+     "quem": "dewar_inv",
+     "olhar": "potes_1892",
+     "expressao": "serio",
+     "de": "f4"
+    },
+    {
+     "quem": "dewar_inv",
+     "faz": "virar",
+     "para": [
+      0.3,
+      2.85,
+      2.2
+     ],
+     "olhar": "camera",
+     "expressao": "surpreso",
+     "de": "f4:fervia-0.4"
+    },
+    {
+     "quem": "dewar_inv",
+     "faz": "maos_na_cabeca",
+     "olhar": "camera",
+     "expressao": "nervoso",
+     "de": "f4:sumia",
+     "ate": "f5"
+    },
+    {
+     "quem": "dewar_inv",
+     "faz": "estender_mao",
+     "para": "potes_1892",
+     "olhar": "potes_1892",
+     "expressao": "determinado",
+     "de": "f5:pote"
+    },
+    {
+     "quem": "dewar_inv",
+     "faz": "acenar",
+     "olhar": "camera",
+     "expressao": "feliz",
+     "de": "f5:parou"
+    }
+   ],
+   "planos": [
+    {
+     "de": "inicio",
+     "tipo": "aberto",
+     "camera": [
+      0.9,
+      2.85,
+      3.9
+     ],
+     "alvo": [
+      -0.4,
+      2.2,
+      -0.7
+     ],
+     "movimento": "arco",
+     "intensidade": 0.6,
+     "transicao": "desfoque"
+    },
+    {
+     "de": "f3:dewar",
+     "tipo": "medio",
+     "camera": [
+      0.45,
+      2.75,
+      3.3
+     ],
+     "alvo": "dewar_inv",
+     "movimento": "travelling",
+     "intensidade": 0.3
+    },
+    {
+     "de": "f3:oxigenio",
+     "tipo": "detalhe",
+     "camera": [
+      -0.038,
+      1.16,
+      -0.36
+     ],
+     "alvo": [
+      -0.083,
+      1.032,
+      -1.05
+     ],
+     "movimento": "arco",
+     "intensidade": 0.4
+    },
+    {
+     "de": "f4:calor",
+     "tipo": "detalhe",
+     "camera": [
+      0.0,
+      1.22,
+      -0.12
+     ],
+     "alvo": [
+      0.0,
+      1.04,
+      -1.05
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f4:fervia",
+     "tipo": "close",
+     "camera": [
+      0.3,
+      2.85,
+      2.2
+     ],
+     "alvo": "dewar_inv",
+     "movimento": "zoom_rapido"
+    },
+    {
+     "de": "f4:sumia",
+     "tipo": "detalhe",
+     "camera": [
+      -0.038,
+      1.16,
+      -0.36
+     ],
+     "alvo": [
+      -0.083,
+      1.032,
+      -1.05
+     ],
+     "movimento": "tremer"
+    },
+    {
+     "de": "f5",
+     "tipo": "detalhe",
+     "camera": [
+      0.0,
+      1.22,
+      -0.12
+     ],
+     "alvo": [
+      0.0,
+      1.04,
+      -1.05
+     ],
+     "movimento": "arco",
+     "intensidade": -0.3
+    },
+    {
+     "de": "f5:tirou",
+     "tipo": "detalhe",
+     "camera": [
+      0.038,
+      1.175,
+      -0.3
+     ],
+     "alvo": [
+      0.101,
+      1.048,
+      -1.05
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f5:parou",
+     "tipo": "medio",
+     "camera": [
+      0.45,
+      2.75,
+      3.3
+     ],
+     "alvo": "dewar_inv",
+     "movimento": "travelling",
+     "intensidade": -0.3
+    }
+   ],
+   "sons": [
+    {
+     "de": "f3:dewar",
+     "som": "pop",
+     "volume": 0.6
+    },
+    {
+     "de": "f3:liquido",
+     "som": "sopro",
+     "volume": 0.5
+    },
+    {
+     "de": "f4:mas",
+     "som": "tensao_sobe",
+     "volume": 0.5
+    },
+    {
+     "de": "f4:fervia",
+     "som": "chiado",
+     "volume": 0.6
+    },
+    {
+     "de": "f4:sumia",
+     "som": "impacto",
+     "volume": 0.6
+    },
+    {
+     "de": "f5:pote",
+     "som": "pop",
+     "volume": 0.7
+    },
+    {
+     "de": "f5:tirou",
+     "som": "sopro",
+     "volume": 0.6
+    },
+    {
+     "de": "f5:parou",
+     "som": "ding",
+     "volume": 0.7
+    }
+   ],
+   "efeitos": [
+    {
+     "de": "f4:sumia",
+     "efeito": "zoom_soco"
+    },
+    {
+     "de": "f4:sumia",
+     "ate": "f4:sumia+0.4",
+     "efeito": "tremor",
+     "intensidade": 0.35
+    },
+    {
+     "de": "f5:pote",
+     "ate": "f5:ar",
+     "efeito": "circular",
+     "alvo": "dewar"
+    }
+   ],
+   "rotulos": [
+    {
+     "alvo": "liquido",
+     "texto": "Oxigênio",
+     "de": "f3:oxigenio",
+     "ate": "f3:fim"
+    },
+    {
+     "alvo": "dewar",
+     "texto": "Pote duplo",
+     "de": "f5:pote",
+     "ate": "f5:ar"
+    },
+    {
+     "alvo": "mangueira",
+     "texto": "Sem ar",
+     "de": "f5:ar",
+     "ate": "f5:fim+0.3"
+    }
+   ]
+  },
+  {
+   "id": "por_dentro",
+   "cenario": "estudio",
+   "ambiente": "estudio",
+   "filtro": "vivo",
+   "de": "f6",
+   "personagens": {
+    "tito": {
+     "em": "apresentador",
+     "olhando": "maquete",
+     "expressao": "feliz"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "maquete",
+     "modelo": "garrafa_corte",
+     "em": "pedestal"
+    }
+   ],
+   "cartoes": [
+    {
+     "de": "f7:vacuo",
+     "ate": "f7:fim+0.3",
+     "grande": "VÁCUO",
+     "pequeno": "espaço sem ar"
+    }
+   ],
+   "animacoes": [
+    {
+     "peca": "redonda",
+     "faz": "sumir",
+     "de": "f6:assim"
+    },
+    {
+     "peca": "garrafa_corte",
+     "faz": "fluxo",
+     "tipo": "calor",
+     "quantidade": 10,
+     "velocidade": 0.3,
+     "intensidade": 0.26,
+     "de": "f6:encostando",
+     "ate": "f7:ar",
+     "caminho": [
+      [
+       0.025,
+       0.15,
+       0.016
+      ],
+      [
+       0.051,
+       0.15,
+       0.016
+      ],
+      [
+       0.065,
+       0.152,
+       0.016
+      ],
+      [
+       0.079,
+       0.152,
+       0.016
+      ],
+      [
+       0.094,
+       0.154,
+       0.016
+      ],
+      [
+       0.21,
+       0.16,
+       0.016
+      ]
+     ]
+    },
+    {
+     "peca": "garrafa_corte",
+     "faz": "fluxo",
+     "tipo": "calor",
+     "quantidade": 10,
+     "velocidade": 0.3,
+     "intensidade": 0.26,
+     "de": "f6:encostando+0.3",
+     "ate": "f7:ar",
+     "caminho": [
+      [
+       -0.025,
+       0.11,
+       0.016
+      ],
+      [
+       -0.051,
+       0.11,
+       0.016
+      ],
+      [
+       -0.065,
+       0.112,
+       0.016
+      ],
+      [
+       -0.079,
+       0.112,
+       0.016
+      ],
+      [
+       -0.094,
+       0.114,
+       0.016
+      ],
+      [
+       -0.21,
+       0.12,
+       0.016
+      ]
+     ]
+    },
+    {
+     "peca": "ar0",
+     "faz": "tremer",
+     "intensidade": 0.3,
+     "de": "f6:ar",
+     "ate": "f7"
+    },
+    {
+     "peca": "ar1",
+     "faz": "tremer",
+     "intensidade": 0.3,
+     "de": "f6:ar",
+     "ate": "f7"
+    },
+    {
+     "peca": "ar2",
+     "faz": "tremer",
+     "intensidade": 0.3,
+     "de": "f6:ar",
+     "ate": "f7"
+    },
+    {
+     "peca": "ar3",
+     "faz": "tremer",
+     "intensidade": 0.3,
+     "de": "f6:ar",
+     "ate": "f7"
+    },
+    {
+     "peca": "ar4",
+     "faz": "tremer",
+     "intensidade": 0.3,
+     "de": "f6:ar",
+     "ate": "f7"
+    },
+    {
+     "peca": "ar5",
+     "faz": "tremer",
+     "intensidade": 0.3,
+     "de": "f6:ar",
+     "ate": "f7"
+    },
+    {
+     "peca": "ar6",
+     "faz": "tremer",
+     "intensidade": 0.3,
+     "de": "f6:ar",
+     "ate": "f7"
+    },
+    {
+     "peca": "ar7",
+     "faz": "tremer",
+     "intensidade": 0.3,
+     "de": "f6:ar",
+     "ate": "f7"
+    },
+    {
+     "peca": "ar8",
+     "faz": "tremer",
+     "intensidade": 0.3,
+     "de": "f6:ar",
+     "ate": "f7"
+    },
+    {
+     "peca": "ar9",
+     "faz": "tremer",
+     "intensidade": 0.3,
+     "de": "f6:ar",
+     "ate": "f7"
+    },
+    {
+     "peca": "ar0",
+     "faz": "sumir",
+     "de": "f7:meio+0.00"
+    },
+    {
+     "peca": "ar1",
+     "faz": "sumir",
+     "de": "f7:meio+0.09"
+    },
+    {
+     "peca": "ar2",
+     "faz": "sumir",
+     "de": "f7:meio+0.18"
+    },
+    {
+     "peca": "ar3",
+     "faz": "sumir",
+     "de": "f7:meio+0.27"
+    },
+    {
+     "peca": "ar4",
+     "faz": "sumir",
+     "de": "f7:meio+0.36"
+    },
+    {
+     "peca": "ar5",
+     "faz": "sumir",
+     "de": "f7:meio+0.45"
+    },
+    {
+     "peca": "ar6",
+     "faz": "sumir",
+     "de": "f7:meio+0.54"
+    },
+    {
+     "peca": "ar7",
+     "faz": "sumir",
+     "de": "f7:meio+0.63"
+    },
+    {
+     "peca": "ar8",
+     "faz": "sumir",
+     "de": "f7:meio+0.72"
+    },
+    {
+     "peca": "ar9",
+     "faz": "sumir",
+     "de": "f7:meio+0.81"
+    },
+    {
+     "peca": "ar_fundo_d",
+     "faz": "sumir",
+     "de": "f7:meio+0.95"
+    },
+    {
+     "peca": "ar_fundo_e",
+     "faz": "sumir",
+     "de": "f7:meio+0.95"
+    },
+    {
+     "peca": "ar_fundo_baixo",
+     "faz": "sumir",
+     "de": "f7:meio+0.95"
+    },
+    {
+     "peca": "seta0",
+     "faz": "aparecer",
+     "de": "f8:voa+0.00"
+    },
+    {
+     "peca": "seta1",
+     "faz": "aparecer",
+     "de": "f8:voa+0.15"
+    },
+    {
+     "peca": "seta2",
+     "faz": "aparecer",
+     "de": "f8:voa+0.30"
+    },
+    {
+     "peca": "seta3",
+     "faz": "aparecer",
+     "de": "f8:voa+0.00"
+    },
+    {
+     "peca": "seta4",
+     "faz": "aparecer",
+     "de": "f8:voa+0.15"
+    },
+    {
+     "peca": "seta5",
+     "faz": "aparecer",
+     "de": "f8:voa+0.30"
+    },
+    {
+     "peca": "seta0",
+     "faz": "mover",
+     "desloc": [
+      0.17,
+      0,
+      0
+     ],
+     "de": "f8:voa+0.20",
+     "ate": "f8:sol+0.00"
+    },
+    {
+     "peca": "seta1",
+     "faz": "mover",
+     "desloc": [
+      0.17,
+      0,
+      0
+     ],
+     "de": "f8:voa+0.35",
+     "ate": "f8:sol+0.15"
+    },
+    {
+     "peca": "seta2",
+     "faz": "mover",
+     "desloc": [
+      0.17,
+      0,
+      0
+     ],
+     "de": "f8:voa+0.50",
+     "ate": "f8:sol+0.30"
+    },
+    {
+     "peca": "seta3",
+     "faz": "mover",
+     "desloc": [
+      -0.17,
+      0,
+      0
+     ],
+     "de": "f8:voa+0.20",
+     "ate": "f8:sol+0.00"
+    },
+    {
+     "peca": "seta4",
+     "faz": "mover",
+     "desloc": [
+      -0.17,
+      0,
+      0
+     ],
+     "de": "f8:voa+0.35",
+     "ate": "f8:sol+0.15"
+    },
+    {
+     "peca": "seta5",
+     "faz": "mover",
+     "desloc": [
+      -0.17,
+      0,
+      0
+     ],
+     "de": "f8:voa+0.50",
+     "ate": "f8:sol+0.30"
+    },
+    {
+     "peca": "seta0",
+     "faz": "sumir",
+     "de": "f8:fim"
+    },
+    {
+     "peca": "seta1",
+     "faz": "sumir",
+     "de": "f8:fim"
+    },
+    {
+     "peca": "seta2",
+     "faz": "sumir",
+     "de": "f8:fim"
+    },
+    {
+     "peca": "seta3",
+     "faz": "sumir",
+     "de": "f8:fim"
+    },
+    {
+     "peca": "seta4",
+     "faz": "sumir",
+     "de": "f8:fim"
+    },
+    {
+     "peca": "seta5",
+     "faz": "sumir",
+     "de": "f8:fim"
+    },
+    {
+     "peca": "garrafa_corte",
+     "faz": "fluxo",
+     "tipo": "calor",
+     "quantidade": 8,
+     "velocidade": 0.9,
+     "intensidade": 0.26,
+     "de": "f8:sol",
+     "ate": "f8:fim+0.3",
+     "caminho": [
+      [
+       0.051,
+       0.12,
+       0.016
+      ],
+      [
+       0.24,
+       0.12,
+       0.016
+      ]
+     ]
+    },
+    {
+     "peca": "garrafa_corte",
+     "faz": "fluxo",
+     "tipo": "calor",
+     "quantidade": 8,
+     "velocidade": 0.9,
+     "intensidade": 0.26,
+     "de": "f8:sol",
+     "ate": "f8:fim+0.3",
+     "caminho": [
+      [
+       -0.051,
+       0.2,
+       0.016
+      ],
+      [
+       -0.24,
+       0.2,
+       0.016
+      ]
+     ]
+    },
+    {
+     "peca": "espelho_in_d",
+     "faz": "crescer",
+     "de": "f9:espelhado",
+     "ate": "f9:espelhado+0.6"
+    },
+    {
+     "peca": "espelho_in_e",
+     "faz": "crescer",
+     "de": "f9:espelhado",
+     "ate": "f9:espelhado+0.6"
+    },
+    {
+     "peca": "espelho_out_d",
+     "faz": "crescer",
+     "de": "f9:espelhado+0.2",
+     "ate": "f9:espelhado+0.8"
+    },
+    {
+     "peca": "espelho_out_e",
+     "faz": "crescer",
+     "de": "f9:espelhado+0.2",
+     "ate": "f9:espelhado+0.8"
+    },
+    {
+     "peca": "garrafa_corte",
+     "faz": "fluxo",
+     "tipo": "calor",
+     "quantidade": 8,
+     "velocidade": 0.55,
+     "intensidade": 0.26,
+     "de": "f9:bate",
+     "ate": "f9:fim+0.4",
+     "caminho": [
+      [
+       0.012,
+       0.11,
+       0.016
+      ],
+      [
+       0.056,
+       0.15,
+       0.016
+      ],
+      [
+       0.012,
+       0.19,
+       0.016
+      ]
+     ]
+    },
+    {
+     "peca": "garrafa_corte",
+     "faz": "fluxo",
+     "tipo": "calor",
+     "quantidade": 8,
+     "velocidade": 0.55,
+     "intensidade": 0.26,
+     "de": "f9:bate+0.2",
+     "ate": "f9:fim+0.4",
+     "caminho": [
+      [
+       -0.012,
+       0.14,
+       0.016
+      ],
+      [
+       -0.056,
+       0.18,
+       0.016
+      ],
+      [
+       -0.012,
+       0.22,
+       0.016
+      ]
+     ]
+    },
+    {
+     "peca": "garrafa_corte",
+     "faz": "fluxo",
+     "tipo": "calor",
+     "quantidade": 10,
+     "velocidade": 0.6,
+     "intensidade": 0.26,
+     "de": "f10:escapa",
+     "ate": "f11:tampa",
+     "caminho": [
+      [
+       0.0,
+       0.25,
+       0.016
+      ],
+      [
+       0.0,
+       0.33,
+       0.016
+      ],
+      [
+       0.004,
+       0.4,
+       0.016
+      ],
+      [
+       0.03,
+       0.47,
+       0.016
+      ]
+     ]
+    },
+    {
+     "peca": "garrafa_corte",
+     "faz": "fluxo",
+     "tipo": "calor",
+     "quantidade": 6,
+     "velocidade": 0.45,
+     "intensidade": 0.28,
+     "de": "f10:gargalo",
+     "ate": "f11:tampa",
+     "caminho": [
+      [
+       0.051,
+       0.27,
+       0.016
+      ],
+      [
+       0.033,
+       0.3,
+       0.016
+      ],
+      [
+       0.033,
+       0.36,
+       0.016
+      ],
+      [
+       0.07,
+       0.42,
+       0.016
+      ]
+     ]
+    },
+    {
+     "peca": "gargalo_d",
+     "faz": "aquecer",
+     "intensidade": 0.7,
+     "de": "f10:escapa",
+     "ate": "f11:tampa"
+    },
+    {
+     "peca": "gargalo_e",
+     "faz": "aquecer",
+     "intensidade": 0.7,
+     "de": "f10:escapa",
+     "ate": "f11:tampa"
+    },
+    {
+     "peca": "gargalo_d",
+     "faz": "esfriar",
+     "de": "f11:tampa",
+     "ate": "f11:tampa+0.6"
+    },
+    {
+     "peca": "gargalo_e",
+     "faz": "esfriar",
+     "de": "f11:tampa",
+     "ate": "f11:tampa+0.6"
+    },
+    {
+     "peca": "tampa",
+     "faz": "aparecer",
+     "de": "f11:tampa"
+    },
+    {
+     "peca": "tampa",
+     "faz": "mover",
+     "desloc": [
+      0,
+      -0.07,
+      0
+     ],
+     "de": "f11:tampa+0.3",
+     "ate": "f11:grossa"
+    },
+    {
+     "peca": "garrafa_corte",
+     "faz": "fluxo",
+     "tipo": "calor",
+     "quantidade": 6,
+     "velocidade": 0.5,
+     "intensidade": 0.26,
+     "de": "f11:grossa",
+     "ate": "f11:fim+0.3",
+     "caminho": [
+      [
+       0.0,
+       0.25,
+       0.016
+      ],
+      [
+       0.0,
+       0.295,
+       0.016
+      ],
+      [
+       0.008,
+       0.25,
+       0.016
+      ]
+     ]
+    },
+    {
+     "peca": "cafe",
+     "faz": "sumir",
+     "de": "f12+0.15"
+    },
+    {
+     "peca": "suco",
+     "faz": "aparecer",
+     "de": "f12:suco"
+    },
+    {
+     "peca": "garrafa_corte",
+     "faz": "fluxo",
+     "tipo": "calor",
+     "quantidade": 8,
+     "velocidade": 0.5,
+     "intensidade": 0.26,
+     "de": "f12:fora",
+     "ate": "f12:fim+0.4",
+     "caminho": [
+      [
+       0.24,
+       0.12,
+       0.016
+      ],
+      [
+       0.074,
+       0.15,
+       0.016
+      ],
+      [
+       0.24,
+       0.19,
+       0.016
+      ]
+     ]
+    },
+    {
+     "peca": "garrafa_corte",
+     "faz": "fluxo",
+     "tipo": "calor",
+     "quantidade": 8,
+     "velocidade": 0.5,
+     "intensidade": 0.26,
+     "de": "f12:fora+0.2",
+     "ate": "f12:fim+0.4",
+     "caminho": [
+      [
+       -0.24,
+       0.16,
+       0.016
+      ],
+      [
+       -0.074,
+       0.19,
+       0.016
+      ],
+      [
+       -0.24,
+       0.23,
+       0.016
+      ]
+     ]
+    }
+   ],
+   "acoes": [
+    {
+     "quem": "tito",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "inicio"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "cafe",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f6:cafe"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "determinado",
+     "de": "f7:esse"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "desconfiado",
+     "de": "f8"
+    },
+    {
+     "quem": "tito",
+     "faz": "susto",
+     "olhar": "maquete",
+     "expressao": "surpreso",
+     "de": "f8:voa"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "espelho_out_d",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f9:espelhado"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "nervoso",
+     "de": "f10"
+    },
+    {
+     "quem": "tito",
+     "faz": "maos_na_cabeca",
+     "olhar": "camera",
+     "expressao": "nervoso",
+     "de": "f10:escapa",
+     "ate": "f11"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "tampa",
+     "olhar": "maquete",
+     "expressao": "aliviado",
+     "de": "f11:tampa"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "feliz",
+     "de": "f12"
+    }
+   ],
+   "planos": [
+    {
+     "de": "inicio",
+     "tipo": "aberto",
+     "camera": [
+      0.206,
+      1.329,
+      0.969
+     ],
+     "alvo": [
+      0.0,
+      1.19,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.4,
+     "transicao": "desfoque"
+    },
+    {
+     "de": "f6:encostando",
+     "tipo": "detalhe",
+     "camera": [
+      0.126,
+      1.189,
+      0.415
+     ],
+     "alvo": [
+      0.068,
+      1.16,
+      0.0
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f6:ar",
+     "tipo": "detalhe",
+     "camera": [
+      0.213,
+      1.25,
+      0.471
+     ],
+     "alvo": [
+      0.06,
+      1.18,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.3
+    },
+    {
+     "de": "f7",
+     "tipo": "detalhe",
+     "camera": [
+      0.126,
+      1.189,
+      0.415
+     ],
+     "alvo": [
+      0.068,
+      1.16,
+      0.0
+     ],
+     "movimento": "subir",
+     "intensidade": -0.3
+    },
+    {
+     "de": "f7:esse",
+     "tipo": "aberto",
+     "camera": [
+      -0.171,
+      1.364,
+      0.97
+     ],
+     "alvo": [
+      0.0,
+      1.19,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": -0.3
+    },
+    {
+     "de": "f8",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "dolly_zoom",
+     "transicao": "chicote"
+    },
+    {
+     "de": "f8:voa",
+     "tipo": "detalhe",
+     "camera": [
+      0.126,
+      1.189,
+      0.415
+     ],
+     "alvo": [
+      0.068,
+      1.16,
+      0.0
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f8:sol",
+     "tipo": "aberto",
+     "camera": [
+      0.206,
+      1.329,
+      0.969
+     ],
+     "alvo": [
+      0.0,
+      1.19,
+      0.0
+     ],
+     "movimento": "afastar"
+    },
+    {
+     "de": "f9",
+     "tipo": "detalhe",
+     "camera": [
+      0.213,
+      1.25,
+      0.471
+     ],
+     "alvo": [
+      0.06,
+      1.18,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.35,
+     "transicao": "varrer"
+    },
+    {
+     "de": "f9:bate",
+     "tipo": "detalhe",
+     "camera": [
+      0.126,
+      1.189,
+      0.415
+     ],
+     "alvo": [
+      0.068,
+      1.16,
+      0.0
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f10",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "zoom_rapido",
+     "transicao": "chicote"
+    },
+    {
+     "de": "f10:gargalo",
+     "tipo": "detalhe",
+     "camera": [
+      0.048,
+      1.374,
+      0.453
+     ],
+     "alvo": [
+      0.0,
+      1.31,
+      0.0
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f10:escapa",
+     "tipo": "detalhe",
+     "camera": [
+      0.048,
+      1.374,
+      0.453
+     ],
+     "alvo": [
+      0.0,
+      1.31,
+      0.0
+     ],
+     "movimento": "tremer"
+    },
+    {
+     "de": "f11",
+     "tipo": "detalhe",
+     "camera": [
+      -0.122,
+      1.465,
+      0.574
+     ],
+     "alvo": [
+      0.0,
+      1.34,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.35
+    },
+    {
+     "de": "f11:grossa",
+     "tipo": "aberto",
+     "camera": [
+      -0.171,
+      1.364,
+      0.97
+     ],
+     "alvo": [
+      0.0,
+      1.19,
+      0.0
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f12",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "travelling",
+     "intensidade": -0.3,
+     "transicao": "chicote"
+    },
+    {
+     "de": "f12:suco",
+     "tipo": "aberto",
+     "camera": [
+      0.206,
+      1.329,
+      0.969
+     ],
+     "alvo": [
+      0.0,
+      1.19,
+      0.0
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f12:fora",
+     "tipo": "detalhe",
+     "camera": [
+      0.205,
+      1.198,
+      0.54
+     ],
+     "alvo": [
+      0.11,
+      1.16,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.3
+    }
+   ],
+   "sons": [
+    {
+     "de": "f6:assim",
+     "som": "whoosh",
+     "volume": 0.4
+    },
+    {
+     "de": "f6:encostando",
+     "som": "chiado",
+     "volume": 0.35
+    },
+    {
+     "de": "f7:meio",
+     "som": "sopro",
+     "volume": 0.6
+    },
+    {
+     "de": "f7:vacuo",
+     "som": "ding",
+     "volume": 0.7
+    },
+    {
+     "de": "f8:mas",
+     "som": "tensao_sobe",
+     "volume": 0.5
+    },
+    {
+     "de": "f8:voa",
+     "som": "zap",
+     "volume": 0.5
+    },
+    {
+     "de": "f8:sol",
+     "som": "whoosh",
+     "volume": 0.4
+    },
+    {
+     "de": "f9:espelhado",
+     "som": "pop",
+     "volume": 0.8
+    },
+    {
+     "de": "f9:volta",
+     "som": "ding",
+     "volume": 0.6
+    },
+    {
+     "de": "f10:gargalo",
+     "som": "tensao_sobe",
+     "volume": 0.5
+    },
+    {
+     "de": "f10:escapa",
+     "som": "chiado",
+     "volume": 0.6
+    },
+    {
+     "de": "f10:escapa",
+     "som": "impacto",
+     "volume": 0.6
+    },
+    {
+     "de": "f11:tampa",
+     "som": "pop",
+     "volume": 0.8
+    },
+    {
+     "de": "f11:grossa",
+     "som": "clique",
+     "volume": 0.7
+    },
+    {
+     "de": "f12:suco",
+     "som": "pop",
+     "volume": 0.6
+    },
+    {
+     "de": "f12:entra",
+     "som": "ding",
+     "volume": 0.6
+    }
+   ],
+   "efeitos": [
+    {
+     "de": "f8:voa",
+     "efeito": "zoom_soco"
+    },
+    {
+     "de": "f8:sol",
+     "ate": "f8:fim",
+     "efeito": "linhas",
+     "cor": "#FFE14A",
+     "intensidade": 0.4
+    },
+    {
+     "de": "f9:espelhado",
+     "ate": "f9:bate",
+     "efeito": "circular",
+     "alvo": "espelho_in_d"
+    },
+    {
+     "de": "f10:gargalo",
+     "ate": "f10:escapa",
+     "efeito": "circular",
+     "alvo": "gargalo_d"
+    },
+    {
+     "de": "f10:escapa",
+     "efeito": "zoom_soco"
+    },
+    {
+     "de": "f11:tampa",
+     "ate": "f11:grossa+0.4",
+     "efeito": "circular",
+     "alvo": "tampa"
+    }
+   ],
+   "rotulos": [
+    {
+     "alvo": "cafe",
+     "texto": "Café",
+     "de": "f6:cafe",
+     "ate": "f6:ar"
+    },
+    {
+     "alvo": "ar1",
+     "texto": "Ar",
+     "de": "f6:ar",
+     "ate": "f7:meio"
+    },
+    {
+     "alvo": "espelho_in_d",
+     "texto": "Espelho",
+     "de": "f9:espelhado",
+     "ate": "f9:fim"
+    },
+    {
+     "alvo": "gargalo_d",
+     "texto": "Gargalo",
+     "de": "f10:gargalo",
+     "ate": "f10:fim"
+    },
+    {
+     "alvo": "tampa",
+     "texto": "Tampa",
+     "de": "f11:tampa",
+     "ate": "f11:fim"
+    },
+    {
+     "alvo": "suco",
+     "texto": "Suco gelado",
+     "de": "f12:suco",
+     "ate": "f12:fora"
+    }
+   ]
+  },
+  {
+   "id": "patente",
+   "cenario": "oficina",
+   "ambiente": "oficina",
+   "filtro": "sepia",
+   "de": "f13",
+   "personagens": {
+    "dewar_inv": {
+     "em": [
+      -1.0,
+      -0.3
+     ],
+     "olhando": [
+      0.45,
+      2.75,
+      3.3
+     ],
+     "expressao": "serio"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "maquete",
+     "modelo": "potes_1892",
+     "em": [
+      0,
+      -1.05
+     ],
+     "alt": 0.92,
+     "escala": 1.5
+    }
+   ],
+   "cartoes": [
+    {
+     "de": "f13:thermos",
+     "ate": "f13:fim+0.3",
+     "grande": "THERMOS",
+     "pequeno": "marca alemã · 1904"
+    }
+   ],
+   "animacoes": [
+    {
+     "peca": "dewar",
+     "faz": "aparecer",
+     "de": "inicio"
+    },
+    {
+     "peca": "ar_of0",
+     "faz": "sumir",
+     "de": "inicio"
+    },
+    {
+     "peca": "ar_of1",
+     "faz": "sumir",
+     "de": "inicio"
+    },
+    {
+     "peca": "ar_of2",
+     "faz": "sumir",
+     "de": "inicio"
+    },
+    {
+     "peca": "ar_of3",
+     "faz": "sumir",
+     "de": "inicio"
+    },
+    {
+     "peca": "ar_of4",
+     "faz": "sumir",
+     "de": "inicio"
+    },
+    {
+     "peca": "ar_of5",
+     "faz": "sumir",
+     "de": "inicio"
+    }
+   ],
+   "acoes": [
+    {
+     "quem": "dewar_inv",
+     "olhar": "camera",
+     "expressao": "serio",
+     "de": "inicio"
+    },
+    {
+     "quem": "dewar_inv",
+     "faz": "bracos_cruzados",
+     "olhar": "camera",
+     "expressao": "bravo",
+     "de": "f13:alemaes"
+    },
+    {
+     "quem": "dewar_inv",
+     "faz": "virar",
+     "para": [
+      0.3,
+      2.85,
+      2.2
+     ],
+     "olhar": "camera",
+     "expressao": "determinado",
+     "de": "f13:fim-0.6"
+    },
+    {
+     "quem": "dewar_inv",
+     "faz": "susto",
+     "olhar": "camera",
+     "expressao": "triste",
+     "de": "f14:perdeu"
+    }
+   ],
+   "planos": [
+    {
+     "de": "inicio",
+     "tipo": "medio",
+     "camera": [
+      0.45,
+      2.75,
+      3.3
+     ],
+     "alvo": "dewar_inv",
+     "movimento": "travelling",
+     "intensidade": 0.3,
+     "transicao": "desfoque"
+    },
+    {
+     "de": "f13:alemaes",
+     "tipo": "detalhe",
+     "camera": [
+      0.038,
+      1.175,
+      -0.3
+     ],
+     "alvo": [
+      0.101,
+      1.048,
+      -1.05
+     ],
+     "movimento": "arco",
+     "intensidade": 0.4
+    },
+    {
+     "de": "f13:thermos",
+     "tipo": "detalhe",
+     "camera": [
+      0.0,
+      1.22,
+      -0.12
+     ],
+     "alvo": [
+      0.0,
+      1.04,
+      -1.05
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f14",
+     "tipo": "close",
+     "camera": [
+      0.3,
+      2.85,
+      2.2
+     ],
+     "alvo": "dewar_inv",
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f14:perdeu",
+     "tipo": "close",
+     "camera": [
+      0.3,
+      2.85,
+      2.2
+     ],
+     "alvo": "dewar_inv",
+     "movimento": "zoom_rapido"
+    }
+   ],
+   "sons": [
+    {
+     "de": "f13:thermos",
+     "som": "ding",
+     "volume": 0.6
+    },
+    {
+     "de": "f14:justica",
+     "som": "tensao_sobe",
+     "volume": 0.5
+    },
+    {
+     "de": "f14:perdeu",
+     "som": "queda",
+     "volume": 0.7
+    }
+   ],
+   "efeitos": [
+    {
+     "de": "f14:perdeu",
+     "efeito": "zoom_soco"
+    },
+    {
+     "de": "f14:perdeu",
+     "ate": "f14:fim+0.2",
+     "efeito": "vinheta",
+     "intensidade": 0.5
+    }
+   ]
+  },
+  {
+   "id": "fim",
+   "cenario": "estudio",
+   "ambiente": "estudio",
+   "filtro": "vivo",
+   "de": "f15",
+   "personagens": {
+    "tito": {
+     "em": "apresentador",
+     "olhando": "maquete",
+     "expressao": "feliz"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "maquete",
+     "modelo": "duas_garrafas",
+     "em": "pedestal"
+    }
+   ],
+   "animacoes": [
+    {
+     "peca": "duas_garrafas",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 8,
+     "velocidade": 0.45,
+     "intensidade": 0.24,
+     "de": "inicio",
+     "ate": "f15:fim+2",
+     "caminho": [
+      [
+       -0.065,
+       0.05,
+       0.075
+      ],
+      [
+       -0.057,
+       0.09,
+       0.075
+      ],
+      [
+       -0.071,
+       0.13,
+       0.075
+      ],
+      [
+       -0.061,
+       0.18,
+       0.075
+      ]
+     ]
+    },
+    {
+     "peca": "duas_garrafas",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 6,
+     "velocidade": 0.38,
+     "intensidade": 0.2,
+     "de": "inicio",
+     "ate": "f15:fim+2",
+     "caminho": [
+      [
+       -0.053,
+       0.06,
+       0.069
+      ],
+      [
+       -0.045,
+       0.1,
+       0.069
+      ],
+      [
+       -0.059,
+       0.14,
+       0.069
+      ],
+      [
+       -0.049,
+       0.19,
+       0.069
+      ]
+     ]
+    },
+    {
+     "peca": "gelo_0",
+     "faz": "tremer",
+     "intensidade": 0.25,
+     "de": "f15:sair",
+     "ate": "f15:fim"
+    },
+    {
+     "peca": "gelo_1",
+     "faz": "tremer",
+     "intensidade": 0.25,
+     "de": "f15:sair",
+     "ate": "f15:fim"
+    },
+    {
+     "peca": "gelo_2",
+     "faz": "tremer",
+     "intensidade": 0.25,
+     "de": "f15:sair",
+     "ate": "f15:fim"
+    }
+   ],
+   "acoes": [
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "xicara",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f15:dentro"
+    },
+    {
+     "quem": "tito",
+     "faz": "virar",
+     "para": [
+      -0.9,
+      2.0,
+      5.8
+     ],
+     "olhar": "camera",
+     "expressao": "feliz",
+     "de": "f15:passar-0.4"
+    },
+    {
+     "quem": "tito",
+     "faz": "acenar",
+     "olhar": "camera",
+     "expressao": "feliz",
+     "de": "f15:entrar"
+    }
+   ],
+   "planos": [
+    {
+     "de": "inicio",
+     "tipo": "detalhe",
+     "camera": [
+      -0.238,
+      1.294,
+      0.956
+     ],
+     "alvo": [
+      0.0,
+      1.12,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.4,
+     "transicao": "desfoque"
+    },
+    {
+     "de": "f15:passar",
+     "tipo": "aberto",
+     "camera": [
+      -0.9,
+      2.0,
+      5.8
+     ],
+     "alvo": [
+      -0.9,
+      1.5,
+      0.3
+     ],
+     "movimento": "arco",
+     "intensidade": 0.5
+    }
+   ],
+   "sons": [
+    {
+     "de": "f15:passar",
+     "som": "ding",
+     "volume": 0.8
+    }
+   ],
+   "efeitos": [
+    {
+     "de": "f15:passar",
+     "ate": "f15:fim+0.6",
+     "efeito": "linhas",
+     "intensidade": 0.5
+    }
+   ]
+  }
+ ]
+}
