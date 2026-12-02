@@ -307,10 +307,6 @@
           "cor": "#FFE2A8"
         }
       ],
-      "relogio": {
-        "de": "f2",
-        "hora": "00:40"
-      },
       "rotulos": [
         {
           "alvo": "sofia",
@@ -484,7 +480,11 @@
           "som": "impacto",
           "volume": 0.3
         }
-      ]
+      ],
+      "relogio": {
+        "de": "f3",
+        "hora": "00:41"
+      }
     },
     {
       "id": "instinto",

@@ -3,34 +3,6 @@
   "parte": 4,
   "titulo": "O wi-fi",
   "musica": "misterio",
-  "personagens": {
-    "sofia": {
-      "nome": "Você",
-      "papel": "a protagonista (Sofia, 16 anos), viajando sozinha de Manaus para São Paulo para morar com o pai; dormiu de fone no banheiro do fundo e ficou no avião (nesta parte a mochila ficou no banco 31C)",
-      "personalidade": "esperta, medrosa no começo, teimosa; descobre que é corajosa",
-      "voz": {
-        "descricao": "menina brasileira de 16 anos, voz baixa e assustada, que vai ficando firme",
-        "instruct": "female, teenager, moderate pitch",
-        "semente": 1
-      },
-      "visual": {
-        "altura": 0.84,
-        "corpo": "#8E5BD9",
-        "cabeca": "#E9C9A8",
-        "olhos": "redondos",
-        "sobrancelhas": "finas",
-        "cilios": true,
-        "bochechas": "#F4A7A3",
-        "acessorios": [
-          {
-            "tipo": "rabo_de_cavalo",
-            "cor": "#2A1A12"
-          }
-        ]
-      },
-      "cor_legenda": "#C9A7FF"
-    }
-  },
   "falas": [
     {
       "id": "f1",
@@ -91,7 +63,7 @@
       "id": "f9",
       "quem": "narradora",
       "off": true,
-      "texto": "Lá no trinta e um C, na mochila que ficou no banco, o seu celular toca.",
+      "texto": "Lá no trinta e um C, esquecido no bolso do banco, o seu celular toca.",
       "tom": "tenso"
     },
     {
@@ -124,14 +96,14 @@
       "id": "f14",
       "quem": "narradora",
       "off": true,
-      "texto": "Ele abre a sua mochila e acha o celular ainda tocando.",
+      "texto": "Ele chega no seu banco e acha o celular, ainda tocando.",
       "tom": "tenso"
     },
     {
       "id": "f15",
       "quem": "narradora",
       "off": true,
-      "texto": "E na alça, a etiqueta que a companhia pôs em você."
+      "texto": "Na tela, a mensagem que o seu pai acabou de mandar."
     },
     {
       "id": "f16",
@@ -701,7 +673,7 @@
           "titulo": "PAI",
           "linhas": [
             "chamando...",
-            "Filha, atende!"
+            "chamada de vídeo"
           ]
         }
       ],
@@ -759,7 +731,7 @@
       "manchetes": [
         {
           "de": "f9",
-          "texto": "NA MOCHILA, *NO 31C*"
+          "texto": "TOCANDO *NO 31C*"
         }
       ],
       "planos": [
@@ -781,7 +753,7 @@
           "transicao": "chicote"
         },
         {
-          "de": "f9:mochila",
+          "de": "f9:bolso",
           "tipo": "geral",
           "alvo": [
             -0.45,
@@ -811,7 +783,7 @@
           "volume": 0.3
         },
         {
-          "de": "f9:mochila",
+          "de": "f9:bolso",
           "som": "bip",
           "volume": 0.3
         },
@@ -1081,7 +1053,7 @@
       ]
     },
     {
-      "id": "mochila",
+      "id": "celular",
       "cenario": "cabine",
       "luz": "noite",
       "de": "f14",
@@ -1124,27 +1096,24 @@
       "acoes": [
         {
           "quem": "diego",
-          "faz": "pegar",
-          "item": "pacote",
+          "faz": "estender_mao",
           "para": [
             -0.62,
-            0.5,
-            0.15
+            0.6,
+            0.45
           ],
-          "de": "f14:abre"
+          "de": "f14:acha"
         }
       ],
       "insercoes": [
         {
-          "de": "f15:etiqueta",
+          "de": "f15:tela",
           "ate": "f16:sabe",
-          "tipo": "bilhete",
-          "titulo": "ETIQUETA DA MOCHILA",
+          "tipo": "celular",
+          "titulo": "TELA BLOQUEADA",
           "linhas": [
-            "SOFIA · 16 ANOS",
-            "MENOR DESACOMPANHADA",
-            "VOO 2207 · ASSENTO 31C",
-            "ENTREGAR AO PAI EM SÃO PAULO"
+            "PAI · 3 chamadas perdidas",
+            "Sofia, atende! É o pai."
           ]
         }
       ],
@@ -1152,7 +1121,7 @@
         {
           "de": "f14",
           "ate": "f15",
-          "texto": "ELE ABRE *SUA MOCHILA*"
+          "texto": "ELE ACHA *SEU CELULAR*"
         },
         {
           "de": "f16",
@@ -1198,9 +1167,9 @@
       ],
       "sons": [
         {
-          "de": "f14:abre",
-          "som": "clique",
-          "volume": 0.25
+          "de": "f14:acha",
+          "som": "bip",
+          "volume": 0.3
         },
         {
           "de": "f16:NOME",
@@ -1497,7 +1466,7 @@
   },
   "postagem": {
     "titulo": "O celular dela tocou dentro do avião roubado",
-    "descricao": "Você tem 16 anos e é a única passageira de um avião roubado em pleno voo. Escondida no fundo, você manda a sua localização, mas o seu celular toca no banco.",
+    "descricao": "Você tem 16 anos e é a única passageira de um avião roubado em pleno voo. Escondida no fundo, você manda a sua localização, mas o seu celular esquecido no banco começa a tocar.",
     "hashtags": [
       "aviao",
       "misterio",
