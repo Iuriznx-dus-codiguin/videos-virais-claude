@@ -730,7 +730,8 @@
     "nível do rio"
    ],
    "gancho": "O navio sobe dezenas de metros sem motor nenhum, só com a água do próprio rio.",
-   "status": "roteiro"
+   "status": "produzido",
+   "dia": "2026-12-02"
   },
   {
    "n": 43,
