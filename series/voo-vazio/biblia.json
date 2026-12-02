@@ -62,7 +62,8 @@
       "personalidade": "calma, prática, protetora; fala baixo e rápido",
       "voz": {
         "descricao": "mulher brasileira de 45 anos, voz calma e firme de comissária de bordo",
-        "instruct": "female, middle-aged, moderate pitch"
+        "instruct": "female, middle-aged, moderate pitch",
+        "semente": 1
       },
       "visual": {
         "altura": 0.96,
