@@ -5,22 +5,21 @@ Este é o fluxo de **histórias** (séries em partes, ex.: voo-818). O Como Func
 Todos os horários são de Brasília. Uma rotina de produção por série, para cada sessão ler só o que é dela. **A publicação é manual**: o Iuri baixa o vídeo e posta no YouTube Shorts e no Instagram Reels.
 
 ## Quando cada parte é publicada
-| Dia da semana | Partes | Horários | Produzido |
-|---|---|---|---|
-| Segunda a sexta | 1 por dia | 18h | às 3h do mesmo dia |
-| Sábado | 2 | 11h e 18h | sexta às 3h |
-| Domingo | 2 | 11h e 18h | sábado às 3h |
+Pedido do Iuri (03/12/2026): **um vídeo por dia no total**, alternando os dias com o outro fluxo, fins de semana incluídos. As histórias saem **uma parte a cada dois dias, sempre às 18h**: nas datas em que o número de dias desde 04/12/2026 é **par** (sex 04/12, dom 06/12, ter 08/12, qui 10/12, sáb 12/12, seg 14/12...). Nos outros dias não sai história.
 
-Cada rotina produz o que o **calendário** manda para o dia, olhando `estado.json` (`proxima_parte`):
-- **Segunda a quinta:** 1 parte (a de hoje, para 18h).
-- **Sexta:** 3 partes em sequência: a de sexta (18h), as duas de sábado (11h e 18h).
-- **Sábado:** 2 partes, as de domingo (11h e 18h).
-- **Domingo:** nada para produzir (o domingo já saiu no sábado). Rotina só confere se há correção pendente e termina.
+Confira no começo da rodada (fuso de Brasília): `TZ=America/Sao_Paulo python3 -c "import datetime as d;t=d.date.today();print(t,(t-d.date(2026,12,4)).days%2)"` (0 = dia das histórias).
+
+A rotina roda de segunda a sábado às 3h e cobre **hoje** e, **no sábado, também o domingo** (domingo não tem rotina). Ela produz a parte de cada uma dessas datas que for das histórias, olhando `estado.json` (`proxima_parte`):
+- **Segunda a sexta:** 1 parte se hoje é dia das histórias (para hoje, 18h); senão, nada.
+- **Sábado:** sempre 1 parte: a de sábado (18h) ou, se o sábado não é das histórias, a de domingo (18h).
+- **Rodada sem parte para produzir:** não instale a voz nem produza; mande uma linha com a data da próxima parte e termine.
+
+O roteiro da próxima parte (passo 8 da skill) vai para o próximo dia das histórias, dois dias depois. Isto substitui o calendário antigo (1 parte por dia útil, 3 na sexta e 2 no sábado, com 11h no fim de semana), que ainda aparece no texto da rotina: vale o daqui.
 
 Se uma parte do calendário já existe pronta (rodada repetida), não refaça: confira `npm run dados -- entregas`.
 
 ## Rotinas
-1. **Produção (3h, por série).** Prompt: "Use a skill roteirizar-episodio para a série X e produza as partes de hoje conforme motor/producao/PRODUCAO.md." O ambiente é o "Shorts" (rede liberada para huggingface.co, hf.co, download.pytorch.org e download-r2.pytorch.org).
+1. **Produção (3h, por série; seg–sáb, produz só nos dias das histórias acima).** Prompt: "Use a skill roteirizar-episodio para a série X e produza as partes de hoje conforme motor/producao/PRODUCAO.md." O ambiente é o "Shorts" (rede liberada para huggingface.co, hf.co, download.pytorch.org e download-r2.pytorch.org).
 2. **Correções (sem rotina).** Cada entrega traz o vídeo do dia e o roteiro da próxima parte (já escrito e validado, sem voz). O Iuri responde na própria sessão de produção até as 16h, corrigindo um ou outro. A sessão usa a skill `aplicar-correcoes`. Sem resposta, o original vale.
 3. **Publicação: manual.** O vídeo e o texto para colar (título, descrição, legenda) ficam no ramo `dados`, pasta `videos/`, e no `out/` da sessão. O texto sai do campo `postagem` do episódio (`.claude/skills/roteirizar-episodio/postagem.md`) e termina em "Na hora de postar": capa, vídeo relacionado, playlist da série em ordem e comentário para fixar.
 
