@@ -1,0 +1,2199 @@
+{
+  "serie": "voo-vazio",
+  "parte": 5,
+  "titulo": "A porta da frente",
+  "musica": "misterio",
+  "falas": [
+    {
+      "id": "f1",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Se o bilhete proíbe ir até a frente do avião, obedeça. Até prenderem quem escreveu.",
+      "tom": "tenso"
+    },
+    {
+      "id": "f2",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Duas e dez, num avião roubado. O piloto chamou seu nome, e você ficou calada.",
+      "tom": "serio"
+    },
+    {
+      "id": "f3",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Só que o Diego vem vindo pro fundo.",
+      "tom": "tenso"
+    },
+    {
+      "id": "f4",
+      "quem": "vera",
+      "texto": "Fica aqui. Não sai.",
+      "tom": "serio"
+    },
+    {
+      "id": "f5",
+      "quem": "narradora",
+      "off": true,
+      "texto": "E a Vera se entrega no seu lugar."
+    },
+    {
+      "id": "f6",
+      "quem": "vera",
+      "texto": "Era eu. Só eu.",
+      "tom": "serio"
+    },
+    {
+      "id": "f7",
+      "quem": "narradora",
+      "off": true,
+      "texto": "O Diego tranca ela no banheiro, com o carrinho de comida na PORTA.",
+      "tom": "tenso"
+    },
+    {
+      "id": "f8",
+      "quem": "narradora",
+      "off": true,
+      "texto": "E volta pra cabine."
+    },
+    {
+      "id": "f9",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Seu primeiro instinto é empurrar o carrinho."
+    },
+    {
+      "id": "f10",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Não. Num avião vazio, o rangido chega na cabine.",
+      "tom": "serio"
+    },
+    {
+      "id": "f11",
+      "quem": "narradora",
+      "off": true,
+      "texto": "O barulho que você precisa está no saco do Diego. Lá na FRENTE.",
+      "tom": "tenso"
+    },
+    {
+      "id": "f12",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Então você quebra a regra um.",
+      "tom": "serio"
+    },
+    {
+      "id": "f13",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Trinta e uma fileiras depois, você põe dez celulares pra despertar."
+    },
+    {
+      "id": "f14",
+      "quem": "narradora",
+      "off": true,
+      "texto": "E guarda o seu no bolso."
+    },
+    {
+      "id": "f15",
+      "quem": "breno",
+      "off": true,
+      "texto": "Volta pro seu banco. E ninguém se machuca.",
+      "tom": "interfone"
+    },
+    {
+      "id": "f16",
+      "quem": "narradora",
+      "off": true,
+      "texto": "A câmera da porta te viu. E a porta DESTRAVA.",
+      "tom": "tenso"
+    },
+    {
+      "id": "f17",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Você joga os dez nos bancos e se tranca no banheiro.",
+      "tom": "tenso"
+    },
+    {
+      "id": "f18",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Os dez tocam juntos. O Diego corre pros bancos, e você, pro fundo.",
+      "tom": "tenso"
+    },
+    {
+      "id": "f19",
+      "quem": "narradora",
+      "off": true,
+      "texto": "O barulho cobre o carrinho, e as duas voltam pro armário.",
+      "tom": "aliviado"
+    },
+    {
+      "id": "f20",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Pela janelinha, duas luzes piscando: os caças.",
+      "tom": "aliviado"
+    },
+    {
+      "id": "f21",
+      "quem": "sofia",
+      "texto": "A gente tá salva.",
+      "tom": "aliviado"
+    },
+    {
+      "id": "f22",
+      "quem": "narradora",
+      "off": true,
+      "texto": "Só que o piloto também viu.",
+      "tom": "tenso"
+    },
+    {
+      "id": "f23",
+      "quem": "breno",
+      "off": true,
+      "texto": "Sofia. Avisa o seu amigo comandante.",
+      "tom": "interfone"
+    },
+    {
+      "id": "f24",
+      "quem": "breno",
+      "off": true,
+      "texto": "Chegou perto, eu desço na FLORESTA.",
+      "tom": "interfone"
+    }
+  ],
+  "cenas": [
+    {
+      "id": "gancho",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "inicio",
+      "filtro": "frio",
+      "personagens": {
+        "sofia": {
+          "em": [
+            0.0,
+            2.6
+          ],
+          "olhando": [
+            0.0,
+            0.8,
+            12.0
+          ],
+          "escala": 0.55,
+          "expressao": "medo"
+        }
+      },
+      "objetos": [
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            0.0,
+            1.35,
+            12.9
+          ],
+          "em": [
+            0.0,
+            10.6
+          ],
+          "alt": 0.0,
+          "largura": 0.7,
+          "intensidade": 0.4,
+          "cor": "#FFE2A8"
+        }
+      ],
+      "acoes": [
+        {
+          "quem": "sofia",
+          "faz": "esconder",
+          "de": "inicio"
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "inicio",
+          "ate": "f2",
+          "texto": "REGRA 1: *NÃO VÁ À FRENTE*"
+        }
+      ],
+      "planos": [
+        {
+          "de": "inicio",
+          "tipo": "geral",
+          "alvo": [
+            0.0,
+            0.6,
+            8.0
+          ],
+          "camera": [
+            0.25,
+            1.9,
+            -3.2
+          ],
+          "movimento": "descer",
+          "intensidade": 0.15
+        }
+      ],
+      "efeitos": [
+        {
+          "de": "f1:escreveu",
+          "ate": "f1:escreveu+0.6",
+          "efeito": "linhas"
+        }
+      ],
+      "sons": [
+        {
+          "de": "inicio",
+          "som": "turbulencia",
+          "volume": 0.15
+        },
+        {
+          "de": "f1:escreveu",
+          "som": "impacto",
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "calada",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f2",
+      "filtro": "frio",
+      "personagens": {
+        "sofia": {
+          "em": [
+            0.25,
+            -11.85
+          ],
+          "olhando": [
+            0.0,
+            0.8,
+            -8.0
+          ],
+          "escala": 0.55,
+          "expressao": "medo"
+        },
+        "vera": {
+          "em": [
+            -0.3,
+            -12.6
+          ],
+          "olhando": [
+            0.1,
+            1.0,
+            -8.0
+          ],
+          "escala": 0.55,
+          "expressao": "serio"
+        }
+      },
+      "objetos": [
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            -0.1,
+            1.1,
+            -12.85
+          ],
+          "em": [
+            0.0,
+            -12.3
+          ],
+          "alt": 0.0,
+          "largura": 0.35,
+          "intensidade": 0.22,
+          "cor": "#FFE2A8"
+        }
+      ],
+      "acoes": [
+        {
+          "quem": "sofia",
+          "faz": "esconder",
+          "de": "f2"
+        }
+      ],
+      "rotulos": [
+        {
+          "alvo": "sofia",
+          "texto": "VOCÊ · SOFIA, 16",
+          "de": "f2+0.3",
+          "ate": "f2:fim+0.2"
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f2",
+          "ate": "f2:piloto",
+          "texto": "UM AVIÃO *ROUBADO*"
+        },
+        {
+          "de": "f2:piloto",
+          "texto": "REGRA 3: *FICAR CALADA*"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f2",
+          "tipo": "close",
+          "alvo": "sofia",
+          "lado": "frente",
+          "camera": [
+            -0.35,
+            0.75,
+            -10.2
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.15,
+          "transicao": "chicote"
+        }
+      ]
+    },
+    {
+      "id": "vem",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f3",
+      "filtro": "frio",
+      "personagens": {
+        "diego": {
+          "em": [
+            0.0,
+            1.5
+          ],
+          "olhando": [
+            0.0,
+            0.8,
+            -9.0
+          ],
+          "escala": 0.55,
+          "segura": "lanterna",
+          "expressao": "desconfiado"
+        }
+      },
+      "acoes": [
+        {
+          "quem": "diego",
+          "faz": "andar",
+          "para": [
+            0.0,
+            -3.2
+          ],
+          "de": "f3"
+        },
+        {
+          "quem": "diego",
+          "faz": "erguer",
+          "para": [
+            0.0,
+            0.6,
+            -9.0
+          ],
+          "de": "f3:fundo"
+        }
+      ],
+      "rotulos": [
+        {
+          "alvo": "diego",
+          "texto": "DIEGO · O CÚMPLICE",
+          "de": "f3:Diego",
+          "ate": "f3:fim+0.3"
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f3",
+          "texto": "ELE *VEM PRO FUNDO*"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f3",
+          "tipo": "geral",
+          "alvo": "diego",
+          "camera": [
+            0.28,
+            1.4,
+            -7.6
+          ],
+          "movimento": "travelling",
+          "intensidade": 0.15
+        }
+      ],
+      "sons": [
+        {
+          "de": "f3",
+          "som": "passo_gigante",
+          "volume": 0.18
+        },
+        {
+          "de": "f3:fundo",
+          "som": "passo_gigante",
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "id": "entrega",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f4",
+      "filtro": "frio",
+      "personagens": {
+        "sofia": {
+          "em": [
+            0.25,
+            -11.85
+          ],
+          "olhando": [
+            0.0,
+            0.8,
+            -8.0
+          ],
+          "escala": 0.55,
+          "expressao": "medo"
+        },
+        "vera": {
+          "em": [
+            -0.3,
+            -12.6
+          ],
+          "olhando": [
+            0.0,
+            1.0,
+            -6.0
+          ],
+          "escala": 0.55,
+          "expressao": "serio"
+        }
+      },
+      "objetos": [
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            -0.1,
+            1.1,
+            -12.85
+          ],
+          "em": [
+            0.0,
+            -12.3
+          ],
+          "alt": 0.0,
+          "largura": 0.35,
+          "intensidade": 0.22,
+          "cor": "#FFE2A8"
+        },
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            0.1,
+            1.3,
+            -7.6
+          ],
+          "em": [
+            0.05,
+            -10.0
+          ],
+          "alt": 0.6,
+          "largura": 0.5,
+          "intensidade": 0.5,
+          "cor": "#FFF2C4",
+          "aparece": "f6"
+        }
+      ],
+      "acoes": [
+        {
+          "quem": "sofia",
+          "faz": "esconder",
+          "de": "f4"
+        },
+        {
+          "quem": "vera",
+          "faz": "andar",
+          "para": [
+            0.05,
+            -10.0
+          ],
+          "de": "f5"
+        },
+        {
+          "quem": "vera",
+          "faz": "bracos_cruzados",
+          "de": "f6"
+        }
+      ],
+      "rotulos": [
+        {
+          "alvo": "vera",
+          "texto": "VERA · COMISSÁRIA",
+          "de": "f4",
+          "ate": "f4:fim+0.4"
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f4",
+          "ate": "f5",
+          "texto": "FICA *AQUI*"
+        },
+        {
+          "de": "f5",
+          "texto": "ELA SE ENTREGA *POR VOCÊ*"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f4",
+          "tipo": "close",
+          "alvo": "vera",
+          "camera": [
+            0.4,
+            1.4,
+            -10.3
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.15
+        },
+        {
+          "de": "f5",
+          "tipo": "medio",
+          "alvo": "vera",
+          "camera": [
+            0.3,
+            1.3,
+            -7.9
+          ],
+          "movimento": "afastar",
+          "intensidade": 0.15
+        },
+        {
+          "de": "f6",
+          "tipo": "close",
+          "alvo": "vera",
+          "lado": "frente",
+          "camera": [
+            -0.25,
+            1.25,
+            -8.1
+          ],
+          "movimento": "zoom_rapido",
+          "intensidade": 0.2
+        }
+      ],
+      "sons": [
+        {
+          "de": "f6",
+          "som": "clique",
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "trancada",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f7",
+      "filtro": "frio",
+      "personagens": {
+        "diego": {
+          "em": [
+            0.2,
+            -10.1
+          ],
+          "olhando": [
+            -0.35,
+            0.4,
+            -11.0
+          ],
+          "escala": 0.55,
+          "segura": "lanterna",
+          "expressao": "desconfiado"
+        }
+      },
+      "objetos": [
+        {
+          "tipo": "caixote",
+          "em": [
+            -0.35,
+            -11.0
+          ],
+          "aparece": "f7:carrinho"
+        },
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            0.15,
+            1.05,
+            -9.7
+          ],
+          "em": [
+            -0.35,
+            -11.0
+          ],
+          "alt": 0.3,
+          "largura": 0.4,
+          "intensidade": 0.4,
+          "cor": "#FFF2C4"
+        }
+      ],
+      "acoes": [
+        {
+          "quem": "diego",
+          "faz": "puxar",
+          "para": [
+            -0.35,
+            0.4,
+            -11.0
+          ],
+          "de": "f7:carrinho"
+        },
+        {
+          "quem": "diego",
+          "faz": "andar",
+          "para": [
+            0.0,
+            -2.0
+          ],
+          "de": "f8"
+        }
+      ],
+      "relogio": {
+        "de": "f7",
+        "hora": "02:12"
+      },
+      "manchetes": [
+        {
+          "de": "f7",
+          "ate": "f8",
+          "texto": "A VERA *TRANCADA*"
+        },
+        {
+          "de": "f8",
+          "texto": "ELE VOLTA *PRA CABINE*"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f7",
+          "tipo": "geral",
+          "alvo": [
+            -0.1,
+            0.6,
+            -12.2
+          ],
+          "camera": [
+            0.25,
+            1.5,
+            -6.3
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.2
+        },
+        {
+          "de": "f8",
+          "tipo": "geral",
+          "alvo": "diego",
+          "camera": [
+            0.3,
+            1.45,
+            -3.0
+          ],
+          "movimento": "travelling",
+          "intensidade": -0.15
+        }
+      ],
+      "efeitos": [
+        {
+          "de": "f7:PORTA",
+          "ate": "f7:PORTA+0.6",
+          "efeito": "linhas"
+        }
+      ],
+      "sons": [
+        {
+          "de": "f7:carrinho",
+          "som": "impacto",
+          "volume": 0.3
+        },
+        {
+          "de": "f8",
+          "som": "passo_gigante",
+          "volume": 0.18
+        }
+      ]
+    },
+    {
+      "id": "instinto",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f9",
+      "filtro": "frio",
+      "personagens": {
+        "sofia": {
+          "em": [
+            0.25,
+            -11.85
+          ],
+          "olhando": [
+            -0.35,
+            0.4,
+            -11.0
+          ],
+          "escala": 0.55,
+          "expressao": "determinado"
+        }
+      },
+      "objetos": [
+        {
+          "tipo": "caixote",
+          "em": [
+            -0.35,
+            -11.0
+          ]
+        },
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            -0.1,
+            1.1,
+            -12.85
+          ],
+          "em": [
+            0.0,
+            -12.3
+          ],
+          "alt": 0.0,
+          "largura": 0.35,
+          "intensidade": 0.22,
+          "cor": "#FFE2A8"
+        }
+      ],
+      "acoes": [
+        {
+          "quem": "sofia",
+          "faz": "estender_mao",
+          "para": [
+            -0.35,
+            0.5,
+            -11.0
+          ],
+          "de": "f9:empurrar"
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f9",
+          "ate": "f10",
+          "texto": "*EMPURRAR* O CARRINHO?"
+        },
+        {
+          "de": "f10",
+          "texto": "QUALQUER BARULHO *ELE OUVE*"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f9",
+          "tipo": "medio",
+          "alvo": [
+            0.0,
+            0.8,
+            -12.0
+          ],
+          "camera": [
+            0.15,
+            1.25,
+            -8.9
+          ],
+          "movimento": "orbitar",
+          "intensidade": 0.15
+        },
+        {
+          "de": "f10:avião",
+          "tipo": "detalhe",
+          "alvo": [
+            0.0,
+            1.1,
+            12.0
+          ],
+          "camera": [
+            -0.25,
+            1.25,
+            1.2
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.3
+        }
+      ],
+      "sons": [
+        {
+          "de": "f10:Não",
+          "som": "impacto",
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "regra",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f11",
+      "filtro": "frio",
+      "personagens": {
+        "sofia": {
+          "em": [
+            0.25,
+            -11.5
+          ],
+          "olhando": [
+            0.0,
+            0.8,
+            6.0
+          ],
+          "escala": 0.55,
+          "expressao": "determinado"
+        }
+      },
+      "objetos": [
+        {
+          "tipo": "caixote",
+          "em": [
+            -0.35,
+            -11.0
+          ]
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f11",
+          "ate": "f12",
+          "texto": "O BARULHO *ESTÁ LÁ*"
+        },
+        {
+          "de": "f12",
+          "texto": "REGRA 1 — *QUEBRADA*"
+        }
+      ],
+      "insercoes": [
+        {
+          "de": "f12",
+          "ate": "f12:fim+0.4",
+          "tipo": "bilhete",
+          "titulo": "V.",
+          "linhas": [
+            "1. Não vá até a frente.",
+            "2. Não atenda nenhum celular.",
+            "3. Se chamarem seu nome, não responda."
+          ]
+        }
+      ],
+      "planos": [
+        {
+          "de": "f11",
+          "tipo": "geral",
+          "alvo": [
+            0.0,
+            0.6,
+            6.0
+          ],
+          "camera": [
+            0.2,
+            1.55,
+            -5.5
+          ],
+          "movimento": "travelling",
+          "intensidade": 0.2
+        },
+        {
+          "de": "f11:FRENTE",
+          "tipo": "close",
+          "alvo": "sofia",
+          "lado": "frente",
+          "camera": [
+            0.55,
+            0.8,
+            -9.8
+          ],
+          "movimento": "zoom_rapido",
+          "intensidade": 0.25
+        }
+      ],
+      "efeitos": [
+        {
+          "de": "f11:FRENTE",
+          "ate": "f11:FRENTE+0.6",
+          "efeito": "linhas"
+        }
+      ],
+      "sons": [
+        {
+          "de": "f11:FRENTE",
+          "som": "tensao_sobe",
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "caminho",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f13",
+      "filtro": "frio",
+      "personagens": {
+        "sofia": {
+          "em": [
+            0.0,
+            -2.0
+          ],
+          "olhando": [
+            0.0,
+            0.8,
+            12.0
+          ],
+          "escala": 0.55,
+          "expressao": "medo"
+        }
+      },
+      "acoes": [
+        {
+          "quem": "sofia",
+          "faz": "andar",
+          "para": [
+            0.0,
+            3.5
+          ],
+          "de": "f13"
+        }
+      ],
+      "relogio": {
+        "de": "f13",
+        "hora": "02:24",
+        "ate_hora": "02:29"
+      },
+      "manchetes": [
+        {
+          "de": "f13",
+          "texto": "*31* FILEIRAS"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f13",
+          "tipo": "medio",
+          "alvo": "sofia",
+          "camera": [
+            0.3,
+            1.1,
+            5.2
+          ],
+          "movimento": "acompanhar",
+          "intensidade": 0.2,
+          "transicao": "desfoque"
+        }
+      ],
+      "sons": [
+        {
+          "de": "f13",
+          "som": "turbulencia",
+          "volume": 0.12
+        }
+      ]
+    },
+    {
+      "id": "despertador",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f13:põe",
+      "filtro": "frio",
+      "personagens": {
+        "sofia": {
+          "em": [
+            0.1,
+            11.2
+          ],
+          "olhando": [
+            0.1,
+            0.2,
+            12.2
+          ],
+          "escala": 0.55,
+          "expressao": "determinado"
+        }
+      },
+      "objetos": [
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            0.1,
+            0.3,
+            11.85
+          ],
+          "em": [
+            0.1,
+            11.2
+          ],
+          "alt": 0.7,
+          "largura": 0.35,
+          "intensidade": 0.4,
+          "cor": "#8FD3FF"
+        }
+      ],
+      "acoes": [
+        {
+          "quem": "sofia",
+          "faz": "arrumar",
+          "de": "f13:põe"
+        }
+      ],
+      "relogio": {
+        "de": "f13:põe",
+        "hora": "02:29",
+        "ate_hora": "02:30"
+      },
+      "manchetes": [
+        {
+          "de": "f13:põe",
+          "ate": "f14",
+          "texto": "*10* DESPERTADORES"
+        },
+        {
+          "de": "f14",
+          "texto": "O SEU *FICA COM VOCÊ*",
+          "cor": "#2FD27A"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f13:põe",
+          "tipo": "close",
+          "alvo": "sofia",
+          "lado": "frente",
+          "camera": [
+            -0.3,
+            1.0,
+            12.6
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.15
+        }
+      ],
+      "efeitos": [
+        {
+          "de": "f13:despertar",
+          "ate": "f14:fim",
+          "efeito": "letreiro",
+          "texto": "1 MINUTO",
+          "altura": 0.55
+        }
+      ],
+      "sons": [
+        {
+          "de": "f13:despertar",
+          "som": "bip",
+          "volume": 0.25
+        },
+        {
+          "de": "f14:bolso",
+          "som": "pop",
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "id": "porta",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f15",
+      "filtro": "frio",
+      "personagens": {
+        "sofia": {
+          "em": [
+            0.1,
+            11.2
+          ],
+          "olhando": [
+            0.1,
+            1.0,
+            13.0
+          ],
+          "escala": 0.55,
+          "expressao": "medo"
+        }
+      },
+      "objetos": [
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            0.1,
+            0.3,
+            11.85
+          ],
+          "em": [
+            0.1,
+            11.2
+          ],
+          "alt": 0.7,
+          "largura": 0.35,
+          "intensidade": 0.4,
+          "cor": "#8FD3FF"
+        },
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            0.0,
+            1.3,
+            12.95
+          ],
+          "em": [
+            0.1,
+            11.2
+          ],
+          "alt": 0.5,
+          "largura": 0.6,
+          "intensidade": 0.5,
+          "cor": "#FFF2C4",
+          "aparece": "f16:DESTRAVA"
+        }
+      ],
+      "acoes": [
+        {
+          "quem": "sofia",
+          "faz": "esconder",
+          "de": "f15"
+        },
+        {
+          "quem": "sofia",
+          "faz": "susto",
+          "de": "f16:DESTRAVA"
+        }
+      ],
+      "insercoes": [
+        {
+          "de": "f15",
+          "ate": "f15:fim+0.2",
+          "tipo": "interfone",
+          "titulo": "CABINE",
+          "quem": "breno"
+        },
+        {
+          "de": "f16",
+          "ate": "f16:porta+0.1",
+          "tipo": "cctv",
+          "titulo": "CAM 1 · PORTA DA CABINE",
+          "hora": "02:30"
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f15",
+          "ate": "f16",
+          "texto": "O PILOTO *TE VÊ*"
+        },
+        {
+          "de": "f16:porta",
+          "texto": "A PORTA *ABRIU*"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f15",
+          "tipo": "medio",
+          "alvo": "sofia",
+          "camera": [
+            -0.35,
+            1.25,
+            12.6
+          ],
+          "movimento": "fixo"
+        },
+        {
+          "de": "f16",
+          "tipo": "geral",
+          "alvo": [
+            0.1,
+            0.4,
+            11.2
+          ],
+          "camera": [
+            0.4,
+            1.95,
+            12.7
+          ],
+          "movimento": "fixo"
+        },
+        {
+          "de": "f16:porta",
+          "tipo": "close",
+          "alvo": "sofia",
+          "lado": "frente",
+          "camera": [
+            0.15,
+            0.85,
+            12.7
+          ],
+          "movimento": "zoom_rapido",
+          "intensidade": 0.25
+        }
+      ],
+      "sons": [
+        {
+          "de": "f16:DESTRAVA",
+          "som": "clique",
+          "volume": 0.4
+        },
+        {
+          "de": "f16:DESTRAVA",
+          "som": "impacto",
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "espalha",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f17",
+      "filtro": "frio",
+      "personagens": {
+        "sofia": {
+          "em": [
+            0.0,
+            10.8
+          ],
+          "olhando": [
+            0.0,
+            0.8,
+            7.0
+          ],
+          "escala": 0.55,
+          "expressao": "medo"
+        }
+      },
+      "objetos": [
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            0.62,
+            0.95,
+            9.2
+          ],
+          "em": [
+            0.62,
+            9.2
+          ],
+          "alt": 0.45,
+          "largura": 0.25,
+          "intensidade": 0.45,
+          "cor": "#8FD3FF",
+          "aparece": "f17:dez"
+        },
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            -0.62,
+            0.95,
+            8.3
+          ],
+          "em": [
+            -0.62,
+            8.3
+          ],
+          "alt": 0.45,
+          "largura": 0.25,
+          "intensidade": 0.45,
+          "cor": "#8FD3FF",
+          "aparece": "f17:bancos"
+        },
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            1.16,
+            0.95,
+            7.35
+          ],
+          "em": [
+            1.16,
+            7.35
+          ],
+          "alt": 0.45,
+          "largura": 0.25,
+          "intensidade": 0.45,
+          "cor": "#8FD3FF",
+          "aparece": "f17:bancos+0.4"
+        }
+      ],
+      "acoes": [
+        {
+          "quem": "sofia",
+          "faz": "andar",
+          "para": [
+            0.0,
+            8.0
+          ],
+          "de": "f17"
+        },
+        {
+          "quem": "sofia",
+          "faz": "andar",
+          "para": [
+            0.0,
+            11.6
+          ],
+          "de": "f17:tranca"
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f17",
+          "texto": "ESCONDE *NO BANHEIRO*"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f17",
+          "tipo": "geral",
+          "alvo": [
+            0.0,
+            0.6,
+            9.5
+          ],
+          "camera": [
+            0.25,
+            1.55,
+            3.6
+          ],
+          "movimento": "arco",
+          "intensidade": 0.12,
+          "transicao": "chicote"
+        }
+      ],
+      "sons": [
+        {
+          "de": "f17:dez",
+          "som": "pop",
+          "volume": 0.2
+        },
+        {
+          "de": "f17:bancos",
+          "som": "pop",
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "id": "alarme",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f18",
+      "filtro": "dramatico",
+      "personagens": {
+        "diego": {
+          "em": [
+            0.0,
+            12.2
+          ],
+          "olhando": [
+            0.0,
+            0.8,
+            6.0
+          ],
+          "escala": 0.55,
+          "segura": "lanterna",
+          "expressao": "bravo"
+        },
+        "sofia": {
+          "em": [
+            0.0,
+            2.2
+          ],
+          "olhando": [
+            0.0,
+            0.8,
+            -9.0
+          ],
+          "escala": 0.55,
+          "expressao": "medo"
+        }
+      },
+      "objetos": [
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            0.62,
+            0.95,
+            9.2
+          ],
+          "em": [
+            0.62,
+            9.2
+          ],
+          "alt": 0.45,
+          "largura": 0.25,
+          "intensidade": 0.5,
+          "cor": "#8FD3FF"
+        },
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            -0.62,
+            0.95,
+            8.3
+          ],
+          "em": [
+            -0.62,
+            8.3
+          ],
+          "alt": 0.45,
+          "largura": 0.25,
+          "intensidade": 0.5,
+          "cor": "#8FD3FF"
+        },
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            1.16,
+            0.95,
+            7.35
+          ],
+          "em": [
+            1.16,
+            7.35
+          ],
+          "alt": 0.45,
+          "largura": 0.25,
+          "intensidade": 0.5,
+          "cor": "#8FD3FF"
+        },
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            -1.16,
+            0.95,
+            10.15
+          ],
+          "em": [
+            -1.16,
+            10.15
+          ],
+          "alt": 0.45,
+          "largura": 0.25,
+          "intensidade": 0.5,
+          "cor": "#8FD3FF"
+        }
+      ],
+      "acoes": [
+        {
+          "quem": "diego",
+          "faz": "correr",
+          "para": [
+            0.0,
+            8.6
+          ],
+          "de": "f18"
+        },
+        {
+          "quem": "diego",
+          "faz": "olhar_em_volta",
+          "de": "f18:corre"
+        },
+        {
+          "quem": "sofia",
+          "faz": "correr",
+          "para": [
+            0.0,
+            -5.5
+          ],
+          "de": "f18:você"
+        }
+      ],
+      "relogio": {
+        "de": "f18",
+        "hora": "02:31"
+      },
+      "manchetes": [
+        {
+          "de": "f18",
+          "ate": "f18:você",
+          "texto": "*10* ALARMES"
+        },
+        {
+          "de": "f18:você",
+          "texto": "CORRE *PRO FUNDO*"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f18",
+          "tipo": "geral",
+          "alvo": [
+            0.0,
+            0.7,
+            9.5
+          ],
+          "camera": [
+            0.3,
+            1.5,
+            3.6
+          ],
+          "movimento": "tremer",
+          "intensidade": 0.2
+        },
+        {
+          "de": "f18:você",
+          "tipo": "medio",
+          "alvo": "sofia",
+          "camera": [
+            0.3,
+            1.2,
+            -5.0
+          ],
+          "movimento": "acompanhar",
+          "intensidade": 0.2
+        }
+      ],
+      "efeitos": [
+        {
+          "de": "f18",
+          "ate": "f18:Diego",
+          "efeito": "tremor",
+          "intensidade": 0.3
+        }
+      ],
+      "sons": [
+        {
+          "de": "f18",
+          "som": "bip",
+          "volume": 0.35
+        },
+        {
+          "de": "f18+0.3",
+          "som": "bip",
+          "volume": 0.35
+        },
+        {
+          "de": "f18+0.6",
+          "som": "bip",
+          "volume": 0.35
+        },
+        {
+          "de": "f18:Diego",
+          "som": "bip",
+          "volume": 0.3
+        },
+        {
+          "de": "f18:você",
+          "som": "bip",
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "solta",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f19",
+      "filtro": "quente",
+      "personagens": {
+        "sofia": {
+          "em": [
+            0.25,
+            -11.85
+          ],
+          "olhando": [
+            -0.35,
+            0.4,
+            -11.0
+          ],
+          "escala": 0.55,
+          "expressao": "determinado"
+        }
+      },
+      "objetos": [
+        {
+          "tipo": "caixote",
+          "em": [
+            -0.35,
+            -11.0
+          ],
+          "some": "f19:carrinho+0.5"
+        },
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            -0.1,
+            1.1,
+            -12.85
+          ],
+          "em": [
+            0.0,
+            -12.3
+          ],
+          "alt": 0.0,
+          "largura": 0.35,
+          "intensidade": 0.22,
+          "cor": "#FFE2A8"
+        }
+      ],
+      "acoes": [
+        {
+          "quem": "sofia",
+          "faz": "puxar",
+          "para": [
+            -0.35,
+            0.4,
+            -11.0
+          ],
+          "de": "f19:cobre"
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f19",
+          "texto": "A VERA *SOLTA*",
+          "cor": "#2FD27A"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f19",
+          "tipo": "medio",
+          "alvo": [
+            0.0,
+            0.8,
+            -12.0
+          ],
+          "camera": [
+            0.15,
+            1.25,
+            -8.9
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.2
+        }
+      ],
+      "sons": [
+        {
+          "de": "f19:cobre",
+          "som": "bip",
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "armario",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f19:duas",
+      "filtro": "quente",
+      "personagens": {
+        "sofia": {
+          "em": [
+            0.25,
+            -11.85
+          ],
+          "olhando": [
+            0.0,
+            0.8,
+            -8.0
+          ],
+          "escala": 0.55,
+          "expressao": "aliviado"
+        },
+        "vera": {
+          "em": [
+            -0.3,
+            -12.6
+          ],
+          "olhando": [
+            0.1,
+            1.0,
+            -8.0
+          ],
+          "escala": 0.55,
+          "expressao": "aliviado"
+        }
+      },
+      "objetos": [
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            -0.1,
+            1.1,
+            -12.85
+          ],
+          "em": [
+            0.0,
+            -12.3
+          ],
+          "alt": 0.0,
+          "largura": 0.35,
+          "intensidade": 0.22,
+          "cor": "#FFE2A8"
+        }
+      ],
+      "acoes": [
+        {
+          "quem": "sofia",
+          "faz": "esconder",
+          "de": "f19:duas"
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f19:duas",
+          "texto": "A VERA *SOLTA*",
+          "cor": "#2FD27A"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f19:duas",
+          "tipo": "medio",
+          "alvo": [
+            0.0,
+            0.9,
+            -12.3
+          ],
+          "camera": [
+            0.1,
+            1.25,
+            -8.6
+          ],
+          "movimento": "arco",
+          "intensidade": 0.12
+        }
+      ]
+    },
+    {
+      "id": "cacas",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f20",
+      "filtro": "quente",
+      "personagens": {
+        "sofia": {
+          "em": [
+            0.25,
+            -11.85
+          ],
+          "olhando": [
+            1.2,
+            1.0,
+            -11.3
+          ],
+          "escala": 0.55,
+          "expressao": "surpreso"
+        },
+        "vera": {
+          "em": [
+            -0.3,
+            -12.6
+          ],
+          "olhando": [
+            0.1,
+            1.0,
+            -8.0
+          ],
+          "escala": 0.55,
+          "expressao": "aliviado"
+        }
+      },
+      "objetos": [
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            -0.1,
+            1.1,
+            -12.85
+          ],
+          "em": [
+            0.0,
+            -12.3
+          ],
+          "alt": 0.0,
+          "largura": 0.35,
+          "intensidade": 0.22,
+          "cor": "#FFE2A8"
+        },
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            1.25,
+            1.05,
+            -11.3
+          ],
+          "em": [
+            0.25,
+            -11.85
+          ],
+          "alt": 0.55,
+          "largura": 0.45,
+          "intensidade": 0.5,
+          "cor": "#FFFFFF",
+          "aparece": "f20:luzes",
+          "some": "f20:luzes+0.32"
+        },
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            1.25,
+            1.05,
+            -11.3
+          ],
+          "em": [
+            0.25,
+            -11.85
+          ],
+          "alt": 0.55,
+          "largura": 0.45,
+          "intensidade": 0.5,
+          "cor": "#FF4A4A",
+          "aparece": "f20:luzes+0.4",
+          "some": "f20:luzes+0.72"
+        },
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            1.25,
+            1.05,
+            -11.3
+          ],
+          "em": [
+            0.25,
+            -11.85
+          ],
+          "alt": 0.55,
+          "largura": 0.45,
+          "intensidade": 0.5,
+          "cor": "#FFFFFF",
+          "aparece": "f20:luzes+0.8",
+          "some": "f20:luzes+1.12"
+        },
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            1.25,
+            1.05,
+            -11.3
+          ],
+          "em": [
+            0.25,
+            -11.85
+          ],
+          "alt": 0.55,
+          "largura": 0.45,
+          "intensidade": 0.5,
+          "cor": "#FF4A4A",
+          "aparece": "f20:luzes+1.2",
+          "some": "f20:luzes+1.52"
+        },
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            1.25,
+            1.05,
+            -11.3
+          ],
+          "em": [
+            0.25,
+            -11.85
+          ],
+          "alt": 0.55,
+          "largura": 0.45,
+          "intensidade": 0.5,
+          "cor": "#FFFFFF",
+          "aparece": "f20:luzes+1.6",
+          "some": "f20:luzes+1.92"
+        },
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            1.25,
+            1.05,
+            -11.3
+          ],
+          "em": [
+            0.25,
+            -11.85
+          ],
+          "alt": 0.55,
+          "largura": 0.45,
+          "intensidade": 0.5,
+          "cor": "#FF4A4A",
+          "aparece": "f20:luzes+2.0",
+          "some": "f20:luzes+2.32"
+        },
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            1.25,
+            1.05,
+            -11.3
+          ],
+          "em": [
+            0.25,
+            -11.85
+          ],
+          "alt": 0.55,
+          "largura": 0.45,
+          "intensidade": 0.5,
+          "cor": "#FFFFFF",
+          "aparece": "f20:luzes+2.4",
+          "some": "f20:luzes+2.72"
+        },
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            1.25,
+            1.05,
+            -11.3
+          ],
+          "em": [
+            0.25,
+            -11.85
+          ],
+          "alt": 0.55,
+          "largura": 0.45,
+          "intensidade": 0.5,
+          "cor": "#FF4A4A",
+          "aparece": "f20:luzes+2.8",
+          "some": "f20:luzes+3.12"
+        }
+      ],
+      "acoes": [
+        {
+          "quem": "sofia",
+          "faz": "esconder",
+          "de": "f20"
+        },
+        {
+          "quem": "sofia",
+          "expressao": "feliz",
+          "de": "f21"
+        }
+      ],
+      "relogio": {
+        "de": "f20",
+        "hora": "02:40"
+      },
+      "manchetes": [
+        {
+          "de": "f20",
+          "texto": "*OS CAÇAS* CHEGARAM",
+          "cor": "#2FD27A"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f20",
+          "tipo": "close",
+          "alvo": "sofia",
+          "camera": [
+            -0.3,
+            0.8,
+            -10.1
+          ],
+          "movimento": "fixo"
+        },
+        {
+          "de": "f21",
+          "tipo": "close",
+          "alvo": "sofia",
+          "lado": "frente",
+          "camera": [
+            -0.35,
+            0.75,
+            -10.2
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.12
+        }
+      ],
+      "sons": [
+        {
+          "de": "f20:caças",
+          "som": "turbulencia",
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "virada",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f22",
+      "filtro": "dramatico",
+      "personagens": {
+        "sofia": {
+          "em": [
+            0.25,
+            -11.85
+          ],
+          "olhando": [
+            0.0,
+            0.8,
+            -8.0
+          ],
+          "escala": 0.55,
+          "expressao": "medo"
+        },
+        "vera": {
+          "em": [
+            -0.3,
+            -12.6
+          ],
+          "olhando": [
+            0.1,
+            1.0,
+            -8.0
+          ],
+          "escala": 0.55,
+          "expressao": "serio"
+        }
+      },
+      "objetos": [
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            -0.1,
+            1.1,
+            -12.85
+          ],
+          "em": [
+            0.0,
+            -12.3
+          ],
+          "alt": 0.0,
+          "largura": 0.35,
+          "intensidade": 0.22,
+          "cor": "#FFE2A8"
+        }
+      ],
+      "acoes": [
+        {
+          "quem": "sofia",
+          "faz": "esconder",
+          "de": "f22"
+        },
+        {
+          "quem": "sofia",
+          "faz": "susto",
+          "de": "f24:FLORESTA"
+        }
+      ],
+      "insercoes": [
+        {
+          "de": "f23",
+          "ate": "f23:fim+0.1",
+          "tipo": "radio",
+          "titulo": "ALTO-FALANTE",
+          "quem": "breno"
+        }
+      ],
+      "relogio": {
+        "de": "f22",
+        "hora": "02:41"
+      },
+      "manchetes": [
+        {
+          "de": "f22",
+          "ate": "f23",
+          "texto": "O PILOTO *TAMBÉM VIU*"
+        },
+        {
+          "de": "f23",
+          "ate": "f24",
+          "texto": "AVISA *O COMANDANTE*"
+        },
+        {
+          "de": "f24",
+          "texto": "POUSO NA *FLORESTA*"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f22",
+          "tipo": "close",
+          "alvo": "vera",
+          "camera": [
+            0.4,
+            1.4,
+            -10.3
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.2
+        },
+        {
+          "de": "f23",
+          "tipo": "close",
+          "alvo": "sofia",
+          "camera": [
+            -0.35,
+            0.75,
+            -10.2
+          ],
+          "movimento": "fixo"
+        },
+        {
+          "de": "f24",
+          "tipo": "close",
+          "alvo": "sofia",
+          "lado": "frente",
+          "camera": [
+            -0.35,
+            0.75,
+            -10.2
+          ],
+          "movimento": "dolly_zoom",
+          "intensidade": 0.8,
+          "transicao": "zoom"
+        }
+      ],
+      "efeitos": [
+        {
+          "de": "f22",
+          "ate": "fim",
+          "efeito": "barras"
+        },
+        {
+          "de": "f24:FLORESTA",
+          "ate": "f24:FLORESTA+0.6",
+          "efeito": "linhas"
+        }
+      ],
+      "sons": [
+        {
+          "de": "f22:viu",
+          "som": "tensao_sobe",
+          "volume": 0.3
+        },
+        {
+          "de": "f24:FLORESTA",
+          "som": "impacto",
+          "volume": 0.4
+        }
+      ]
+    }
+  ],
+  "chamada": {
+    "pergunta": "Avisava o comandante Rui ou deixava os caças chegarem?",
+    "texto": "COMENTA",
+    "destaque": "PARTE 6"
+  },
+  "postagem": {
+    "titulo": "Sozinha num avião roubado, ela foi até a cabine",
+    "descricao": "Você tem 16 anos e é a única passageira de um avião roubado em pleno voo. A comissária que te protegia foi trancada no banheiro, e o único jeito de soltar ela é ir até a porta do piloto.",
+    "hashtags": [
+      "aviao",
+      "misterio",
+      "suspense",
+      "animacao"
+    ],
+    "comentario": "Eu avisava o Rui: floresta no escuro é pior que tudo. E você: avisava ou deixava os caças chegarem?",
+    "capa": "f16:DESTRAVA+0.3"
+  }
+}
