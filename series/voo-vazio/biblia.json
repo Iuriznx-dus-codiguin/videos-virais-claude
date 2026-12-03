@@ -218,10 +218,13 @@
     "O bilhete na bandeja do 31C, assinado 'V.': 1. Não vá até a frente. 2. Não atenda nenhum celular. 3. Se chamarem o seu nome, não responda.",
     "Parte 1: o alto-falante chamou 'Passageira do trinta e um C' e mandou apertar o botão de chamada: quem pilota sabe que o 31C está ocupado.",
     "Parte 2: os 145 celulares tocaram juntos (os donos ligando de terra); uma mensagem diz que o avião foi ROUBADO. Você escreveu pelo wi-fi do avião e o comandante Rui, em terra, respondeu: quem pilota é o copiloto Breno. Agora o Rui sabe que você está no avião.",
-    "Parte 3 (00h40-00h47): o vulto de capuz é o Diego, passageiro do 12A, que embarcou sem mala e recolhe os celulares num saco. A 'V.' é a comissária Vera: chamou 'Sofia. Aqui dentro.' e te puxou para o armário da cozinha do fundo; ela voltou para te buscar no banheiro, te levou meio dormindo para o 31C e ficou presa quando o avião decolou. O Breno e o Diego roubaram o avião para vender fora do país (vale 200 milhões). O comandante Rui respondeu no celular da Vera: 'Recebi. Já avisei a Força Aérea.' No celular da Vera, a foto do plano do Breno: pouso às 4h numa pista particular fora do Brasil, e ele desligou o aparelho do radar."
+    "Parte 3 (00h40-00h47): o vulto de capuz é o Diego, passageiro do 12A, que embarcou sem mala e recolhe os celulares num saco. A 'V.' é a comissária Vera: chamou 'Sofia. Aqui dentro.' e te puxou para o armário da cozinha do fundo; ela voltou para te buscar no banheiro, te levou meio dormindo para o 31C e ficou presa quando o avião decolou. O Breno e o Diego roubaram o avião para vender fora do país (vale 200 milhões). O comandante Rui respondeu no celular da Vera: 'Recebi. Já avisei a Força Aérea.' No celular da Vera, a foto do plano do Breno: pouso às 4h numa pista particular fora do Brasil, e ele desligou o aparelho do radar.",
+    "Parte 4 (01h30-01h54): você mandou a localização pelo celular da Vera; o comandante Rui avisou a Força Aérea e o seu pai, e dois caças decolaram atrás do avião. O seu pai ligou e o seu celular, esquecido no bolso do banco 31C, tocou: o Diego achou, leu 'Sofia, atende! É o pai.' (sabe o seu nome) e jogou o celular no saco dele, que fica na frente. O Breno viu o celular da Vera no wi-fi, perguntou 'Sofia. Com quem você está falando?' e desligou o wi-fi."
   ],
   "ganchos_abertos": [
-    "Ninguém lá fora sabe onde o avião está: o Breno desligou o aparelho do radar e o plano é pousar às 4h fora do Brasil.",
-    "O Diego ainda não sabe da Vera nem onde você está escondida."
+    "Dois caças da Força Aérea decolaram atrás do avião com a sua localização; o Breno ainda não sabe deles.",
+    "O wi-fi do avião está desligado: ninguém fala mais com o comandante Rui.",
+    "O Breno sabe que a Sofia fala com alguém de fora; o Diego ainda não sabe da Vera nem onde vocês estão escondidas.",
+    "O plano do Breno continua: pouso às 4h numa pista particular fora do Brasil."
   ]
 }

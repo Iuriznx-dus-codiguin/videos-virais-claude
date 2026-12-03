@@ -963,6 +963,14 @@
           "som": "clique",
           "volume": 0.3
         }
+      ],
+      "rotulos": [
+        {
+          "alvo": "vera",
+          "texto": "VERA · COMISSÁRIA",
+          "de": "f10",
+          "ate": "f10:fim+0.3"
+        }
       ]
     },
     {
@@ -1025,12 +1033,12 @@
           "tipo": "geral",
           "alvo": "diego",
           "camera": [
-            0.28,
+            0.05,
             1.35,
             -3.0
           ],
           "movimento": "travelling",
-          "intensidade": 0.15,
+          "intensidade": 0.12,
           "transicao": "chicote"
         }
       ],
@@ -1175,6 +1183,16 @@
           "de": "f16:NOME",
           "som": "impacto",
           "volume": 0.3
+        }
+      ],
+      "rotulos": [
+        {
+          "alvo": "diego",
+          "texto": "DIEGO · O CÚMPLICE",
+          "de": "f14",
+          "ate": "f14:fim",
+          "lado": "direita",
+          "altura": 0.4
         }
       ]
     },
