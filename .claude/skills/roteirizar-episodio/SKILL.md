@@ -16,7 +16,7 @@ Trabalhe sempre em **uma série por sessão** (economiza uso). Fale com o Iuri e
 ## 1. Preparar
 1. `cd motor && npm ci` (se faltar node_modules) e `npm run dados -- baixar` (traz séries, estado, vozes e regras do ramo `dados`).
 2. Voz (uma vez por sessão, ~4 min): `bash voz/instalar.sh`. Se falhar por rede (huggingface.co, *.hf.co, download.pytorch.org, download-r2.pytorch.org), siga sem voz e avise o Iuri qual host foi bloqueado; o vídeo sai marcado "sem voz". Nunca finja que há voz.
-3. Descubra quais partes produzir hoje (calendário em `motor/producao/PRODUCAO.md`: sexta produz sexta + 2 de sábado; sábado produz 2 de domingo; domingo nada). Confira `npm run dados -- entregas` para não refazer o que já foi entregue. Faça as partes **uma de cada vez, na ordem**, cada uma com os passos 2 a 7. **Nunca rode `npm run vozes` e `npm run render` ao mesmo tempo** (dividem os 4 núcleos: uma fala de ~1,5 min passa de 40 min e o render dobra): termine um antes de começar o outro.
+3. Antes do item 2, descubra se há parte para produzir hoje (calendário em `motor/producao/PRODUCAO.md`, desde 03/12: uma parte a cada dois dias, às 18h, nas datas com número de dias desde 04/12/2026 par; `TZ=America/Sao_Paulo python3 -c "import datetime as d;t=d.date.today();print(t,(t-d.date(2026,12,4)).days%2)"` dá 0 nesses dias). Cubra hoje e, no sábado, também o domingo; no sábado sai sempre uma. Sem parte hoje, não instale a voz nem produza: mande uma linha com a data da próxima parte e termine. O texto antigo da rotina (3 partes na sexta, 2 no sábado) não vale mais. Confira `npm run dados -- entregas` para não refazer o que já foi entregue. Faça as partes **uma de cada vez, na ordem**, cada uma com os passos 2 a 7. **Nunca rode `npm run vozes` e `npm run render` ao mesmo tempo** (dividem os 4 núcleos: uma fala de ~1,5 min passa de 40 min e o render dobra): termine um antes de começar o outro.
 4. Se o `salvar` ou o `entregar` parar dizendo que outra sessão salvou a série depois do seu `baixar`, não force: junte a versão do ramo (fica em `out/dados-ramo/<serie>/`) com a sua em `public/series/<serie>/`, como a mensagem explica, e rode o mesmo comando com `--juntei`.
 5. Leia só: `estrutura.md` e `modelos.md` desta skill (o jeito de contar), `public/series/_historias/regras.md`, `public/series/<serie>/regras.md`, `estado.json`, `biblia.json` e `roteiro-geral.md` (o mapa da história: siga-o). Do episódio anterior leia só `resumo_ultima`.
 6. Série nova: crie `biblia.json` (modelo: `public/series/voo-818/biblia.json`), `regras.md` e `roteiro-geral.md` com a história inteira e, para cada parte, o problema do gancho "Se você...", o passo do mistério e a virada.
@@ -66,7 +66,7 @@ Agora cada frase vira uma imagem.
 
 ## 7. Entregar
 1. Atualize `estado.json`: `proxima_parte` +1 e `resumo_ultima` (3 a 5 linhas: o que aconteceu e como terminou). Fato novo vai para `biblia.json` (`fatos`, `ganchos_abertos`).
-2. `npm run dados -- entregar <serie> <parte> --dia=AAAA-MM-DD --hora=18:00` (11:00 ou 18:00 conforme o calendário). Guarda o vídeo, o texto para postar e a série no ramo `dados`.
+2. `npm run dados -- entregar <serie> <parte> --dia=AAAA-MM-DD --hora=18:00` (sempre 18:00; o dia é a data de publicação do calendário). Guarda o vídeo, o texto para postar e a série no ramo `dados`.
 3. Para o Iuri, mande o próprio mp4 do render (qualidade média, 20 a 35 MB) e a imagem da capa: não precisa mais de cópia leve. Se o render avisar que o tamanho saiu fora disso, diga no aviso final.
 
 ## 8. Roteiro da próxima parte (sempre)
