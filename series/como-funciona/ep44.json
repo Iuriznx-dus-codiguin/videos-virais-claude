@@ -1,0 +1,3642 @@
+{
+ "serie": "como-funciona",
+ "parte": 44,
+ "titulo": "Como o cinto sabe que você bateu?",
+ "musica": "curiosidade",
+ "personagens": {
+  "bohlin_inv": {
+   "nome": "Nils Bohlin",
+   "papel": "engenheiro sueco; fazia assentos ejetores de avião na Saab e foi para a Volvo em 1958; em 1959 a Volvo lançou o cinto de três pontos dele; não fala",
+   "visual": {
+    "altura": 1,
+    "corpo": "#546E7A",
+    "cabeca": "#F5D6C0",
+    "olhos": "redondos",
+    "sobrancelhas": "grossas",
+    "acessorios": [
+     {
+      "tipo": "cabelo_curto",
+      "cor": "#5D4037"
+     },
+     {
+      "tipo": "oculos",
+      "cor": "#263238"
+     }
+    ]
+   }
+  }
+ },
+ "modelos": {
+  "carro": [
+   {
+    "id": "estrada",
+    "forma": "caixa",
+    "tam": [
+     0.62,
+     0.006,
+     0.26
+    ],
+    "cor": "#37474F",
+    "pos": [
+     0,
+     0.003,
+     0
+    ]
+   },
+   {
+    "id": "risco0",
+    "forma": "caixa",
+    "tam": [
+     0.06,
+     0.003,
+     0.014
+    ],
+    "cor": "#FFFFFF",
+    "sem_contorno": true,
+    "pos": [
+     -0.21,
+     0.0075,
+     0.122
+    ]
+   },
+   {
+    "id": "risco1",
+    "forma": "caixa",
+    "tam": [
+     0.06,
+     0.003,
+     0.014
+    ],
+    "cor": "#FFFFFF",
+    "sem_contorno": true,
+    "pos": [
+     -0.07,
+     0.0075,
+     0.122
+    ]
+   },
+   {
+    "id": "risco2",
+    "forma": "caixa",
+    "tam": [
+     0.06,
+     0.003,
+     0.014
+    ],
+    "cor": "#FFFFFF",
+    "sem_contorno": true,
+    "pos": [
+     0.07,
+     0.0075,
+     0.122
+    ]
+   },
+   {
+    "id": "risco3",
+    "forma": "caixa",
+    "tam": [
+     0.06,
+     0.003,
+     0.014
+    ],
+    "cor": "#FFFFFF",
+    "sem_contorno": true,
+    "pos": [
+     0.21,
+     0.0075,
+     0.122
+    ]
+   },
+   {
+    "id": "muro",
+    "forma": "caixa",
+    "tam": [
+     0.04,
+     0.17,
+     0.28
+    ],
+    "cor": "#B0BEC5",
+    "pos": [
+     0.29,
+     0.085,
+     0
+    ]
+   },
+   {
+    "id": "muro_f1",
+    "forma": "caixa",
+    "tam": [
+     0.042,
+     0.03,
+     0.282
+    ],
+    "cor": "#FFC107",
+    "sem_contorno": true,
+    "pos": [
+     0.0,
+     0.045,
+     0
+    ],
+    "pai": "muro"
+   },
+   {
+    "id": "muro_f2",
+    "forma": "caixa",
+    "tam": [
+     0.042,
+     0.03,
+     0.282
+    ],
+    "cor": "#FFC107",
+    "sem_contorno": true,
+    "pos": [
+     0.0,
+     -0.035,
+     0
+    ],
+    "pai": "muro"
+   },
+   {
+    "id": "chassi",
+    "forma": "caixa",
+    "tam": [
+     0.44,
+     0.05,
+     0.2
+    ],
+    "cor": "#E53935",
+    "pos": [
+     0,
+     0.075,
+     0
+    ]
+   },
+   {
+    "id": "capo",
+    "forma": "caixa",
+    "tam": [
+     0.12,
+     0.045,
+     0.2
+    ],
+    "cor": "#E53935",
+    "pos": [
+     0.16,
+     0.0475,
+     0
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "farol_e",
+    "forma": "esfera",
+    "tam": [
+     0.012
+    ],
+    "cor": "#FFF59D",
+    "pos": [
+     0.221,
+     0.037,
+     0.07
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "farol_d",
+    "forma": "esfera",
+    "tam": [
+     0.012
+    ],
+    "cor": "#FFF59D",
+    "pos": [
+     0.221,
+     0.037,
+     -0.07
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "traseira",
+    "forma": "caixa",
+    "tam": [
+     0.08,
+     0.04,
+     0.2
+    ],
+    "cor": "#E53935",
+    "pos": [
+     -0.18,
+     0.045,
+     0
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "painel",
+    "forma": "caixa",
+    "tam": [
+     0.025,
+     0.085,
+     0.2
+    ],
+    "cor": "#B71C1C",
+    "pos": [
+     0.0875,
+     0.0675,
+     0
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "volante",
+    "forma": "toro",
+    "tam": [
+     0.026,
+     0.0055
+    ],
+    "cor": "#212121",
+    "giro": [
+     0,
+     0,
+     70
+    ],
+    "pos": [
+     0.066,
+     0.113,
+     0.05
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "assento",
+    "forma": "caixa",
+    "tam": [
+     0.085,
+     0.025,
+     0.08
+    ],
+    "cor": "#37474F",
+    "pos": [
+     -0.03,
+     0.0375,
+     0.05
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "encosto",
+    "forma": "caixa",
+    "tam": [
+     0.025,
+     0.12,
+     0.08
+    ],
+    "cor": "#37474F",
+    "giro": [
+     0,
+     0,
+     10
+    ],
+    "pos": [
+     -0.08,
+     0.105,
+     0.05
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "assento2",
+    "forma": "caixa",
+    "tam": [
+     0.085,
+     0.025,
+     0.08
+    ],
+    "cor": "#37474F",
+    "pos": [
+     -0.03,
+     0.0375,
+     -0.05
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "encosto2",
+    "forma": "caixa",
+    "tam": [
+     0.025,
+     0.12,
+     0.08
+    ],
+    "cor": "#37474F",
+    "giro": [
+     0,
+     0,
+     10
+    ],
+    "pos": [
+     -0.08,
+     0.105,
+     -0.05
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "coluna_b",
+    "forma": "caixa",
+    "tam": [
+     0.018,
+     0.16,
+     0.018
+    ],
+    "cor": "#CFD8DC",
+    "pos": [
+     -0.1,
+     0.105,
+     0.096
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "guia",
+    "forma": "caixa",
+    "tam": [
+     0.022,
+     0.012,
+     0.022
+    ],
+    "cor": "#90A4AE",
+    "pos": [
+     -0.095,
+     0.175,
+     0.088
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "caixinha",
+    "forma": "caixa",
+    "tam": [
+     0.04,
+     0.035,
+     0.03
+    ],
+    "cor": "#455A64",
+    "pos": [
+     -0.1,
+     0.045,
+     0.092
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "roda_fe",
+    "forma": "cilindro",
+    "tam": [
+     0.04,
+     0.03
+    ],
+    "cor": "#212121",
+    "giro": [
+     90,
+     0,
+     0
+    ],
+    "pos": [
+     0.15,
+     -0.035,
+     0.095
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "calota_fe",
+    "forma": "cilindro",
+    "tam": [
+     0.017,
+     0.034
+    ],
+    "cor": "#ECEFF1",
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "pai": "roda_fe"
+   },
+   {
+    "id": "raio_fe",
+    "forma": "caixa",
+    "tam": [
+     0.062,
+     0.036,
+     0.009
+    ],
+    "cor": "#FFC107",
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "pai": "roda_fe"
+   },
+   {
+    "id": "roda_fd",
+    "forma": "cilindro",
+    "tam": [
+     0.04,
+     0.03
+    ],
+    "cor": "#212121",
+    "giro": [
+     90,
+     0,
+     0
+    ],
+    "pos": [
+     0.15,
+     -0.035,
+     -0.095
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "calota_fd",
+    "forma": "cilindro",
+    "tam": [
+     0.017,
+     0.034
+    ],
+    "cor": "#ECEFF1",
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "pai": "roda_fd"
+   },
+   {
+    "id": "raio_fd",
+    "forma": "caixa",
+    "tam": [
+     0.062,
+     0.036,
+     0.009
+    ],
+    "cor": "#FFC107",
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "pai": "roda_fd"
+   },
+   {
+    "id": "roda_te",
+    "forma": "cilindro",
+    "tam": [
+     0.04,
+     0.03
+    ],
+    "cor": "#212121",
+    "giro": [
+     90,
+     0,
+     0
+    ],
+    "pos": [
+     -0.15,
+     -0.035,
+     0.095
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "calota_te",
+    "forma": "cilindro",
+    "tam": [
+     0.017,
+     0.034
+    ],
+    "cor": "#ECEFF1",
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "pai": "roda_te"
+   },
+   {
+    "id": "raio_te",
+    "forma": "caixa",
+    "tam": [
+     0.062,
+     0.036,
+     0.009
+    ],
+    "cor": "#FFC107",
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "pai": "roda_te"
+   },
+   {
+    "id": "roda_td",
+    "forma": "cilindro",
+    "tam": [
+     0.04,
+     0.03
+    ],
+    "cor": "#212121",
+    "giro": [
+     90,
+     0,
+     0
+    ],
+    "pos": [
+     -0.15,
+     -0.035,
+     -0.095
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "calota_td",
+    "forma": "cilindro",
+    "tam": [
+     0.017,
+     0.034
+    ],
+    "cor": "#ECEFF1",
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "pai": "roda_td"
+   },
+   {
+    "id": "raio_td",
+    "forma": "caixa",
+    "tam": [
+     0.062,
+     0.036,
+     0.009
+    ],
+    "cor": "#FFC107",
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "pai": "roda_td"
+   },
+   {
+    "id": "quadril",
+    "forma": "esfera",
+    "tam": [
+     0.014
+    ],
+    "cor": "#F9A825",
+    "pos": [
+     -0.035,
+     0.063,
+     0.05
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "tronco",
+    "forma": "caixa",
+    "tam": [
+     0.04,
+     0.075,
+     0.05
+    ],
+    "cor": "#FDD835",
+    "pos": [
+     -0.005,
+     0.05,
+     0.0
+    ],
+    "pai": "quadril"
+   },
+   {
+    "id": "cabeca",
+    "forma": "esfera",
+    "tam": [
+     0.026
+    ],
+    "cor": "#FDD835",
+    "pos": [
+     -0.005,
+     0.117,
+     0.0
+    ],
+    "pai": "quadril"
+   },
+   {
+    "id": "marca_cab",
+    "forma": "cilindro",
+    "tam": [
+     0.011,
+     0.004
+    ],
+    "cor": "#212121",
+    "giro": [
+     90,
+     0,
+     0
+    ],
+    "sem_contorno": true,
+    "pos": [
+     -0.005,
+     0.117,
+     0.027
+    ],
+    "pai": "quadril"
+   },
+   {
+    "id": "bd",
+    "forma": "capsula",
+    "tam": [
+     0.008,
+     0.08
+    ],
+    "cor": "#FDD835",
+    "giro": [
+     0,
+     0,
+     -107
+    ],
+    "pos": [
+     0.047,
+     0.062,
+     0.027
+    ],
+    "pai": "quadril"
+   },
+   {
+    "id": "be",
+    "forma": "capsula",
+    "tam": [
+     0.008,
+     0.08
+    ],
+    "cor": "#FDD835",
+    "giro": [
+     0,
+     0,
+     -107
+    ],
+    "pos": [
+     0.047,
+     0.062,
+     -0.027
+    ],
+    "pai": "quadril"
+   },
+   {
+    "id": "faixa_peito",
+    "forma": "caixa",
+    "tam": [
+     0.006,
+     0.105,
+     0.012
+    ],
+    "cor": "#1E88E5",
+    "giro": [
+     38,
+     0,
+     0
+    ],
+    "pos": [
+     0.018,
+     0.052,
+     0.0
+    ],
+    "pai": "quadril"
+   },
+   {
+    "id": "faixa_ombro",
+    "forma": "caixa",
+    "tam": [
+     0.07,
+     0.006,
+     0.012
+    ],
+    "cor": "#1E88E5",
+    "giro": [
+     0,
+     0,
+     -13
+    ],
+    "pos": [
+     -0.0275,
+     0.1045,
+     0.031
+    ],
+    "pai": "quadril"
+   },
+   {
+    "id": "coxa",
+    "forma": "caixa",
+    "tam": [
+     0.075,
+     0.026,
+     0.045
+    ],
+    "cor": "#FDD835",
+    "pos": [
+     0.005,
+     0.065,
+     0.05
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "canela",
+    "forma": "caixa",
+    "tam": [
+     0.025,
+     0.06,
+     0.04
+    ],
+    "cor": "#FDD835",
+    "pos": [
+     0.045,
+     0.04,
+     0.05
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "faixa_cintura",
+    "forma": "caixa",
+    "tam": [
+     0.014,
+     0.014,
+     0.062
+    ],
+    "cor": "#1E88E5",
+    "pos": [
+     -0.022,
+     0.082,
+     0.05
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "fivela",
+    "forma": "caixa",
+    "tam": [
+     0.016,
+     0.02,
+     0.012
+    ],
+    "cor": "#B0BEC5",
+    "pos": [
+     -0.025,
+     0.075,
+     0.014
+    ],
+    "pai": "chassi"
+   },
+   {
+    "id": "seta_corpo",
+    "forma": "seta",
+    "tam": [
+     0.07,
+     0.008
+    ],
+    "cor": "#FF6D00",
+    "giro": [
+     0,
+     0,
+     -90
+    ],
+    "oculta": true,
+    "sem_contorno": true,
+    "pos": [
+     0.04,
+     0.215,
+     0.05
+    ],
+    "pai": "chassi"
+   }
+  ],
+  "treno_1959": [
+   {
+    "id": "tabua",
+    "forma": "caixa",
+    "tam": [
+     0.34,
+     0.01,
+     0.14
+    ],
+    "cor": "#3E2723",
+    "pos": [
+     0,
+     -0.004,
+     0
+    ]
+   },
+   {
+    "id": "trilho",
+    "forma": "caixa",
+    "tam": [
+     0.3,
+     0.01,
+     0.08
+    ],
+    "cor": "#5D4037",
+    "pos": [
+     0,
+     0.005,
+     0
+    ]
+   },
+   {
+    "id": "batente",
+    "forma": "caixa",
+    "tam": [
+     0.015,
+     0.05,
+     0.08
+    ],
+    "cor": "#424242",
+    "pos": [
+     0.1425,
+     0.03,
+     0
+    ]
+   },
+   {
+    "id": "treno",
+    "forma": "caixa",
+    "tam": [
+     0.12,
+     0.02,
+     0.07
+    ],
+    "cor": "#3E2723",
+    "pos": [
+     -0.02,
+     0.02,
+     0
+    ]
+   },
+   {
+    "id": "banco",
+    "forma": "caixa",
+    "tam": [
+     0.05,
+     0.018,
+     0.05
+    ],
+    "cor": "#6D4C41",
+    "pos": [
+     -0.005,
+     0.019,
+     0
+    ],
+    "pai": "treno"
+   },
+   {
+    "id": "encosto_t",
+    "forma": "caixa",
+    "tam": [
+     0.016,
+     0.07,
+     0.05
+    ],
+    "cor": "#6D4C41",
+    "pos": [
+     -0.035,
+     0.063,
+     0
+    ],
+    "pai": "treno"
+   },
+   {
+    "id": "quadril_t",
+    "forma": "esfera",
+    "tam": [
+     0.009
+    ],
+    "cor": "#F9A825",
+    "pos": [
+     -0.015,
+     0.034,
+     0
+    ],
+    "pai": "treno"
+   },
+   {
+    "id": "tronco_t",
+    "forma": "caixa",
+    "tam": [
+     0.026,
+     0.05,
+     0.034
+    ],
+    "cor": "#FDD835",
+    "pos": [
+     -0.003,
+     0.03,
+     0
+    ],
+    "pai": "quadril_t"
+   },
+   {
+    "id": "cabeca_t",
+    "forma": "esfera",
+    "tam": [
+     0.017
+    ],
+    "cor": "#FDD835",
+    "pos": [
+     -0.003,
+     0.074,
+     0
+    ],
+    "pai": "quadril_t"
+   },
+   {
+    "id": "faixa_peito_t",
+    "forma": "caixa",
+    "tam": [
+     0.005,
+     0.066,
+     0.012
+    ],
+    "cor": "#0D2A5C",
+    "giro": [
+     35,
+     0,
+     0
+    ],
+    "oculta": true,
+    "pos": [
+     0.0115,
+     0.03,
+     0
+    ],
+    "pai": "quadril_t"
+   },
+   {
+    "id": "coxa_t",
+    "forma": "caixa",
+    "tam": [
+     0.05,
+     0.016,
+     0.03
+    ],
+    "cor": "#FDD835",
+    "pos": [
+     0.01,
+     0.035,
+     0
+    ],
+    "pai": "treno"
+   },
+   {
+    "id": "canela_t",
+    "forma": "caixa",
+    "tam": [
+     0.014,
+     0.04,
+     0.026
+    ],
+    "cor": "#FDD835",
+    "pos": [
+     0.032,
+     0.015,
+     0
+    ],
+    "pai": "treno"
+   },
+   {
+    "id": "faixa_barriga",
+    "forma": "caixa",
+    "tam": [
+     0.013,
+     0.013,
+     0.042
+    ],
+    "cor": "#0D2A5C",
+    "pos": [
+     -0.007,
+     0.046,
+     0
+    ],
+    "pai": "treno"
+   }
+  ],
+  "carretel": [
+   {
+    "id": "fundo",
+    "forma": "caixa",
+    "tam": [
+     0.3,
+     0.34,
+     0.01
+    ],
+    "cor": "#1C2B33",
+    "sem_contorno": true,
+    "pos": [
+     0,
+     0.18,
+     -0.045
+    ]
+   },
+   {
+    "id": "base",
+    "forma": "caixa",
+    "tam": [
+     0.32,
+     0.02,
+     0.1
+    ],
+    "cor": "#455A64",
+    "pos": [
+     0,
+     0.01,
+     0
+    ]
+   },
+   {
+    "id": "lateral_e",
+    "forma": "caixa",
+    "tam": [
+     0.015,
+     0.33,
+     0.09
+    ],
+    "cor": "#607D8B",
+    "pos": [
+     -0.155,
+     0.185,
+     -0.005
+    ]
+   },
+   {
+    "id": "lateral_d",
+    "forma": "caixa",
+    "tam": [
+     0.015,
+     0.33,
+     0.09
+    ],
+    "cor": "#607D8B",
+    "pos": [
+     0.155,
+     0.185,
+     -0.005
+    ]
+   },
+   {
+    "id": "rolo",
+    "forma": "cilindro",
+    "tam": [
+     0.075,
+     0.05
+    ],
+    "cor": "#1565C0",
+    "giro": [
+     90,
+     0,
+     0
+    ],
+    "pos": [
+     0.0,
+     0.21,
+     0.0
+    ]
+   },
+   {
+    "id": "dentes",
+    "forma": "engrenagem",
+    "tam": [
+     0.062,
+     0.012,
+     14
+    ],
+    "cor": "#FFC107",
+    "pos": [
+     0,
+     0.031,
+     0
+    ],
+    "pai": "rolo"
+   },
+   {
+    "id": "cubo",
+    "forma": "cilindro",
+    "tam": [
+     0.016,
+     0.02
+    ],
+    "cor": "#ECEFF1",
+    "pos": [
+     0,
+     0.04,
+     0
+    ],
+    "pai": "rolo"
+   },
+   {
+    "id": "pecinha",
+    "forma": "caixa",
+    "tam": [
+     0.016,
+     0.008,
+     0.01
+    ],
+    "cor": "#FF7043",
+    "pos": [
+     0,
+     0.046,
+     -0.026
+    ],
+    "pai": "rolo"
+   },
+   {
+    "id": "faixa",
+    "forma": "caixa",
+    "tam": [
+     0.006,
+     0.22,
+     0.046
+    ],
+    "cor": "#1E88E5",
+    "pos": [
+     0.078,
+     0.32,
+     0
+    ]
+   },
+   {
+    "id": "mola",
+    "forma": "mola",
+    "tam": [
+     0.016,
+     0.062,
+     6,
+     0.0035
+    ],
+    "cor": "#B0BEC5",
+    "giro": [
+     0,
+     0,
+     90
+    ],
+    "pos": [
+     -0.115,
+     0.21,
+     0
+    ]
+   },
+   {
+    "id": "copinho",
+    "forma": "cone",
+    "tam": [
+     0.026,
+     0.03
+    ],
+    "cor": "#78909C",
+    "giro": [
+     180,
+     0,
+     0
+    ],
+    "pos": [
+     0.02,
+     0.048,
+     0.02
+    ]
+   },
+   {
+    "id": "bolinha",
+    "forma": "esfera",
+    "tam": [
+     0.013
+    ],
+    "cor": "#ECEFF1",
+    "pos": [
+     0.02,
+     0.07,
+     0.024
+    ]
+   },
+   {
+    "id": "pino",
+    "forma": "cilindro",
+    "tam": [
+     0.003,
+     0.03
+    ],
+    "cor": "#90A4AE",
+    "pos": [
+     0.02,
+     0.098,
+     0.024
+    ]
+   },
+   {
+    "id": "trava_eixo",
+    "forma": "esfera",
+    "tam": [
+     0.007
+    ],
+    "cor": "#90A4AE",
+    "pos": [
+     0.06,
+     0.12,
+     0.03
+    ]
+   },
+   {
+    "id": "trava",
+    "forma": "caixa",
+    "tam": [
+     0.055,
+     0.012,
+     0.014
+    ],
+    "cor": "#E53935",
+    "pos": [
+     -0.0275,
+     0.0,
+     0.0
+    ],
+    "pai": "trava_eixo"
+   },
+   {
+    "id": "seta_puxa0",
+    "forma": "seta",
+    "tam": [
+     0.06,
+     0.008
+    ],
+    "cor": "#FFFFFF",
+    "oculta": true,
+    "sem_contorno": true,
+    "pos": [
+     0.115,
+     0.34,
+     0.02
+    ]
+   },
+   {
+    "id": "seta_puxa1",
+    "forma": "seta",
+    "tam": [
+     0.06,
+     0.008
+    ],
+    "cor": "#FFFFFF",
+    "oculta": true,
+    "sem_contorno": true,
+    "pos": [
+     0.115,
+     0.34,
+     0.02
+    ]
+   },
+   {
+    "id": "seta_puxa2",
+    "forma": "seta",
+    "tam": [
+     0.06,
+     0.008
+    ],
+    "cor": "#FFFFFF",
+    "oculta": true,
+    "sem_contorno": true,
+    "pos": [
+     0.115,
+     0.34,
+     0.02
+    ]
+   },
+   {
+    "id": "seta_enrola",
+    "forma": "seta",
+    "tam": [
+     0.06,
+     0.008
+    ],
+    "cor": "#FFFFFF",
+    "giro": [
+     0,
+     0,
+     180
+    ],
+    "oculta": true,
+    "sem_contorno": true,
+    "pos": [
+     0.115,
+     0.34,
+     0.02
+    ]
+   },
+   {
+    "id": "pretensor",
+    "forma": "cilindro",
+    "tam": [
+     0.018,
+     0.075
+    ],
+    "cor": "#D32F2F",
+    "giro": [
+     0,
+     0,
+     90
+    ],
+    "oculta": true,
+    "pos": [
+     -0.085,
+     0.065,
+     0.028
+    ]
+   },
+   {
+    "id": "pretensor_tampa",
+    "forma": "cilindro",
+    "tam": [
+     0.02,
+     0.012
+    ],
+    "cor": "#FFC107",
+    "pos": [
+     0,
+     0.04,
+     0
+    ],
+    "pai": "pretensor"
+   },
+   {
+    "id": "seta_enrola2",
+    "forma": "seta",
+    "tam": [
+     0.06,
+     0.008
+    ],
+    "cor": "#FF6D00",
+    "giro": [
+     0,
+     0,
+     180
+    ],
+    "oculta": true,
+    "sem_contorno": true,
+    "pos": [
+     0.115,
+     0.34,
+     0.02
+    ]
+   },
+   {
+    "id": "casca",
+    "forma": "caixa",
+    "tam": [
+     0.33,
+     0.34,
+     0.012
+    ],
+    "cor": "#546E7A",
+    "pos": [
+     0,
+     0.18,
+     0.052
+    ]
+   },
+   {
+    "id": "casca_furo",
+    "forma": "caixa",
+    "tam": [
+     0.03,
+     0.008,
+     0.014
+    ],
+    "cor": "#263238",
+    "pos": [
+     0.078,
+     0.155,
+     0.0
+    ],
+    "pai": "casca"
+   }
+  ]
+ },
+ "falas": [
+  {
+   "id": "f1",
+   "quem": "tito",
+   "texto": "E SE o carro bater agora? Esse cinto, que estica tão fácil, vai te SEGURAR?",
+   "tom": "surpreso"
+  },
+  {
+   "id": "f2",
+   "quem": "tito",
+   "texto": "Quem resolveu isso fazia assentos que jogam o piloto para fora do AVIÃO.",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f3",
+   "quem": "tito",
+   "texto": "Em 1959, na Suécia, Nils Bohlin, engenheiro da Volvo, testou os cintos da época.",
+   "off": true
+  },
+  {
+   "id": "f4",
+   "quem": "tito",
+   "texto": "MAS eles tinham uma faixa só. Na batida, o corpo DOBRAVA por cima dela.",
+   "off": true,
+   "tom": "tenso"
+  },
+  {
+   "id": "f5",
+   "quem": "tito",
+   "texto": "Então ele juntou DUAS faixas: uma no quadril e outra no ombro, os ossos mais fortes.",
+   "off": true,
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f6",
+   "quem": "tito",
+   "texto": "Funciona assim: o carro para na batida, e o seu corpo continua indo. É a INÉRCIA."
+  },
+  {
+   "id": "f7",
+   "quem": "tito",
+   "texto": "A faixa sai de um CARRETEL com mola: solta quando você puxa e enrola quando você solta.",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f8",
+   "quem": "tito",
+   "texto": "MAS se ele soltasse sempre, na batida ele soltaria TAMBÉM. E você ia junto.",
+   "tom": "tenso"
+  },
+  {
+   "id": "f9",
+   "quem": "tito",
+   "texto": "Por isso, lá embaixo, tem uma BOLINHA de metal, parada num copinho."
+  },
+  {
+   "id": "f10",
+   "quem": "tito",
+   "texto": "Na batida, a bolinha continua indo, sobe no copinho e empurra uma TRAVA."
+  },
+  {
+   "id": "f11",
+   "quem": "tito",
+   "texto": "A trava encaixa nos dentes do carretel, e a faixa para na HORA.",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f12",
+   "quem": "tito",
+   "texto": "E no puxão rápido? O carretel gira tão rápido que uma pecinha é jogada para FORA e trava."
+  },
+  {
+   "id": "f13",
+   "quem": "tito",
+   "texto": "E nos carros novos, uma pequena EXPLOSÃO enrola a faixa na batida e cola você no banco."
+  },
+  {
+   "id": "f14",
+   "quem": "tito",
+   "texto": "E a Volvo não guardou segredo: deixou qualquer fábrica copiar o cinto, de GRAÇA.",
+   "off": true,
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f15",
+   "quem": "tito",
+   "texto": "Segundo a Volvo, ele já salvou mais de um MILHÃO de vidas.",
+   "tom": "surpreso",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f16",
+   "quem": "tito",
+   "texto": "Por isso ele estica tão fácil: quem decide a hora de te segurar é uma BOLINHA.",
+   "tom": "feliz"
+  }
+ ],
+ "chamada": {
+  "pergunta": "E agora, topa construir uma turbina de vento?",
+  "texto": "Comenta",
+  "destaque": "EÓLICA"
+ },
+ "postagem": {
+  "titulo": "Como funciona o cinto de segurança? A bolinha que trava",
+  "descricao": "Como funciona o cinto de segurança por dentro: o carretel com mola, a bolinha que sente a batida e a trava que segura a faixa na hora. E Nils Bohlin, o engenheiro da Volvo que criou o cinto de três pontos em 1959.",
+  "hashtags": [
+   "comofunciona",
+   "cintodeseguranca",
+   "carros",
+   "fisica",
+   "curiosidades"
+  ],
+  "comentario": "Eu achava que o cinto travava pela força do puxão. Quem decide é uma bolinha! Você sabia?",
+  "capa": "f10:trava+0.3"
+ },
+ "cenas": [
+  {
+   "id": "gancho",
+   "cenario": "estudio",
+   "ambiente": "estudio",
+   "filtro": "vivo",
+   "personagens": {
+    "tito": {
+     "em": "apresentador",
+     "olhando": "maquete",
+     "expressao": "desconfiado"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "maquete",
+     "modelo": "carro",
+     "em": "pedestal"
+    }
+   ],
+   "animacoes": [
+    {
+     "peca": "roda_fe",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -1.6,
+     "de": "inicio",
+     "ate": "f1:bater"
+    },
+    {
+     "peca": "roda_fd",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -1.6,
+     "de": "inicio",
+     "ate": "f1:bater"
+    },
+    {
+     "peca": "roda_te",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -1.6,
+     "de": "inicio",
+     "ate": "f1:bater"
+    },
+    {
+     "peca": "roda_td",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -1.6,
+     "de": "inicio",
+     "ate": "f1:bater"
+    },
+    {
+     "peca": "risco0",
+     "faz": "mover",
+     "desloc": [
+      -0.09,
+      0,
+      0
+     ],
+     "de": "inicio",
+     "ate": "f1:bater"
+    },
+    {
+     "peca": "risco1",
+     "faz": "mover",
+     "desloc": [
+      -0.09,
+      0,
+      0
+     ],
+     "de": "inicio",
+     "ate": "f1:bater"
+    },
+    {
+     "peca": "risco2",
+     "faz": "mover",
+     "desloc": [
+      -0.09,
+      0,
+      0
+     ],
+     "de": "inicio",
+     "ate": "f1:bater"
+    },
+    {
+     "peca": "risco3",
+     "faz": "mover",
+     "desloc": [
+      -0.09,
+      0,
+      0
+     ],
+     "de": "inicio",
+     "ate": "f1:bater"
+    },
+    {
+     "peca": "chassi",
+     "faz": "mover",
+     "desloc": [
+      0.055,
+      0,
+      0
+     ],
+     "de": "f1:bater-0.2",
+     "ate": "f1:bater"
+    },
+    {
+     "peca": "quadril",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": -24,
+     "de": "f1:bater",
+     "ate": "f1:bater+0.22"
+    },
+    {
+     "peca": "quadril",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": 24,
+     "de": "f1:bater+0.35",
+     "ate": "f1:bater+0.9"
+    },
+    {
+     "peca": "muro",
+     "faz": "tremer",
+     "intensidade": 0.4,
+     "de": "f1:bater",
+     "ate": "f1:bater+0.35"
+    },
+    {
+     "peca": "quadril",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": -15,
+     "de": "f1:estica",
+     "ate": "f1:facil"
+    },
+    {
+     "peca": "quadril",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": 15,
+     "de": "f1:facil+0.2",
+     "ate": "f1:vai"
+    }
+   ],
+   "acoes": [
+    {
+     "quem": "tito",
+     "olhar": "maquete",
+     "expressao": "nervoso",
+     "de": "inicio"
+    },
+    {
+     "quem": "tito",
+     "faz": "susto",
+     "olhar": "maquete",
+     "expressao": "surpreso",
+     "de": "f1:bater"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "desconfiado",
+     "de": "f1:vai"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": [
+      0,
+      3,
+      0
+     ],
+     "olhar": "camera",
+     "expressao": "surpreso",
+     "de": "f2:assentos"
+    }
+   ],
+   "planos": [
+    {
+     "de": "inicio",
+     "tipo": "detalhe",
+     "camera": [
+      0.584,
+      1.408,
+      0.985
+     ],
+     "alvo": [
+      0.06,
+      1.13,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.4
+    },
+    {
+     "de": "f1:bater+0.1",
+     "tipo": "detalhe",
+     "camera": [
+      0.503,
+      1.377,
+      0.582
+     ],
+     "alvo": [
+      0.04,
+      1.17,
+      0.03
+     ],
+     "movimento": "zoom_rapido"
+    },
+    {
+     "de": "f1:cinto",
+     "tipo": "detalhe",
+     "camera": [
+      0.319,
+      1.24,
+      0.165
+     ],
+     "alvo": [
+      -0.02,
+      1.19,
+      0.055
+     ],
+     "movimento": "arco",
+     "intensidade": 0.35
+    },
+    {
+     "de": "f1:vai",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "zoom_rapido",
+     "transicao": "chicote"
+    },
+    {
+     "de": "f2:assentos",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "travelling",
+     "intensidade": 0.3
+    }
+   ],
+   "sons": [
+    {
+     "de": "inicio",
+     "som": "engrenagem",
+     "volume": 0.35
+    },
+    {
+     "de": "f1:bater",
+     "som": "impacto",
+     "volume": 0.8
+    },
+    {
+     "de": "f1:estica",
+     "som": "clique",
+     "volume": 0.5
+    },
+    {
+     "de": "f1:segurar",
+     "som": "tensao_sobe",
+     "volume": 0.45
+    },
+    {
+     "de": "f2:aviao",
+     "som": "whoosh",
+     "volume": 0.5
+    }
+   ],
+   "efeitos": [
+    {
+     "de": "f1:bater",
+     "efeito": "zoom_soco"
+    },
+    {
+     "de": "f1:bater",
+     "ate": "f1:bater+0.4",
+     "efeito": "tremor",
+     "intensidade": 0.4
+    }
+   ],
+   "rotulos": [
+    {
+     "alvo": "faixa_peito",
+     "texto": "Cinto",
+     "de": "f1:cinto",
+     "ate": "f1:vai"
+    }
+   ]
+  },
+  {
+   "id": "suecia_1959",
+   "cenario": "oficina",
+   "ambiente": "oficina",
+   "filtro": "sepia",
+   "de": "f3",
+   "personagens": {
+    "bohlin_inv": {
+     "em": [
+      -1.0,
+      -0.3
+     ],
+     "olhando": [
+      1.2,
+      2.2,
+      3.0
+     ],
+     "expressao": "serio"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "maquete",
+     "modelo": "treno_1959",
+     "em": [
+      0,
+      -1.05
+     ],
+     "alt": 0.92,
+     "escala": 2.0
+    }
+   ],
+   "cartoes": [
+    {
+     "de": "f3:nils",
+     "ate": "f3:fim",
+     "grande": "1959",
+     "pequeno": "Nils Bohlin · Volvo, Suécia"
+    }
+   ],
+   "animacoes": [
+    {
+     "peca": "treno",
+     "faz": "mover",
+     "desloc": [
+      0.083,
+      0,
+      0
+     ],
+     "de": "f4:batida-0.15",
+     "ate": "f4:batida+0.15"
+    },
+    {
+     "peca": "quadril_t",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": -58,
+     "de": "f4:batida+0.15",
+     "ate": "f4:dobrava+0.2"
+    },
+    {
+     "peca": "treno",
+     "faz": "mover",
+     "desloc": [
+      -0.083,
+      0,
+      0
+     ],
+     "de": "f5",
+     "ate": "f5+0.3"
+    },
+    {
+     "peca": "quadril_t",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": 58,
+     "de": "f5",
+     "ate": "f5+0.3"
+    },
+    {
+     "peca": "faixa_peito_t",
+     "faz": "aparecer",
+     "de": "f5:duas"
+    },
+    {
+     "peca": "treno",
+     "faz": "mover",
+     "desloc": [
+      0.083,
+      0,
+      0
+     ],
+     "de": "f5:fortes-0.15",
+     "ate": "f5:fortes+0.15"
+    },
+    {
+     "peca": "quadril_t",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": -12,
+     "de": "f5:fortes+0.15",
+     "ate": "f5:fortes+0.35"
+    },
+    {
+     "peca": "quadril_t",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": 12,
+     "de": "f5:fortes+0.45",
+     "ate": "f5:fortes+0.9"
+    }
+   ],
+   "acoes": [
+    {
+     "quem": "bohlin_inv",
+     "faz": "virar",
+     "para": [
+      0.45,
+      2.75,
+      3.3
+     ],
+     "olhar": "camera",
+     "expressao": "serio",
+     "de": "f3"
+    },
+    {
+     "quem": "bohlin_inv",
+     "faz": "estender_mao",
+     "para": "treno_1959",
+     "olhar": "treno_1959",
+     "expressao": "determinado",
+     "de": "f3:testou"
+    },
+    {
+     "quem": "bohlin_inv",
+     "olhar": "treno_1959",
+     "expressao": "serio",
+     "de": "f4"
+    },
+    {
+     "quem": "bohlin_inv",
+     "faz": "virar",
+     "para": [
+      0.3,
+      2.85,
+      2.2
+     ],
+     "olhar": "camera",
+     "expressao": "surpreso",
+     "de": "f4:dobrava-0.3"
+    },
+    {
+     "quem": "bohlin_inv",
+     "faz": "maos_na_cabeca",
+     "olhar": "camera",
+     "expressao": "nervoso",
+     "de": "f4:dobrava+0.1",
+     "ate": "f5"
+    },
+    {
+     "quem": "bohlin_inv",
+     "faz": "estender_mao",
+     "para": "treno_1959",
+     "olhar": "treno_1959",
+     "expressao": "determinado",
+     "de": "f5:duas"
+    },
+    {
+     "quem": "bohlin_inv",
+     "faz": "acenar",
+     "olhar": "camera",
+     "expressao": "feliz",
+     "de": "f5:fortes+0.4"
+    }
+   ],
+   "planos": [
+    {
+     "de": "inicio",
+     "tipo": "aberto",
+     "camera": [
+      0.9,
+      2.85,
+      3.9
+     ],
+     "alvo": [
+      -0.4,
+      2.2,
+      -0.7
+     ],
+     "movimento": "arco",
+     "intensidade": 0.6,
+     "transicao": "desfoque"
+    },
+    {
+     "de": "f3:nils",
+     "tipo": "medio",
+     "camera": [
+      0.45,
+      2.75,
+      3.3
+     ],
+     "alvo": "bohlin_inv",
+     "movimento": "travelling",
+     "intensidade": 0.3
+    },
+    {
+     "de": "f3:testou",
+     "tipo": "detalhe",
+     "camera": [
+      0.44,
+      1.26,
+      -0.45
+     ],
+     "alvo": [
+      0.0,
+      1.07,
+      -1.05
+     ],
+     "movimento": "arco",
+     "intensidade": 0.4
+    },
+    {
+     "de": "f4:faixa",
+     "tipo": "detalhe",
+     "camera": [
+      0.6,
+      1.4,
+      -0.51
+     ],
+     "alvo": [
+      0.08,
+      1.06,
+      -1.05
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f4:dobrava",
+     "tipo": "close",
+     "camera": [
+      0.3,
+      2.85,
+      2.2
+     ],
+     "alvo": "bohlin_inv",
+     "movimento": "zoom_rapido"
+    },
+    {
+     "de": "f5",
+     "tipo": "medio",
+     "camera": [
+      0.45,
+      2.75,
+      3.3
+     ],
+     "alvo": "bohlin_inv",
+     "movimento": "travelling",
+     "intensidade": -0.3
+    },
+    {
+     "de": "f5:duas",
+     "tipo": "detalhe",
+     "camera": [
+      0.44,
+      1.26,
+      -0.45
+     ],
+     "alvo": [
+      0.0,
+      1.07,
+      -1.05
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f5:ossos",
+     "tipo": "detalhe",
+     "camera": [
+      0.0,
+      1.28,
+      0.15
+     ],
+     "alvo": [
+      0.04,
+      1.04,
+      -1.05
+     ],
+     "movimento": "arco",
+     "intensidade": -0.3
+    }
+   ],
+   "sons": [
+    {
+     "de": "f3:nils",
+     "som": "pop",
+     "volume": 0.6
+    },
+    {
+     "de": "f4:mas",
+     "som": "tensao_sobe",
+     "volume": 0.5
+    },
+    {
+     "de": "f4:batida",
+     "som": "impacto",
+     "volume": 0.7
+    },
+    {
+     "de": "f4:dobrava",
+     "som": "queda",
+     "volume": 0.5
+    },
+    {
+     "de": "f5:duas",
+     "som": "pop",
+     "volume": 0.7
+    },
+    {
+     "de": "f5:fortes",
+     "som": "impacto",
+     "volume": 0.5
+    },
+    {
+     "de": "f5:fortes+0.5",
+     "som": "ding",
+     "volume": 0.7
+    }
+   ],
+   "efeitos": [
+    {
+     "de": "f4:batida",
+     "efeito": "zoom_soco"
+    },
+    {
+     "de": "f4:batida",
+     "ate": "f4:batida+0.4",
+     "efeito": "tremor",
+     "intensidade": 0.35
+    },
+    {
+     "de": "f4:faixa",
+     "ate": "f4:batida",
+     "efeito": "circular",
+     "alvo": "faixa_barriga"
+    },
+    {
+     "de": "f5:duas",
+     "ate": "f5:quadril",
+     "efeito": "circular",
+     "alvo": "faixa_peito_t"
+    }
+   ],
+   "rotulos": [
+    {
+     "alvo": "faixa_barriga",
+     "texto": "1 faixa",
+     "de": "f4:faixa",
+     "ate": "f4:fim"
+    },
+    {
+     "alvo": "faixa_barriga",
+     "texto": "Quadril",
+     "de": "f5:quadril",
+     "ate": "f5:fim"
+    },
+    {
+     "alvo": "faixa_peito_t",
+     "texto": "Ombro",
+     "de": "f5:ombro",
+     "ate": "f5:fim"
+    }
+   ]
+  },
+  {
+   "id": "inercia",
+   "cenario": "estudio",
+   "ambiente": "estudio",
+   "filtro": "vivo",
+   "de": "f6",
+   "personagens": {
+    "tito": {
+     "em": "apresentador",
+     "olhando": "maquete",
+     "expressao": "feliz"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "maquete",
+     "modelo": "carro",
+     "em": "pedestal"
+    }
+   ],
+   "cartoes": [
+    {
+     "de": "f6:inercia",
+     "ate": "f6:fim+0.3",
+     "grande": "INÉRCIA",
+     "pequeno": "o corpo continua indo"
+    }
+   ],
+   "animacoes": [
+    {
+     "peca": "roda_fe",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -1.6,
+     "de": "inicio",
+     "ate": "f6:para"
+    },
+    {
+     "peca": "roda_fd",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -1.6,
+     "de": "inicio",
+     "ate": "f6:para"
+    },
+    {
+     "peca": "roda_te",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -1.6,
+     "de": "inicio",
+     "ate": "f6:para"
+    },
+    {
+     "peca": "roda_td",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -1.6,
+     "de": "inicio",
+     "ate": "f6:para"
+    },
+    {
+     "peca": "risco0",
+     "faz": "mover",
+     "desloc": [
+      -0.09,
+      0,
+      0
+     ],
+     "de": "inicio",
+     "ate": "f6:para"
+    },
+    {
+     "peca": "risco1",
+     "faz": "mover",
+     "desloc": [
+      -0.09,
+      0,
+      0
+     ],
+     "de": "inicio",
+     "ate": "f6:para"
+    },
+    {
+     "peca": "risco2",
+     "faz": "mover",
+     "desloc": [
+      -0.09,
+      0,
+      0
+     ],
+     "de": "inicio",
+     "ate": "f6:para"
+    },
+    {
+     "peca": "risco3",
+     "faz": "mover",
+     "desloc": [
+      -0.09,
+      0,
+      0
+     ],
+     "de": "inicio",
+     "ate": "f6:para"
+    },
+    {
+     "peca": "chassi",
+     "faz": "mover",
+     "desloc": [
+      0.055,
+      0,
+      0
+     ],
+     "de": "f6:para-0.2",
+     "ate": "f6:para"
+    },
+    {
+     "peca": "quadril",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": -24,
+     "de": "f6:para",
+     "ate": "f6:para+0.22"
+    },
+    {
+     "peca": "quadril",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": 24,
+     "de": "f6:para+0.35",
+     "ate": "f6:para+0.9"
+    },
+    {
+     "peca": "muro",
+     "faz": "tremer",
+     "intensidade": 0.4,
+     "de": "f6:para",
+     "ate": "f6:para+0.35"
+    },
+    {
+     "peca": "seta_corpo",
+     "faz": "aparecer",
+     "de": "f6:corpo"
+    },
+    {
+     "peca": "seta_corpo",
+     "faz": "mover",
+     "desloc": [
+      0.06,
+      0,
+      0
+     ],
+     "de": "f6:corpo+0.2",
+     "ate": "f6:indo+0.4"
+    },
+    {
+     "peca": "seta_corpo",
+     "faz": "sumir",
+     "de": "f6:inercia+0.6"
+    }
+   ],
+   "acoes": [
+    {
+     "quem": "tito",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "inicio"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "cabeca",
+     "olhar": "maquete",
+     "expressao": "surpreso",
+     "de": "f6:corpo"
+    }
+   ],
+   "planos": [
+    {
+     "de": "inicio",
+     "tipo": "aberto",
+     "camera": [
+      0.079,
+      1.258,
+      0.84
+     ],
+     "alvo": [
+      0.02,
+      1.14,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.35,
+     "transicao": "desfoque"
+    },
+    {
+     "de": "f6:para+0.1",
+     "tipo": "detalhe",
+     "camera": [
+      0.503,
+      1.377,
+      0.582
+     ],
+     "alvo": [
+      0.04,
+      1.17,
+      0.03
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f6:inercia",
+     "tipo": "detalhe",
+     "camera": [
+      0.06,
+      1.229,
+      0.456
+     ],
+     "alvo": [
+      -0.1,
+      1.16,
+      0.096
+     ],
+     "movimento": "aproximar"
+    }
+   ],
+   "sons": [
+    {
+     "de": "inicio",
+     "som": "engrenagem",
+     "volume": 0.3
+    },
+    {
+     "de": "f6:para",
+     "som": "impacto",
+     "volume": 0.7
+    },
+    {
+     "de": "f6:inercia",
+     "som": "ding",
+     "volume": 0.7
+    }
+   ],
+   "efeitos": [
+    {
+     "de": "f6:para",
+     "ate": "f6:para+0.35",
+     "efeito": "tremor",
+     "intensidade": 0.3
+    }
+   ]
+  },
+  {
+   "id": "carretel",
+   "cenario": "estudio",
+   "ambiente": "estudio",
+   "filtro": "vivo",
+   "de": "f7",
+   "personagens": {
+    "tito": {
+     "em": "apresentador",
+     "olhando": "maquete",
+     "expressao": "feliz"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "maquete",
+     "modelo": "carretel",
+     "em": "pedestal"
+    },
+    {
+     "tipo": "particulas",
+     "particula": "faiscas",
+     "em": [
+      -0.085,
+      0.045
+     ],
+     "alt": 1.075,
+     "raio": 0.03,
+     "altura": 0.05,
+     "quantas": 12,
+     "aparece": "f13:explosao",
+     "some": "f13:faixa"
+    },
+    {
+     "tipo": "particulas",
+     "particula": "fumaca",
+     "em": [
+      -0.085,
+      0.045
+     ],
+     "alt": 1.08,
+     "raio": 0.025,
+     "altura": 0.1,
+     "quantas": 10,
+     "aparece": "f13:explosao+0.1",
+     "some": "f13:fim"
+    }
+   ],
+   "animacoes": [
+    {
+     "peca": "casca",
+     "faz": "sumir",
+     "de": "f7:carretel"
+    },
+    {
+     "peca": "rolo",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -0.45,
+     "de": "f7:solta",
+     "ate": "f7:enrola"
+    },
+    {
+     "peca": "seta_puxa0",
+     "faz": "aparecer",
+     "de": "f7:solta"
+    },
+    {
+     "peca": "seta_puxa0",
+     "faz": "sumir",
+     "de": "f7:enrola"
+    },
+    {
+     "peca": "seta_enrola",
+     "faz": "aparecer",
+     "de": "f7:enrola"
+    },
+    {
+     "peca": "rolo",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": 0.45,
+     "de": "f7:enrola",
+     "ate": "f7:fim+0.3"
+    },
+    {
+     "peca": "mola",
+     "faz": "tremer",
+     "intensidade": 0.3,
+     "de": "f7:enrola",
+     "ate": "f7:fim"
+    },
+    {
+     "peca": "seta_enrola",
+     "faz": "sumir",
+     "de": "f7:fim+0.2"
+    },
+    {
+     "peca": "rolo",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -2.2,
+     "de": "f8:batida",
+     "ate": "f8:junto+0.6"
+    },
+    {
+     "peca": "seta_puxa1",
+     "faz": "aparecer",
+     "de": "f8:batida"
+    },
+    {
+     "peca": "seta_puxa1",
+     "faz": "mover",
+     "desloc": [
+      0,
+      0.05,
+      0
+     ],
+     "de": "f8:batida+0.3",
+     "ate": "f8:junto"
+    },
+    {
+     "peca": "seta_puxa1",
+     "faz": "sumir",
+     "de": "f8:junto+0.5"
+    },
+    {
+     "peca": "faixa",
+     "faz": "tremer",
+     "intensidade": 0.4,
+     "de": "f8:batida",
+     "ate": "f8:junto+0.6"
+    },
+    {
+     "peca": "rolo",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -0.8,
+     "de": "f10:batida",
+     "ate": "f11:encaixa"
+    },
+    {
+     "peca": "seta_puxa2",
+     "faz": "aparecer",
+     "de": "f10:batida"
+    },
+    {
+     "peca": "seta_puxa2",
+     "faz": "sumir",
+     "de": "f11:hora"
+    },
+    {
+     "peca": "bolinha",
+     "faz": "tremer",
+     "intensidade": 0.3,
+     "de": "f10:batida",
+     "ate": "f10:indo"
+    },
+    {
+     "peca": "bolinha",
+     "faz": "mover",
+     "desloc": [
+      0.016,
+      0.012,
+      0
+     ],
+     "de": "f10:indo",
+     "ate": "f10:sobe+0.3"
+    },
+    {
+     "peca": "pino",
+     "faz": "mover",
+     "desloc": [
+      0,
+      0.02,
+      0
+     ],
+     "de": "f10:sobe",
+     "ate": "f10:empurra+0.3"
+    },
+    {
+     "peca": "trava_eixo",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": -38,
+     "de": "f10:empurra",
+     "ate": "f11:encaixa"
+    },
+    {
+     "peca": "trava_eixo",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": 38,
+     "de": "f12",
+     "ate": "f12+0.3"
+    },
+    {
+     "peca": "bolinha",
+     "faz": "mover",
+     "desloc": [
+      -0.016,
+      -0.012,
+      0
+     ],
+     "de": "f12",
+     "ate": "f12+0.3"
+    },
+    {
+     "peca": "pino",
+     "faz": "mover",
+     "desloc": [
+      0,
+      -0.02,
+      0
+     ],
+     "de": "f12",
+     "ate": "f12+0.3"
+    },
+    {
+     "peca": "rolo",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -2.4,
+     "de": "f12:carretel",
+     "ate": "f12:trava"
+    },
+    {
+     "peca": "pecinha",
+     "faz": "mover",
+     "desloc": [
+      0,
+      0,
+      -0.022
+     ],
+     "de": "f12:pecinha",
+     "ate": "f12:fora+0.2"
+    },
+    {
+     "peca": "pecinha",
+     "faz": "mover",
+     "desloc": [
+      0,
+      0,
+      0.022
+     ],
+     "de": "f13",
+     "ate": "f13+0.3"
+    },
+    {
+     "peca": "pretensor",
+     "faz": "aparecer",
+     "de": "f13:novos"
+    },
+    {
+     "peca": "pretensor",
+     "faz": "tremer",
+     "intensidade": 0.5,
+     "de": "f13:explosao",
+     "ate": "f13:enrola"
+    },
+    {
+     "peca": "rolo",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": 1.6,
+     "de": "f13:enrola",
+     "ate": "f13:faixa+0.5"
+    },
+    {
+     "peca": "seta_enrola2",
+     "faz": "aparecer",
+     "de": "f13:enrola"
+    },
+    {
+     "peca": "seta_enrola2",
+     "faz": "mover",
+     "desloc": [
+      0,
+      -0.05,
+      0
+     ],
+     "de": "f13:enrola+0.2",
+     "ate": "f13:cola"
+    },
+    {
+     "peca": "seta_enrola2",
+     "faz": "sumir",
+     "de": "f13:fim+0.3"
+    }
+   ],
+   "acoes": [
+    {
+     "quem": "tito",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "inicio"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "nervoso",
+     "de": "f8"
+    },
+    {
+     "quem": "tito",
+     "faz": "maos_na_cabeca",
+     "olhar": "camera",
+     "expressao": "medo",
+     "de": "f8:junto-0.2",
+     "ate": "f9"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "bolinha",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f9:bolinha"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "desconfiado",
+     "de": "f12"
+    }
+   ],
+   "planos": [
+    {
+     "de": "inicio",
+     "tipo": "aberto",
+     "camera": [
+      0.196,
+      1.332,
+      0.92
+     ],
+     "alvo": [
+      0.0,
+      1.2,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.35,
+     "transicao": "zoom"
+    },
+    {
+     "de": "f7:carretel+0.3",
+     "tipo": "detalhe",
+     "camera": [
+      0.052,
+      1.262,
+      0.495
+     ],
+     "alvo": [
+      0.0,
+      1.21,
+      0.0
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f7:mola",
+     "tipo": "detalhe",
+     "camera": [
+      -0.179,
+      1.25,
+      0.37
+     ],
+     "alvo": [
+      -0.1,
+      1.21,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.35
+    },
+    {
+     "de": "f7:puxa",
+     "tipo": "detalhe",
+     "camera": [
+      0.197,
+      1.346,
+      0.515
+     ],
+     "alvo": [
+      0.03,
+      1.25,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": -0.3
+    },
+    {
+     "de": "f8",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "zoom_rapido",
+     "transicao": "chicote"
+    },
+    {
+     "de": "f8:batida",
+     "tipo": "detalhe",
+     "camera": [
+      0.052,
+      1.262,
+      0.495
+     ],
+     "alvo": [
+      0.0,
+      1.21,
+      0.0
+     ],
+     "movimento": "tremer"
+    },
+    {
+     "de": "f8:junto-0.3",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "dolly_zoom"
+    },
+    {
+     "de": "f9",
+     "tipo": "detalhe",
+     "camera": [
+      0.092,
+      1.153,
+      0.369
+     ],
+     "alvo": [
+      0.03,
+      1.09,
+      0.02
+     ],
+     "movimento": "arco",
+     "intensidade": 0.35,
+     "transicao": "varrer"
+    },
+    {
+     "de": "f10",
+     "tipo": "detalhe",
+     "camera": [
+      -0.037,
+      1.197,
+      0.402
+     ],
+     "alvo": [
+      0.03,
+      1.1,
+      0.02
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f10:empurra",
+     "tipo": "detalhe",
+     "camera": [
+      0.122,
+      1.188,
+      0.367
+     ],
+     "alvo": [
+      0.035,
+      1.15,
+      0.02
+     ],
+     "movimento": "arco",
+     "intensidade": 0.3
+    },
+    {
+     "de": "f11:dentes",
+     "tipo": "detalhe",
+     "camera": [
+      -0.022,
+      1.198,
+      0.417
+     ],
+     "alvo": [
+      0.02,
+      1.17,
+      0.02
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f11:hora",
+     "tipo": "aberto",
+     "camera": [
+      -0.195,
+      1.365,
+      0.915
+     ],
+     "alvo": [
+      0.0,
+      1.2,
+      0.0
+     ],
+     "movimento": "zoom_rapido"
+    },
+    {
+     "de": "f12",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "travelling",
+     "intensidade": 0.3,
+     "transicao": "chicote"
+    },
+    {
+     "de": "f12:carretel",
+     "tipo": "detalhe",
+     "camera": [
+      0.052,
+      1.262,
+      0.495
+     ],
+     "alvo": [
+      0.0,
+      1.21,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.3
+    },
+    {
+     "de": "f12:pecinha",
+     "tipo": "detalhe",
+     "camera": [
+      -0.044,
+      1.263,
+      0.355
+     ],
+     "alvo": [
+      0.0,
+      1.23,
+      0.04
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f13",
+     "tipo": "aberto",
+     "camera": [
+      -0.195,
+      1.365,
+      0.915
+     ],
+     "alvo": [
+      0.0,
+      1.2,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.3,
+     "transicao": "chicote"
+    },
+    {
+     "de": "f13:explosao",
+     "tipo": "detalhe",
+     "camera": [
+      -0.169,
+      1.187,
+      0.424
+     ],
+     "alvo": [
+      -0.07,
+      1.1,
+      0.025
+     ],
+     "movimento": "zoom_rapido"
+    },
+    {
+     "de": "f13:faixa",
+     "tipo": "detalhe",
+     "camera": [
+      0.197,
+      1.346,
+      0.515
+     ],
+     "alvo": [
+      0.03,
+      1.25,
+      0.0
+     ],
+     "movimento": "afastar"
+    }
+   ],
+   "sons": [
+    {
+     "de": "f7:carretel",
+     "som": "whoosh",
+     "volume": 0.4
+    },
+    {
+     "de": "f7:mola",
+     "som": "pop",
+     "volume": 0.6
+    },
+    {
+     "de": "f7:solta",
+     "som": "engrenagem",
+     "volume": 0.4
+    },
+    {
+     "de": "f7:enrola",
+     "som": "engrenagem",
+     "volume": 0.4
+    },
+    {
+     "de": "f8:mas",
+     "som": "tensao_sobe",
+     "volume": 0.5
+    },
+    {
+     "de": "f8:batida",
+     "som": "engrenagem",
+     "volume": 0.6
+    },
+    {
+     "de": "f8:junto",
+     "som": "susto",
+     "volume": 0.6
+    },
+    {
+     "de": "f9:bolinha",
+     "som": "pop",
+     "volume": 0.8
+    },
+    {
+     "de": "f10:batida",
+     "som": "impacto",
+     "volume": 0.5
+    },
+    {
+     "de": "f10:trava",
+     "som": "pop",
+     "volume": 0.7
+    },
+    {
+     "de": "f11:encaixa",
+     "som": "clique",
+     "volume": 0.8
+    },
+    {
+     "de": "f11:hora",
+     "som": "ding",
+     "volume": 0.7
+    },
+    {
+     "de": "f12:carretel",
+     "som": "engrenagem",
+     "volume": 0.6
+    },
+    {
+     "de": "f12:trava",
+     "som": "clique",
+     "volume": 0.8
+    },
+    {
+     "de": "f13:novos",
+     "som": "pop",
+     "volume": 0.6
+    },
+    {
+     "de": "f13:explosao",
+     "som": "impacto",
+     "volume": 0.8
+    },
+    {
+     "de": "f13:explosao",
+     "som": "zap",
+     "volume": 0.5
+    },
+    {
+     "de": "f13:enrola",
+     "som": "engrenagem",
+     "volume": 0.6
+    }
+   ],
+   "efeitos": [
+    {
+     "de": "f8:junto",
+     "ate": "f8:fim+0.4",
+     "efeito": "letreiro",
+     "texto": "PERIGO!",
+     "cor": "#FF3B30",
+     "altura": 0.58
+    },
+    {
+     "de": "f8:batida",
+     "ate": "f8:batida+0.4",
+     "efeito": "tremor",
+     "intensidade": 0.3
+    },
+    {
+     "de": "f9:bolinha",
+     "ate": "f10:batida",
+     "efeito": "circular",
+     "alvo": "bolinha"
+    },
+    {
+     "de": "f10:trava",
+     "ate": "f11:dentes",
+     "efeito": "circular",
+     "alvo": "trava"
+    },
+    {
+     "de": "f11:hora",
+     "efeito": "zoom_soco"
+    },
+    {
+     "de": "f11:hora",
+     "ate": "f11:fim",
+     "efeito": "linhas",
+     "cor": "#FFE14A",
+     "intensidade": 0.4
+    },
+    {
+     "de": "f12:pecinha",
+     "ate": "f12:trava+0.3",
+     "efeito": "circular",
+     "alvo": "pecinha"
+    },
+    {
+     "de": "f12:trava",
+     "efeito": "zoom_soco"
+    },
+    {
+     "de": "f13:explosao",
+     "efeito": "flash"
+    },
+    {
+     "de": "f13:explosao",
+     "ate": "f13:explosao+0.4",
+     "efeito": "tremor",
+     "intensidade": 0.35
+    }
+   ],
+   "rotulos": [
+    {
+     "alvo": "rolo",
+     "texto": "Carretel",
+     "de": "f7:carretel+0.3",
+     "ate": "f7:mola"
+    },
+    {
+     "alvo": "mola",
+     "texto": "Mola",
+     "de": "f7:mola",
+     "ate": "f7:puxa"
+    },
+    {
+     "alvo": "bolinha",
+     "texto": "Bolinha",
+     "de": "f9:bolinha",
+     "ate": "f10:trava"
+    },
+    {
+     "alvo": "trava",
+     "texto": "Trava",
+     "de": "f10:trava",
+     "ate": "f11:hora"
+    },
+    {
+     "alvo": "dentes",
+     "texto": "Dentes",
+     "de": "f11:dentes",
+     "ate": "f11:fim"
+    },
+    {
+     "alvo": "pecinha",
+     "texto": "Pecinha",
+     "de": "f12:pecinha",
+     "ate": "f12:fim"
+    },
+    {
+     "alvo": "pretensor",
+     "texto": "Explosivo",
+     "de": "f13:novos+0.3",
+     "ate": "f13:faixa"
+    }
+   ]
+  },
+  {
+   "id": "patente",
+   "cenario": "oficina",
+   "ambiente": "oficina",
+   "filtro": "sepia",
+   "de": "f14",
+   "personagens": {
+    "bohlin_inv": {
+     "em": [
+      -1.0,
+      -0.3
+     ],
+     "olhando": [
+      0.45,
+      2.75,
+      3.3
+     ],
+     "expressao": "feliz"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "maquete",
+     "modelo": "treno_1959",
+     "em": [
+      0,
+      -1.05
+     ],
+     "alt": 0.92,
+     "escala": 2.0
+    }
+   ],
+   "animacoes": [
+    {
+     "peca": "faixa_peito_t",
+     "faz": "aparecer",
+     "de": "inicio"
+    }
+   ],
+   "acoes": [
+    {
+     "quem": "bohlin_inv",
+     "olhar": "camera",
+     "expressao": "feliz",
+     "de": "inicio"
+    },
+    {
+     "quem": "bohlin_inv",
+     "faz": "apontar",
+     "para": "treno_1959",
+     "olhar": "camera",
+     "expressao": "feliz",
+     "de": "f14:fabrica"
+    },
+    {
+     "quem": "bohlin_inv",
+     "faz": "virar",
+     "para": [
+      0.45,
+      2.75,
+      3.3
+     ],
+     "olhar": "camera",
+     "expressao": "feliz",
+     "de": "f14:qualquer"
+    },
+    {
+     "quem": "bohlin_inv",
+     "faz": "acenar",
+     "olhar": "camera",
+     "expressao": "feliz",
+     "de": "f14:graca"
+    }
+   ],
+   "planos": [
+    {
+     "de": "inicio",
+     "tipo": "medio",
+     "camera": [
+      0.45,
+      2.75,
+      3.3
+     ],
+     "alvo": "bohlin_inv",
+     "movimento": "travelling",
+     "intensidade": 0.3,
+     "transicao": "desfoque"
+    },
+    {
+     "de": "f14:fabrica",
+     "tipo": "detalhe",
+     "camera": [
+      0.6,
+      1.4,
+      -0.51
+     ],
+     "alvo": [
+      0.08,
+      1.06,
+      -1.05
+     ],
+     "movimento": "arco",
+     "intensidade": 0.4
+    },
+    {
+     "de": "f14:cinto",
+     "tipo": "medio",
+     "camera": [
+      0.45,
+      2.75,
+      3.3
+     ],
+     "alvo": "bohlin_inv",
+     "movimento": "aproximar"
+    }
+   ],
+   "sons": [
+    {
+     "de": "f14:fabrica",
+     "som": "pop",
+     "volume": 0.6
+    },
+    {
+     "de": "f14:graca",
+     "som": "ding",
+     "volume": 0.8
+    }
+   ],
+   "efeitos": [
+    {
+     "de": "f14:graca",
+     "efeito": "zoom_soco"
+    }
+   ]
+  },
+  {
+   "id": "fim",
+   "cenario": "estudio",
+   "ambiente": "estudio",
+   "filtro": "vivo",
+   "de": "f15",
+   "personagens": {
+    "tito": {
+     "em": "apresentador",
+     "olhando": "camera",
+     "expressao": "surpreso"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "maquete",
+     "modelo": "carro",
+     "em": "pedestal"
+    }
+   ],
+   "cartoes": [
+    {
+     "de": "f15:milhao",
+     "ate": "f15:fim+0.3",
+     "grande": "+ de #",
+     "contar": [
+      0,
+      1000000
+     ],
+     "pequeno": "vidas salvas, segundo a Volvo"
+    }
+   ],
+   "animacoes": [
+    {
+     "peca": "roda_fe",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -1.6,
+     "de": "f16",
+     "ate": "f16:segurar"
+    },
+    {
+     "peca": "roda_fd",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -1.6,
+     "de": "f16",
+     "ate": "f16:segurar"
+    },
+    {
+     "peca": "roda_te",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -1.6,
+     "de": "f16",
+     "ate": "f16:segurar"
+    },
+    {
+     "peca": "roda_td",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -1.6,
+     "de": "f16",
+     "ate": "f16:segurar"
+    },
+    {
+     "peca": "risco0",
+     "faz": "mover",
+     "desloc": [
+      -0.09,
+      0,
+      0
+     ],
+     "de": "f16",
+     "ate": "f16:segurar"
+    },
+    {
+     "peca": "risco1",
+     "faz": "mover",
+     "desloc": [
+      -0.09,
+      0,
+      0
+     ],
+     "de": "f16",
+     "ate": "f16:segurar"
+    },
+    {
+     "peca": "risco2",
+     "faz": "mover",
+     "desloc": [
+      -0.09,
+      0,
+      0
+     ],
+     "de": "f16",
+     "ate": "f16:segurar"
+    },
+    {
+     "peca": "risco3",
+     "faz": "mover",
+     "desloc": [
+      -0.09,
+      0,
+      0
+     ],
+     "de": "f16",
+     "ate": "f16:segurar"
+    },
+    {
+     "peca": "chassi",
+     "faz": "mover",
+     "desloc": [
+      0.055,
+      0,
+      0
+     ],
+     "de": "f16:segurar-0.2",
+     "ate": "f16:segurar"
+    },
+    {
+     "peca": "quadril",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": -24,
+     "de": "f16:segurar",
+     "ate": "f16:segurar+0.22"
+    },
+    {
+     "peca": "quadril",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": 24,
+     "de": "f16:segurar+0.35",
+     "ate": "f16:segurar+0.9"
+    },
+    {
+     "peca": "muro",
+     "faz": "tremer",
+     "intensidade": 0.4,
+     "de": "f16:segurar",
+     "ate": "f16:segurar+0.35"
+    }
+   ],
+   "acoes": [
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "surpreso",
+     "de": "inicio"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "carro",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f16:estica"
+    },
+    {
+     "quem": "tito",
+     "faz": "virar",
+     "para": [
+      -0.9,
+      2.0,
+      5.8
+     ],
+     "olhar": "camera",
+     "expressao": "feliz",
+     "de": "f16:segurar"
+    },
+    {
+     "quem": "tito",
+     "faz": "acenar",
+     "olhar": "camera",
+     "expressao": "feliz",
+     "de": "f16:bolinha"
+    }
+   ],
+   "planos": [
+    {
+     "de": "inicio",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "travelling",
+     "intensidade": -0.3,
+     "transicao": "desfoque"
+    },
+    {
+     "de": "f16",
+     "tipo": "detalhe",
+     "camera": [
+      0.584,
+      1.408,
+      0.985
+     ],
+     "alvo": [
+      0.06,
+      1.13,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.4,
+     "transicao": "chicote"
+    },
+    {
+     "de": "f16:segurar+0.3",
+     "tipo": "aberto",
+     "camera": [
+      -0.9,
+      2.0,
+      5.8
+     ],
+     "alvo": [
+      -0.9,
+      1.5,
+      0.3
+     ],
+     "movimento": "arco",
+     "intensidade": 0.5
+    }
+   ],
+   "sons": [
+    {
+     "de": "f15:milhao",
+     "som": "ding",
+     "volume": 0.7
+    },
+    {
+     "de": "f16",
+     "som": "engrenagem",
+     "volume": 0.3
+    },
+    {
+     "de": "f16:segurar",
+     "som": "impacto",
+     "volume": 0.6
+    },
+    {
+     "de": "f16:bolinha",
+     "som": "ding",
+     "volume": 0.8
+    }
+   ],
+   "efeitos": [
+    {
+     "de": "f16:bolinha",
+     "ate": "f16:fim+0.6",
+     "efeito": "linhas",
+     "intensidade": 0.5
+    }
+   ]
+  }
+ ]
+}
