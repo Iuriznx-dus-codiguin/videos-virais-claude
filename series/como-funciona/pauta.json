@@ -748,7 +748,8 @@
    ],
    "gancho": "A mesma garrafa mantém o café quente e o suco gelado.",
    "estilo": "dúvida comum",
-   "status": "roteiro"
+   "status": "produzido",
+   "dia": "2026-12-03"
   },
   {
    "n": 44,
@@ -765,7 +766,7 @@
    ],
    "gancho": "A Volvo abriu a patente para qualquer fábrica usar de graça.",
    "estilo": "E SE",
-   "status": "pendente"
+   "status": "roteiro"
   },
   {
    "n": 45,
