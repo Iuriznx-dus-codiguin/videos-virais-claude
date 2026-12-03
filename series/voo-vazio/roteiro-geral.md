@@ -10,7 +10,7 @@
 
 **Cenários:** quase tudo dentro do avião (`cabine`, luz `noite`, bonecos com `"escala": 0.55`, câmera fixa no corredor). Cozinha do fundo = marca `fundo`; frente = marca `frente`; o 31C = `assento_31c`; a lista de passageiros = objeto `prancheta`. O avião visto de fora = objeto `aviao` com `"fogo": false` no céu do `mirante` ou da `montanha` à noite. A pista de terra do final = `praia` à noite (a faixa de areia). Celular, bilhete, interfone da cabine e câmera do corredor em inserção (`celular`, `bilhete`, `interfone`, `cctv`).
 
-**Calendário previsto:** parte 1 seg 30/11 18h · parte 2 ter 01/12 18h · parte 3 qua 02/12 18h · parte 4 qui 03/12 18h · parte 5 sex 04/12 18h · partes 6 e 7 sáb 05/12 (11h e 18h) · parte 7 = FINAL → filme 16:9 e série nova.
+**Calendário previsto:** parte 1 seg 30/11 18h · parte 2 ter 01/12 18h · parte 3 qua 02/12 18h · parte 4 qui 03/12 18h · parte 5 sex 04/12 18h · parte 6 dom 06/12 18h · parte 7 ter 08/12 18h (desde 03/12 o calendário é uma parte a cada dois dias, alternando com o outro fluxo) · parte 7 = FINAL → filme 16:9 e série nova.
 
 ## As 7 partes
 
