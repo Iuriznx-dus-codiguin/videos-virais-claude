@@ -107,7 +107,8 @@
       "quem": "narradora",
       "off": true,
       "texto": "A câmera da porta te viu. E a porta DESTRAVA.",
-      "tom": "tenso"
+      "tom": "tenso",
+      "semente": 102
     },
     {
       "id": "f17",
@@ -175,13 +176,13 @@
       "personagens": {
         "sofia": {
           "em": [
-            0.0,
+            0,
             2.6
           ],
           "olhando": [
-            0.0,
+            0,
             0.8,
-            12.0
+            12
           ],
           "escala": 0.55,
           "expressao": "medo"
@@ -191,15 +192,15 @@
         {
           "tipo": "feixe_luz",
           "de": [
-            0.0,
+            0,
             1.35,
             12.9
           ],
           "em": [
-            0.0,
+            0,
             10.6
           ],
-          "alt": 0.0,
+          "alt": 0,
           "largura": 0.7,
           "intensidade": 0.4,
           "cor": "#FFE2A8"
@@ -224,9 +225,9 @@
           "de": "inicio",
           "tipo": "geral",
           "alvo": [
-            0.0,
+            0,
             0.6,
-            8.0
+            8
           ],
           "camera": [
             0.25,
@@ -283,9 +284,9 @@
             -11.85
           ],
           "olhando": [
-            0.0,
+            0,
             0.8,
-            -8.0
+            -8
           ],
           "escala": 0.55,
           "expressao": "medo"
@@ -297,8 +298,8 @@
           ],
           "olhando": [
             0.1,
-            1.0,
-            -8.0
+            1,
+            -8
           ],
           "escala": 0.55,
           "expressao": "serio"
@@ -313,10 +314,10 @@
             -12.85
           ],
           "em": [
-            0.0,
+            0,
             -12.3
           ],
-          "alt": 0.0,
+          "alt": 0,
           "largura": 0.35,
           "intensidade": 0.22,
           "cor": "#FFE2A8"
@@ -369,7 +370,7 @@
           "de": "f2:piloto",
           "tipo": "medio",
           "alvo": [
-            0.0,
+            0,
             0.9,
             -12.3
           ],
@@ -392,13 +393,13 @@
       "personagens": {
         "diego": {
           "em": [
-            0.0,
+            0,
             1.5
           ],
           "olhando": [
-            0.0,
+            0,
             0.8,
-            -9.0
+            -9
           ],
           "escala": 0.55,
           "segura": "lanterna",
@@ -410,7 +411,7 @@
           "quem": "diego",
           "faz": "andar",
           "para": [
-            0.0,
+            0,
             -3.2
           ],
           "de": "f3"
@@ -419,9 +420,9 @@
           "quem": "diego",
           "faz": "erguer",
           "para": [
-            0.0,
+            0,
             0.6,
-            -9.0
+            -9
           ],
           "de": "f3:fundo"
         }
@@ -480,9 +481,9 @@
             -11.85
           ],
           "olhando": [
-            0.0,
+            0,
             0.8,
-            -8.0
+            -8
           ],
           "escala": 0.55,
           "expressao": "medo"
@@ -493,9 +494,9 @@
             -12.6
           ],
           "olhando": [
-            0.0,
-            1.0,
-            -6.0
+            0,
+            1,
+            -6
           ],
           "escala": 0.55,
           "expressao": "serio"
@@ -510,10 +511,10 @@
             -12.85
           ],
           "em": [
-            0.0,
+            0,
             -12.3
           ],
-          "alt": 0.0,
+          "alt": 0,
           "largura": 0.35,
           "intensidade": 0.22,
           "cor": "#FFE2A8"
@@ -527,7 +528,7 @@
           ],
           "em": [
             0.05,
-            -10.0
+            -10
           ],
           "alt": 0.6,
           "largura": 0.4,
@@ -547,7 +548,7 @@
           "faz": "andar",
           "para": [
             0.05,
-            -10.0
+            -10
           ],
           "de": "f5"
         },
@@ -638,7 +639,7 @@
           "olhando": [
             -0.35,
             0.4,
-            -11.0
+            -11
           ],
           "escala": 0.55,
           "segura": "lanterna",
@@ -650,7 +651,7 @@
           "tipo": "caixote",
           "em": [
             -0.35,
-            -11.0
+            -11
           ],
           "aparece": "f7:carrinho"
         },
@@ -663,7 +664,7 @@
           ],
           "em": [
             -0.35,
-            -11.0
+            -11
           ],
           "alt": 0.3,
           "largura": 0.4,
@@ -678,7 +679,7 @@
           "para": [
             -0.35,
             0.4,
-            -11.0
+            -11
           ],
           "de": "f7:carrinho"
         },
@@ -686,8 +687,8 @@
           "quem": "diego",
           "faz": "andar",
           "para": [
-            0.0,
-            -2.0
+            0,
+            -2
           ],
           "de": "f8"
         }
@@ -731,7 +732,7 @@
           "camera": [
             0.3,
             1.45,
-            -3.0
+            -3
           ],
           "movimento": "travelling",
           "intensidade": -0.15
@@ -772,7 +773,7 @@
           "olhando": [
             -0.35,
             0.4,
-            -11.0
+            -11
           ],
           "escala": 0.55,
           "expressao": "determinado"
@@ -783,7 +784,7 @@
           "tipo": "caixote",
           "em": [
             -0.35,
-            -11.0
+            -11
           ]
         },
         {
@@ -794,10 +795,10 @@
             -12.85
           ],
           "em": [
-            0.0,
+            0,
             -12.3
           ],
-          "alt": 0.0,
+          "alt": 0,
           "largura": 0.35,
           "intensidade": 0.22,
           "cor": "#FFE2A8"
@@ -810,7 +811,7 @@
           "para": [
             -0.35,
             0.5,
-            -11.0
+            -11
           ],
           "de": "f9:empurrar"
         }
@@ -831,9 +832,9 @@
           "de": "f9",
           "tipo": "medio",
           "alvo": [
-            0.0,
+            0,
             0.8,
-            -12.0
+            -12
           ],
           "camera": [
             0.15,
@@ -847,9 +848,9 @@
           "de": "f10:avião",
           "tipo": "detalhe",
           "alvo": [
-            0.0,
+            0,
             1.1,
-            12.0
+            12
           ],
           "camera": [
             -0.25,
@@ -881,9 +882,9 @@
             -11.5
           ],
           "olhando": [
-            0.0,
+            0,
             0.8,
-            6.0
+            6
           ],
           "escala": 0.55,
           "expressao": "determinado"
@@ -894,7 +895,7 @@
           "tipo": "caixote",
           "em": [
             -0.35,
-            -11.0
+            -11
           ]
         }
       ],
@@ -927,9 +928,9 @@
           "de": "f11",
           "tipo": "geral",
           "alvo": [
-            0.0,
+            0,
             0.6,
-            6.0
+            6
           ],
           "camera": [
             0.2,
@@ -977,13 +978,13 @@
       "personagens": {
         "sofia": {
           "em": [
-            0.0,
-            -2.0
+            0,
+            -2
           ],
           "olhando": [
-            0.0,
+            0,
             0.8,
-            12.0
+            12
           ],
           "escala": 0.55,
           "expressao": "medo"
@@ -994,7 +995,7 @@
           "quem": "sofia",
           "faz": "andar",
           "para": [
-            0.0,
+            0,
             3.5
           ],
           "de": "f13"
@@ -1048,7 +1049,7 @@
           ],
           "olhando": [
             -0.3,
-            1.0,
+            1,
             12.7
           ],
           "escala": 0.55,
@@ -1105,7 +1106,7 @@
           "lado": "frente",
           "camera": [
             -0.3,
-            1.0,
+            1,
             12.7
           ],
           "movimento": "aproximar",
@@ -1148,8 +1149,8 @@
           ],
           "olhando": [
             0.1,
-            1.0,
-            13.0
+            1,
+            13
           ],
           "escala": 0.55,
           "expressao": "medo"
@@ -1276,13 +1277,13 @@
       "personagens": {
         "sofia": {
           "em": [
-            0.0,
+            0,
             10.8
           ],
           "olhando": [
-            0.0,
+            0,
             0.8,
-            7.0
+            7
           ],
           "escala": 0.55,
           "expressao": "medo"
@@ -1346,8 +1347,8 @@
           "quem": "sofia",
           "faz": "andar",
           "para": [
-            0.0,
-            8.0
+            0,
+            8
           ],
           "de": "f17"
         },
@@ -1355,7 +1356,7 @@
           "quem": "sofia",
           "faz": "andar",
           "para": [
-            0.0,
+            0,
             11.6
           ],
           "de": "f17:tranca"
@@ -1372,7 +1373,7 @@
           "de": "f17",
           "tipo": "geral",
           "alvo": [
-            0.0,
+            0,
             0.6,
             9.5
           ],
@@ -1408,13 +1409,13 @@
       "personagens": {
         "diego": {
           "em": [
-            0.0,
+            0,
             12.2
           ],
           "olhando": [
-            0.0,
+            0,
             0.8,
-            6.0
+            6
           ],
           "escala": 0.55,
           "segura": "lanterna",
@@ -1422,13 +1423,13 @@
         },
         "sofia": {
           "em": [
-            0.0,
+            0,
             2.2
           ],
           "olhando": [
-            0.0,
+            0,
             0.8,
-            -9.0
+            -9
           ],
           "escala": 0.55,
           "expressao": "medo"
@@ -1505,7 +1506,7 @@
           "quem": "diego",
           "faz": "correr",
           "para": [
-            0.0,
+            0,
             8.6
           ],
           "de": "f18"
@@ -1519,7 +1520,7 @@
           "quem": "sofia",
           "faz": "correr",
           "para": [
-            0.0,
+            0,
             -5.5
           ],
           "de": "f18:você"
@@ -1545,7 +1546,7 @@
           "de": "f18",
           "tipo": "geral",
           "alvo": [
-            0.0,
+            0,
             0.7,
             9.5
           ],
@@ -1564,7 +1565,7 @@
           "camera": [
             0.3,
             1.2,
-            -5.0
+            -5
           ],
           "movimento": "acompanhar",
           "intensidade": 0.2
@@ -1621,7 +1622,7 @@
           "olhando": [
             -0.35,
             0.4,
-            -11.0
+            -11
           ],
           "escala": 0.55,
           "expressao": "determinado"
@@ -1632,7 +1633,7 @@
           "tipo": "caixote",
           "em": [
             -0.35,
-            -11.0
+            -11
           ],
           "some": "f19:carrinho+0.5"
         },
@@ -1644,10 +1645,10 @@
             -12.85
           ],
           "em": [
-            0.0,
+            0,
             -12.3
           ],
-          "alt": 0.0,
+          "alt": 0,
           "largura": 0.35,
           "intensidade": 0.22,
           "cor": "#FFE2A8"
@@ -1660,7 +1661,7 @@
           "para": [
             -0.35,
             0.4,
-            -11.0
+            -11
           ],
           "de": "f19:cobre"
         }
@@ -1677,9 +1678,9 @@
           "de": "f19",
           "tipo": "medio",
           "alvo": [
-            0.0,
+            0,
             0.8,
-            -12.0
+            -12
           ],
           "camera": [
             0.15,
@@ -1711,9 +1712,9 @@
             -11.85
           ],
           "olhando": [
-            0.0,
+            0,
             0.8,
-            -8.0
+            -8
           ],
           "escala": 0.55,
           "expressao": "aliviado"
@@ -1725,8 +1726,8 @@
           ],
           "olhando": [
             0.1,
-            1.0,
-            -8.0
+            1,
+            -8
           ],
           "escala": 0.55,
           "expressao": "aliviado"
@@ -1741,10 +1742,10 @@
             -12.85
           ],
           "em": [
-            0.0,
+            0,
             -12.3
           ],
-          "alt": 0.0,
+          "alt": 0,
           "largura": 0.35,
           "intensidade": 0.22,
           "cor": "#FFE2A8"
@@ -1769,7 +1770,7 @@
           "de": "f19:duas",
           "tipo": "medio",
           "alvo": [
-            0.0,
+            0,
             0.9,
             -12.3
           ],
@@ -1797,7 +1798,7 @@
           ],
           "olhando": [
             0.6,
-            1.0,
+            1,
             -9.5
           ],
           "escala": 0.55,
@@ -1810,8 +1811,8 @@
           ],
           "olhando": [
             0.1,
-            1.0,
-            -8.0
+            1,
+            -8
           ],
           "escala": 0.55,
           "expressao": "aliviado"
@@ -1826,10 +1827,10 @@
             -12.85
           ],
           "em": [
-            0.0,
+            0,
             -12.3
           ],
-          "alt": 0.0,
+          "alt": 0,
           "largura": 0.35,
           "intensidade": 0.22,
           "cor": "#FFE2A8"
@@ -2059,9 +2060,9 @@
             -11.85
           ],
           "olhando": [
-            0.0,
+            0,
             0.8,
-            -8.0
+            -8
           ],
           "escala": 0.55,
           "expressao": "medo"
@@ -2073,8 +2074,8 @@
           ],
           "olhando": [
             0.1,
-            1.0,
-            -8.0
+            1,
+            -8
           ],
           "escala": 0.55,
           "expressao": "serio"
@@ -2089,10 +2090,10 @@
             -12.85
           ],
           "em": [
-            0.0,
+            0,
             -12.3
           ],
-          "alt": 0.0,
+          "alt": 0,
           "largura": 0.35,
           "intensidade": 0.22,
           "cor": "#FFE2A8"
