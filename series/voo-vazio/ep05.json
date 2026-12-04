@@ -2104,11 +2104,6 @@
           "quem": "sofia",
           "faz": "esconder",
           "de": "f22"
-        },
-        {
-          "quem": "sofia",
-          "faz": "susto",
-          "de": "f24:FLORESTA"
         }
       ],
       "insercoes": [
@@ -2134,10 +2129,6 @@
           "de": "f23",
           "ate": "f24",
           "texto": "AVISA *O COMANDANTE*"
-        },
-        {
-          "de": "f24",
-          "texto": "POUSO NA *FLORESTA*"
         }
       ],
       "planos": [
@@ -2163,16 +2154,94 @@
             -10.2
           ],
           "movimento": "fixo"
+        }
+      ],
+      "efeitos": [
+        {
+          "de": "f22",
+          "ate": "fim",
+          "efeito": "barras"
+        }
+      ],
+      "sons": [
+        {
+          "de": "f22:viu",
+          "som": "tensao_sobe",
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "virada2",
+      "cenario": "cabine",
+      "luz": "noite",
+      "de": "f24",
+      "filtro": "dramatico",
+      "personagens": {
+        "sofia": {
+          "em": [
+            0.25,
+            -11.85
+          ],
+          "olhando": [
+            0,
+            0.8,
+            -8
+          ],
+          "escala": 0.55,
+          "expressao": "medo"
+        }
+      },
+      "objetos": [
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            -0.1,
+            1.1,
+            -12.85
+          ],
+          "em": [
+            0,
+            -12.3
+          ],
+          "alt": 0,
+          "largura": 0.35,
+          "intensidade": 0.22,
+          "cor": "#FFE2A8"
+        }
+      ],
+      "acoes": [
+        {
+          "quem": "sofia",
+          "faz": "esconder",
+          "de": "f24"
         },
+        {
+          "quem": "sofia",
+          "faz": "susto",
+          "de": "f24:FLORESTA"
+        }
+      ],
+      "relogio": {
+        "de": "f24",
+        "hora": "02:41"
+      },
+      "manchetes": [
+        {
+          "de": "f24",
+          "texto": "POUSO NA *FLORESTA*"
+        }
+      ],
+      "planos": [
         {
           "de": "f24",
           "tipo": "close",
           "alvo": "sofia",
           "lado": "frente",
           "camera": [
-            -0.35,
+            0.15,
             0.75,
-            -10.2
+            -10.1
           ],
           "movimento": "dolly_zoom",
           "intensidade": 0.8,
@@ -2181,7 +2250,7 @@
       ],
       "efeitos": [
         {
-          "de": "f22",
+          "de": "f24",
           "ate": "fim",
           "efeito": "barras"
         },
@@ -2192,11 +2261,6 @@
         }
       ],
       "sons": [
-        {
-          "de": "f22:viu",
-          "som": "tensao_sobe",
-          "volume": 0.3
-        },
         {
           "de": "f24:FLORESTA",
           "som": "impacto",
