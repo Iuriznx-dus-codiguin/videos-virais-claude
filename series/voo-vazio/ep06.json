@@ -993,7 +993,7 @@
             -11.7
           ],
           "olhando": [
-            -0.35,
+            -0.2,
             0.5,
             -11.0
           ],
@@ -1019,21 +1019,14 @@
           "cor": "#FFE2A8"
         },
         {
-          "tipo": "caixote",
-          "em": [
-            -0.35,
-            -9.9
-          ]
-        },
-        {
           "tipo": "feixe_luz",
           "de": [
-            -0.35,
+            -0.2,
             0.15,
             -10.55
           ],
           "em": [
-            -0.35,
+            -0.2,
             -11.0
           ],
           "alt": 0.7,
@@ -1048,7 +1041,7 @@
           "quem": "sofia",
           "faz": "estender_mao",
           "para": [
-            -0.35,
+            -0.2,
             0.5,
             -11.0
           ],
@@ -1062,7 +1055,7 @@
       },
       "manchetes": [
         {
-          "de": "f10:celular",
+          "de": "f10:banheiro",
           "ate": "f11",
           "texto": "O CELULAR *NO BANHEIRO*"
         },
@@ -1104,8 +1097,8 @@
       ],
       "efeitos": [
         {
-          "de": "f10",
-          "ate": "f10:celular",
+          "de": "f10+0.4",
+          "ate": "f10:banheiro",
           "efeito": "letreiro",
           "texto": "5 MINUTOS",
           "altura": 0.25
@@ -1115,7 +1108,7 @@
           "ate": "f11:fim",
           "efeito": "circular",
           "alvo": [
-            -0.35,
+            -0.2,
             0.5,
             -11.0
           ]
@@ -1227,6 +1220,34 @@
       "luz": "noite",
       "de": "f13",
       "filtro": "dramatico",
+      "personagens": {
+        "sofia": {
+          "em": [
+            0.25,
+            -11.85
+          ],
+          "olhando": [
+            0.0,
+            0.8,
+            -8.0
+          ],
+          "escala": 0.55,
+          "expressao": "medo"
+        },
+        "vera": {
+          "em": [
+            -0.3,
+            -12.6
+          ],
+          "olhando": [
+            0.1,
+            1.0,
+            -8.0
+          ],
+          "escala": 0.55,
+          "expressao": "nervoso"
+        }
+      },
       "objetos": [
         {
           "tipo": "feixe_luz",
@@ -1245,26 +1266,35 @@
           "cor": "#FFE2A8"
         },
         {
-          "tipo": "caixote",
-          "em": [
-            -0.35,
-            -9.9
-          ]
-        },
-        {
           "tipo": "feixe_luz",
           "de": [
-            -0.35,
+            -0.2,
             0.15,
             -10.55
           ],
           "em": [
-            -0.35,
+            -0.2,
             -11.0
           ],
           "alt": 0.7,
-          "largura": 0.3,
-          "intensidade": 0.5,
+          "largura": 0.25,
+          "intensidade": 0.35,
+          "cor": "#8FD3FF"
+        },
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            -0.2,
+            0.15,
+            -10.55
+          ],
+          "em": [
+            -0.2,
+            -11.0
+          ],
+          "alt": 0.7,
+          "largura": 0.4,
+          "intensidade": 0.85,
           "cor": "#8FD3FF",
           "aparece": "f13:toca",
           "some": "f13:toca+0.35"
@@ -1272,17 +1302,17 @@
         {
           "tipo": "feixe_luz",
           "de": [
-            -0.35,
+            -0.2,
             0.15,
             -10.55
           ],
           "em": [
-            -0.35,
+            -0.2,
             -11.0
           ],
           "alt": 0.7,
-          "largura": 0.3,
-          "intensidade": 0.5,
+          "largura": 0.4,
+          "intensidade": 0.85,
           "cor": "#8FD3FF",
           "aparece": "f13:toca+0.70",
           "some": "f13:toca+1.05"
@@ -1290,17 +1320,17 @@
         {
           "tipo": "feixe_luz",
           "de": [
-            -0.35,
+            -0.2,
             0.15,
             -10.55
           ],
           "em": [
-            -0.35,
+            -0.2,
             -11.0
           ],
           "alt": 0.7,
-          "largura": 0.3,
-          "intensidade": 0.5,
+          "largura": 0.4,
+          "intensidade": 0.85,
           "cor": "#8FD3FF",
           "aparece": "f13:toca+1.40",
           "some": "f13:toca+1.75"
@@ -1308,17 +1338,17 @@
         {
           "tipo": "feixe_luz",
           "de": [
-            -0.35,
+            -0.2,
             0.15,
             -10.55
           ],
           "em": [
-            -0.35,
+            -0.2,
             -11.0
           ],
           "alt": 0.7,
-          "largura": 0.3,
-          "intensidade": 0.5,
+          "largura": 0.4,
+          "intensidade": 0.85,
           "cor": "#8FD3FF",
           "aparece": "f13:toca+2.10",
           "some": "f13:toca+2.45"
@@ -1326,17 +1356,17 @@
         {
           "tipo": "feixe_luz",
           "de": [
-            -0.35,
+            -0.2,
             0.15,
             -10.55
           ],
           "em": [
-            -0.35,
+            -0.2,
             -11.0
           ],
           "alt": 0.7,
-          "largura": 0.3,
-          "intensidade": 0.5,
+          "largura": 0.4,
+          "intensidade": 0.85,
           "cor": "#8FD3FF",
           "aparece": "f13:toca+2.80",
           "some": "f13:toca+3.15"
@@ -1344,20 +1374,27 @@
         {
           "tipo": "feixe_luz",
           "de": [
-            -0.35,
+            -0.2,
             0.15,
             -10.55
           ],
           "em": [
-            -0.35,
+            -0.2,
             -11.0
           ],
           "alt": 0.7,
-          "largura": 0.3,
-          "intensidade": 0.5,
+          "largura": 0.4,
+          "intensidade": 0.85,
           "cor": "#8FD3FF",
           "aparece": "f13:toca+3.50",
           "some": "f13:toca+3.85"
+        }
+      ],
+      "acoes": [
+        {
+          "quem": "sofia",
+          "faz": "esconder",
+          "de": "f13"
         }
       ],
       "relogio": {
@@ -1385,16 +1422,16 @@
       "planos": [
         {
           "de": "f13",
-          "tipo": "geral",
+          "tipo": "aberto",
           "alvo": [
-            -0.3,
-            0.4,
-            -11.0
+            -0.05,
+            0.8,
+            -11.8
           ],
           "camera": [
-            0.3,
-            1.5,
-            -7.0
+            0.15,
+            1.35,
+            -7.6
           ],
           "movimento": "zoom_rapido",
           "intensidade": 0.2,
@@ -1536,26 +1573,19 @@
       },
       "objetos": [
         {
-          "tipo": "caixote",
-          "em": [
-            -0.35,
-            -9.9
-          ]
-        },
-        {
           "tipo": "feixe_luz",
           "de": [
-            -0.35,
+            -0.2,
             0.15,
             -10.55
           ],
           "em": [
-            -0.35,
+            -0.2,
             -11.0
           ],
           "alt": 0.7,
           "largura": 0.25,
-          "intensidade": 0.45,
+          "intensidade": 0.6,
           "cor": "#8FD3FF"
         }
       ],
@@ -1621,11 +1651,11 @@
       "personagens": {
         "vera": {
           "em": [
-            0.15,
-            -10.0
+            0.3,
+            -11.3
           ],
           "olhando": [
-            -0.35,
+            -0.2,
             0.4,
             -11.0
           ],
@@ -1653,15 +1683,7 @@
         {
           "tipo": "caixote",
           "em": [
-            -0.35,
-            -9.9
-          ],
-          "some": "f16:carrinho"
-        },
-        {
-          "tipo": "caixote",
-          "em": [
-            -0.35,
+            -0.2,
             -11.0
           ],
           "aparece": "f16:carrinho"
@@ -1672,7 +1694,7 @@
           "quem": "vera",
           "faz": "estender_mao",
           "para": [
-            -0.35,
+            -0.2,
             0.5,
             -11.0
           ],
@@ -1689,16 +1711,16 @@
       "planos": [
         {
           "de": "f16",
-          "tipo": "geral",
+          "tipo": "medio",
           "alvo": [
-            -0.1,
-            0.6,
-            -11.4
+            0.15,
+            0.95,
+            -11.2
           ],
           "camera": [
-            0.25,
-            1.5,
-            -6.3
+            -0.2,
+            1.45,
+            -7.6
           ],
           "movimento": "aproximar",
           "intensidade": 0.2
@@ -1779,7 +1801,7 @@
         {
           "tipo": "caixote",
           "em": [
-            -0.35,
+            -0.2,
             -11.0
           ]
         }
@@ -1963,19 +1985,6 @@
           ],
           "escala": 0.55,
           "expressao": "medo"
-        },
-        "vera": {
-          "em": [
-            -0.3,
-            -12.6
-          ],
-          "olhando": [
-            0.1,
-            1.0,
-            -8.0
-          ],
-          "escala": 0.55,
-          "expressao": "serio"
         }
       },
       "objetos": [
@@ -1999,6 +2008,11 @@
       "acoes": [
         {
           "quem": "sofia",
+          "faz": "esconder",
+          "de": "f22"
+        },
+        {
+          "quem": "sofia",
           "faz": "susto",
           "de": "f22:TODO"
         }
@@ -2020,9 +2034,9 @@
           "alvo": "sofia",
           "lado": "frente",
           "camera": [
-            -0.35,
+            0.15,
             0.75,
-            -10.2
+            -10.1
           ],
           "movimento": "dolly_zoom",
           "intensidade": 0.8,
