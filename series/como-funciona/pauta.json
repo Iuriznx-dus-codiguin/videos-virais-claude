@@ -766,7 +766,8 @@
    ],
    "gancho": "A Volvo abriu a patente para qualquer fábrica usar de graça.",
    "estilo": "E SE",
-   "status": "roteiro"
+   "status": "produzido",
+   "dia": "2026-12-05"
   },
   {
    "n": 45,
@@ -782,7 +783,7 @@
     "vira para o lado do vento"
    ],
    "gancho": "Uma pá de turbina pode ser mais comprida que a asa inteira de um avião gigante.",
-   "status": "pendente"
+   "status": "roteiro"
   },
   {
    "n": 46,
