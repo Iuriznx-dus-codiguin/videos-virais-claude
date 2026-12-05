@@ -208,17 +208,17 @@
         {
           "tipo": "feixe_luz",
           "de": [
-            -55,
-            24,
-            -6
+            -24,
+            13,
+            -3
           ],
           "em": [
-            -6,
+            -4,
             1.2
           ],
           "alt": 0.0,
-          "largura": 3.5,
-          "intensidade": 0.55,
+          "largura": 2.6,
+          "intensidade": 0.7,
           "cor": "#FFF6D8",
           "varrer": 3
         }
@@ -503,12 +503,12 @@
           "alvo": "vera",
           "texto": "VERA · COMISSÁRIA",
           "de": "f5",
-          "ate": "f5:fim+0.2"
+          "ate": "f5:pista"
         }
       ],
       "manchetes": [
         {
-          "de": "f5:Se",
+          "de": "f5:pista",
           "texto": "VOCÊS *CAEM JUNTO*"
         }
       ],
@@ -518,9 +518,9 @@
           "tipo": "close",
           "alvo": "vera",
           "camera": [
-            -0.2,
-            1.35,
-            1.6
+            -0.25,
+            1.4,
+            2.2
           ],
           "movimento": "zoom_rapido",
           "intensidade": 0.2
@@ -745,7 +745,7 @@
           "de": "f8",
           "ate": "f8:fim+0.2",
           "lado": "direita",
-          "altura": 0.3
+          "altura": 0.4
         }
       ],
       "manchetes": [
@@ -1101,9 +1101,9 @@
             1.3
           ],
           "camera": [
-            -5,
-            2.8,
-            2.0
+            -1,
+            2.4,
+            1.8
           ],
           "movimento": "travelling",
           "intensidade": 0.2
@@ -1301,9 +1301,9 @@
           "tipo": "close",
           "alvo": "vera",
           "camera": [
-            -0.2,
-            1.35,
-            1.6
+            -0.25,
+            1.4,
+            2.2
           ],
           "movimento": "aproximar",
           "intensidade": 0.15
@@ -1489,16 +1489,16 @@
       "acoes": [
         {
           "quem": "breno",
-          "faz": "maos_na_cabeca",
-          "de": "f15"
-        },
-        {
-          "quem": "breno",
           "faz": "andar",
           "para": [
             0,
             10.3
           ],
+          "de": "f15"
+        },
+        {
+          "quem": "breno",
+          "faz": "maos_na_cabeca",
           "de": "f15:Breno"
         }
       ],
@@ -1586,17 +1586,17 @@
       "acoes": [
         {
           "quem": "diego",
-          "faz": "maos_na_cabeca",
-          "de": "f16"
-        },
-        {
-          "quem": "diego",
           "faz": "andar",
           "para": [
             0,
             -10.2
           ],
-          "de": "f16+0.2"
+          "de": "f16"
+        },
+        {
+          "quem": "diego",
+          "faz": "maos_na_cabeca",
+          "de": "f16:banheiro"
         }
       ],
       "rotulos": [
@@ -1605,8 +1605,7 @@
           "texto": "DIEGO · O CÚMPLICE",
           "de": "f16:Diego",
           "ate": "f16:fim",
-          "lado": "direita",
-          "altura": 0.4
+          "altura": 0.75
         }
       ],
       "manchetes": [
@@ -1666,9 +1665,9 @@
           "tipo": "close",
           "alvo": "vera",
           "camera": [
-            -0.2,
-            1.35,
-            1.6
+            -0.25,
+            1.4,
+            2.2
           ],
           "movimento": "aproximar",
           "intensidade": 0.15,
