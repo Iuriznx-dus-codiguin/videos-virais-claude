@@ -68,13 +68,13 @@
       "id": "f10",
       "quem": "narradora",
       "off": true,
-      "texto": "Primeiro, o seu celular vai pro banheiro do fundo, no máximo."
+      "texto": "Primeiro, o seu celular vai pro banheiro do fundo, no volume máximo."
     },
     {
       "id": "f11",
       "quem": "narradora",
       "off": true,
-      "texto": "Só que é colado no armário. Errou, ele acha as duas.",
+      "texto": "Só que o banheiro é colado no armário. Um erro e ele acha as duas.",
       "tom": "tenso"
     },
     {
@@ -1116,7 +1116,7 @@
       ],
       "sons": [
         {
-          "de": "f11:Errou",
+          "de": "f11:erro",
           "som": "tensao_sobe",
           "volume": 0.2
         }

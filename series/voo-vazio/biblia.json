@@ -168,7 +168,7 @@
     },
     "pax1": {
       "nome": "Passageiro",
-      "papel": "passageiro do voo 2207 (só na lembrança do alarme falso, sem fala)",
+      "papel": "passageiro do voo 2207 (na lembrança do alarme falso e na pista de terra da parte 7, sem fala)",
       "visual": {
         "altura": 1,
         "corpo": "#6B8E5A",
@@ -179,7 +179,7 @@
     },
     "pax2": {
       "nome": "Passageira",
-      "papel": "passageira do voo 2207 (só na lembrança do alarme falso, sem fala)",
+      "papel": "passageira do voo 2207 (na lembrança do alarme falso e na pista de terra da parte 7, sem fala)",
       "visual": {
         "altura": 0.93,
         "corpo": "#B65A7A",
@@ -196,7 +196,7 @@
     },
     "pax4": {
       "nome": "Passageira",
-      "papel": "passageira do voo 2207 (só na lembrança do alarme falso, sem fala)",
+      "papel": "passageira do voo 2207 (na lembrança do alarme falso e na pista de terra da parte 7, sem fala)",
       "visual": {
         "altura": 0.9,
         "corpo": "#C9A04A",
@@ -207,6 +207,23 @@
           {
             "tipo": "lenco",
             "cor": "#8A5AA8"
+          }
+        ]
+      }
+    },
+    "pax3": {
+      "nome": "Passageiro",
+      "papel": "passageiro do voo 2207 que ficou na pista de terra (parte 7, sem fala)",
+      "visual": {
+        "altura": 1.02,
+        "corpo": "#4A6FA5",
+        "cabeca": "#8D5B3E",
+        "olhos": "ovais",
+        "sobrancelhas": "grossas",
+        "acessorios": [
+          {
+            "tipo": "cabelo_curto",
+            "cor": "#1A1410"
           }
         ]
       }
