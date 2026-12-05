@@ -1,0 +1,3591 @@
+{
+ "serie": "como-funciona",
+ "parte": 45,
+ "titulo": "Construa uma turbina de vento",
+ "musica": "curiosidade",
+ "modelos": {
+  "turbina": [
+   {
+    "id": "chao",
+    "forma": "cilindro",
+    "tam": [
+     0.3,
+     0.012
+    ],
+    "pos": [
+     0,
+     0.006,
+     0
+    ],
+    "cor": "#7CB342"
+   },
+   {
+    "id": "casa0",
+    "forma": "caixa",
+    "tam": [
+     0.055,
+     0.045,
+     0.05
+    ],
+    "pos": [
+     -0.2,
+     0.0345,
+     0.13
+    ],
+    "cor": "#FFCC80"
+   },
+   {
+    "id": "telhado0",
+    "forma": "caixa",
+    "tam": [
+     0.04,
+     0.04,
+     0.054
+    ],
+    "pos": [
+     -0.2,
+     0.057,
+     0.13
+    ],
+    "giro": [
+     0,
+     0,
+     45
+    ],
+    "cor": "#8D6E63"
+   },
+   {
+    "id": "janela0",
+    "forma": "caixa",
+    "tam": [
+     0.02,
+     0.018,
+     0.003
+    ],
+    "pos": [
+     -0.01,
+     0.005,
+     0.026
+    ],
+    "cor": "#37474F",
+    "pai": "casa0",
+    "sem_contorno": true
+   },
+   {
+    "id": "porta0",
+    "forma": "caixa",
+    "tam": [
+     0.012,
+     0.022,
+     0.003
+    ],
+    "pos": [
+     0.014,
+     -0.0115,
+     0.026
+    ],
+    "cor": "#5D4037",
+    "pai": "casa0",
+    "sem_contorno": true
+   },
+   {
+    "id": "casa1",
+    "forma": "caixa",
+    "tam": [
+     0.055,
+     0.045,
+     0.05
+    ],
+    "pos": [
+     -0.11,
+     0.0345,
+     0.2
+    ],
+    "cor": "#90CAF9"
+   },
+   {
+    "id": "telhado1",
+    "forma": "caixa",
+    "tam": [
+     0.04,
+     0.04,
+     0.054
+    ],
+    "pos": [
+     -0.11,
+     0.057,
+     0.2
+    ],
+    "giro": [
+     0,
+     0,
+     45
+    ],
+    "cor": "#8D6E63"
+   },
+   {
+    "id": "janela1",
+    "forma": "caixa",
+    "tam": [
+     0.02,
+     0.018,
+     0.003
+    ],
+    "pos": [
+     -0.01,
+     0.005,
+     0.026
+    ],
+    "cor": "#37474F",
+    "pai": "casa1",
+    "sem_contorno": true
+   },
+   {
+    "id": "porta1",
+    "forma": "caixa",
+    "tam": [
+     0.012,
+     0.022,
+     0.003
+    ],
+    "pos": [
+     0.014,
+     -0.0115,
+     0.026
+    ],
+    "cor": "#5D4037",
+    "pai": "casa1",
+    "sem_contorno": true
+   },
+   {
+    "id": "casa2",
+    "forma": "caixa",
+    "tam": [
+     0.055,
+     0.045,
+     0.05
+    ],
+    "pos": [
+     -0.25,
+     0.0345,
+     0.03
+    ],
+    "cor": "#EF9A9A"
+   },
+   {
+    "id": "telhado2",
+    "forma": "caixa",
+    "tam": [
+     0.04,
+     0.04,
+     0.054
+    ],
+    "pos": [
+     -0.25,
+     0.057,
+     0.03
+    ],
+    "giro": [
+     0,
+     0,
+     45
+    ],
+    "cor": "#8D6E63"
+   },
+   {
+    "id": "janela2",
+    "forma": "caixa",
+    "tam": [
+     0.02,
+     0.018,
+     0.003
+    ],
+    "pos": [
+     -0.01,
+     0.005,
+     0.026
+    ],
+    "cor": "#37474F",
+    "pai": "casa2",
+    "sem_contorno": true
+   },
+   {
+    "id": "porta2",
+    "forma": "caixa",
+    "tam": [
+     0.012,
+     0.022,
+     0.003
+    ],
+    "pos": [
+     0.014,
+     -0.0115,
+     0.026
+    ],
+    "cor": "#5D4037",
+    "pai": "casa2",
+    "sem_contorno": true
+   },
+   {
+    "id": "fio",
+    "forma": "tubo",
+    "tam": [
+     0.004
+    ],
+    "pos": [
+     -0.1,
+     0.016,
+     0.08
+    ],
+    "caminho": [
+     [
+      0.085,
+      0,
+      -0.07
+     ],
+     [
+      0.03,
+      0,
+      -0.01
+     ],
+     [
+      -0.04,
+      0,
+      0.03
+     ],
+     [
+      -0.07,
+      0,
+      0.035
+     ]
+    ],
+    "cor": "#212121",
+    "sem_contorno": true
+   },
+   {
+    "id": "arv0",
+    "forma": "cilindro",
+    "tam": [
+     0.008,
+     0.035
+    ],
+    "pos": [
+     0.17,
+     0.0295,
+     0.14
+    ],
+    "cor": "#6D4C41",
+    "oculta": true
+   },
+   {
+    "id": "copa0",
+    "forma": "cone",
+    "tam": [
+     0.035,
+     0.075
+    ],
+    "pos": [
+     0,
+     0.05,
+     0
+    ],
+    "cor": "#2E7D32",
+    "pai": "arv0"
+   },
+   {
+    "id": "arv1",
+    "forma": "cilindro",
+    "tam": [
+     0.0064,
+     0.028
+    ],
+    "pos": [
+     0.22,
+     0.026,
+     0.0
+    ],
+    "cor": "#6D4C41",
+    "oculta": true
+   },
+   {
+    "id": "copa1",
+    "forma": "cone",
+    "tam": [
+     0.028,
+     0.06
+    ],
+    "pos": [
+     0,
+     0.04,
+     0
+    ],
+    "cor": "#2E7D32",
+    "pai": "arv1"
+   },
+   {
+    "id": "cabeca",
+    "forma": "esfera",
+    "tam": [
+     0.004
+    ],
+    "pos": [
+     0,
+     0.16,
+     0
+    ],
+    "giro": [
+     0,
+     90,
+     0
+    ],
+    "cor": "#ECEFF1",
+    "sem_contorno": true
+   },
+   {
+    "id": "torre",
+    "forma": "cilindro",
+    "tam": [
+     0.012,
+     0.52,
+     0.02
+    ],
+    "pos": [
+     0,
+     -0.26,
+     0
+    ],
+    "cor": "#E0E0E0",
+    "pai": "cabeca"
+   },
+   {
+    "id": "nacele",
+    "forma": "caixa",
+    "tam": [
+     0.06,
+     0.075,
+     0.14
+    ],
+    "pos": [
+     0,
+     0.045,
+     -0.035
+    ],
+    "cor": "#F5F5F5",
+    "pai": "cabeca"
+   },
+   {
+    "id": "eixo_lento",
+    "forma": "cilindro",
+    "tam": [
+     0.006,
+     0.05
+    ],
+    "giro": [
+     90,
+     0,
+     0
+    ],
+    "pos": [
+     0,
+     0.035,
+     0.005
+    ],
+    "cor": "#607D8B",
+    "pai": "cabeca"
+   },
+   {
+    "id": "eixo_direto",
+    "forma": "cilindro",
+    "tam": [
+     0.005,
+     0.05
+    ],
+    "giro": [
+     90,
+     0,
+     0
+    ],
+    "pos": [
+     0,
+     0.035,
+     -0.045
+    ],
+    "cor": "#607D8B",
+    "pai": "cabeca"
+   },
+   {
+    "id": "gerador",
+    "forma": "cilindro",
+    "tam": [
+     0.016,
+     0.036
+    ],
+    "giro": [
+     90,
+     0,
+     0
+    ],
+    "pos": [
+     0,
+     0.035,
+     -0.083
+    ],
+    "cor": "#E07B39",
+    "pai": "cabeca"
+   },
+   {
+    "id": "listra_g",
+    "forma": "caixa",
+    "tam": [
+     0.007,
+     0.038,
+     0.004
+    ],
+    "pos": [
+     0.016,
+     0,
+     0
+    ],
+    "cor": "#FFF176",
+    "pai": "gerador",
+    "sem_contorno": true
+   },
+   {
+    "id": "eng_grande",
+    "forma": "engrenagem",
+    "tam": [
+     0.021,
+     0.008,
+     16
+    ],
+    "giro": [
+     90,
+     0,
+     0
+    ],
+    "pos": [
+     0,
+     0.035,
+     -0.022
+    ],
+    "cor": "#FFB300",
+    "pai": "cabeca",
+    "oculta": true
+   },
+   {
+    "id": "eng_peq",
+    "forma": "engrenagem",
+    "tam": [
+     0.009,
+     0.008,
+     8
+    ],
+    "giro": [
+     90,
+     0,
+     0
+    ],
+    "pos": [
+     0,
+     0.062,
+     -0.022
+    ],
+    "cor": "#43A047",
+    "pai": "cabeca",
+    "oculta": true
+   },
+   {
+    "id": "eixo_rapido",
+    "forma": "cilindro",
+    "tam": [
+     0.004,
+     0.045
+    ],
+    "giro": [
+     90,
+     0,
+     0
+    ],
+    "pos": [
+     0,
+     0.062,
+     -0.046
+    ],
+    "cor": "#607D8B",
+    "pai": "cabeca",
+    "oculta": true
+   },
+   {
+    "id": "mastro",
+    "forma": "cilindro",
+    "tam": [
+     0.0025,
+     0.016
+    ],
+    "pos": [
+     0,
+     0.0905,
+     -0.08
+    ],
+    "cor": "#90A4AE",
+    "pai": "cabeca",
+    "oculta": true
+   },
+   {
+    "id": "sensor_piv",
+    "forma": "esfera",
+    "tam": [
+     0.003
+    ],
+    "pos": [
+     0,
+     0.0985,
+     -0.08
+    ],
+    "cor": "#90A4AE",
+    "pai": "cabeca",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "sensor",
+    "forma": "caixa",
+    "tam": [
+     0.002,
+     0.016,
+     0.03
+    ],
+    "pos": [
+     0,
+     0.006,
+     -0.012
+    ],
+    "cor": "#FF7043",
+    "pai": "sensor_piv"
+   },
+   {
+    "id": "sensor_bico",
+    "forma": "cone",
+    "tam": [
+     0.005,
+     0.012
+    ],
+    "giro": [
+     90,
+     0,
+     0
+    ],
+    "pos": [
+     0,
+     0.006,
+     0.008
+    ],
+    "cor": "#FF7043",
+    "pai": "sensor_piv"
+   },
+   {
+    "id": "motor_giro",
+    "forma": "toro",
+    "tam": [
+     0.022,
+     0.005
+    ],
+    "pos": [
+     0,
+     0.004,
+     0
+    ],
+    "cor": "#FF7043",
+    "pai": "cabeca",
+    "oculta": true
+   },
+   {
+    "id": "rotor",
+    "forma": "esfera",
+    "tam": [
+     0.004
+    ],
+    "pos": [
+     0,
+     0.035,
+     0.05
+    ],
+    "cor": "#FAFAFA",
+    "pai": "cabeca",
+    "sem_contorno": true
+   },
+   {
+    "id": "cubo",
+    "forma": "esfera",
+    "tam": [
+     0.018
+    ],
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "cor": "#FAFAFA",
+    "pai": "rotor"
+   },
+   {
+    "id": "nariz",
+    "forma": "cone",
+    "tam": [
+     0.017,
+     0.03
+    ],
+    "giro": [
+     90,
+     0,
+     0
+    ],
+    "pos": [
+     0,
+     0,
+     0.016
+    ],
+    "cor": "#FAFAFA",
+    "pai": "rotor"
+   },
+   {
+    "id": "pr0",
+    "forma": "esfera",
+    "tam": [
+     0.002
+    ],
+    "pos": [
+     0,
+     0,
+     0.004
+    ],
+    "giro": [
+     0,
+     0,
+     0
+    ],
+    "cor": "#BCAAA4",
+    "pai": "rotor",
+    "sem_contorno": true
+   },
+   {
+    "id": "reta0",
+    "forma": "caixa",
+    "tam": [
+     0.045,
+     0.085,
+     0.004
+    ],
+    "pos": [
+     0,
+     0.062,
+     0
+    ],
+    "cor": "#BCAAA4",
+    "pai": "pr0"
+   },
+   {
+    "id": "pr1",
+    "forma": "esfera",
+    "tam": [
+     0.002
+    ],
+    "pos": [
+     0,
+     0,
+     0.004
+    ],
+    "giro": [
+     0,
+     0,
+     90
+    ],
+    "cor": "#BCAAA4",
+    "pai": "rotor",
+    "sem_contorno": true
+   },
+   {
+    "id": "reta1",
+    "forma": "caixa",
+    "tam": [
+     0.045,
+     0.085,
+     0.004
+    ],
+    "pos": [
+     0,
+     0.062,
+     0
+    ],
+    "cor": "#BCAAA4",
+    "pai": "pr1"
+   },
+   {
+    "id": "pr2",
+    "forma": "esfera",
+    "tam": [
+     0.002
+    ],
+    "pos": [
+     0,
+     0,
+     0.004
+    ],
+    "giro": [
+     0,
+     0,
+     180
+    ],
+    "cor": "#BCAAA4",
+    "pai": "rotor",
+    "sem_contorno": true
+   },
+   {
+    "id": "reta2",
+    "forma": "caixa",
+    "tam": [
+     0.045,
+     0.085,
+     0.004
+    ],
+    "pos": [
+     0,
+     0.062,
+     0
+    ],
+    "cor": "#BCAAA4",
+    "pai": "pr2"
+   },
+   {
+    "id": "pr3",
+    "forma": "esfera",
+    "tam": [
+     0.002
+    ],
+    "pos": [
+     0,
+     0,
+     0.004
+    ],
+    "giro": [
+     0,
+     0,
+     270
+    ],
+    "cor": "#BCAAA4",
+    "pai": "rotor",
+    "sem_contorno": true
+   },
+   {
+    "id": "reta3",
+    "forma": "caixa",
+    "tam": [
+     0.045,
+     0.085,
+     0.004
+    ],
+    "pos": [
+     0,
+     0.062,
+     0
+    ],
+    "cor": "#BCAAA4",
+    "pai": "pr3"
+   },
+   {
+    "id": "pa0",
+    "forma": "esfera",
+    "tam": [
+     0.002
+    ],
+    "pos": [
+     0,
+     0,
+     0.006
+    ],
+    "giro": [
+     0,
+     0,
+     0
+    ],
+    "cor": "#FFFFFF",
+    "pai": "rotor",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "asa0",
+    "forma": "caixa",
+    "tam": [
+     0.03,
+     0.07,
+     0.007
+    ],
+    "pos": [
+     0,
+     0.05,
+     0
+    ],
+    "giro": [
+     0,
+     20,
+     0
+    ],
+    "cor": "#FFFFFF",
+    "pai": "pa0"
+   },
+   {
+    "id": "ponta0",
+    "forma": "caixa",
+    "tam": [
+     0.019,
+     0.075,
+     0.005
+    ],
+    "pos": [
+     0.004,
+     0.0725,
+     0
+    ],
+    "cor": "#FFFFFF",
+    "pai": "asa0"
+   },
+   {
+    "id": "faixa0",
+    "forma": "caixa",
+    "tam": [
+     0.02,
+     0.012,
+     0.006
+    ],
+    "pos": [
+     0,
+     0.026,
+     0
+    ],
+    "cor": "#E53935",
+    "pai": "ponta0",
+    "sem_contorno": true
+   },
+   {
+    "id": "pa1",
+    "forma": "esfera",
+    "tam": [
+     0.002
+    ],
+    "pos": [
+     0,
+     0,
+     0.006
+    ],
+    "giro": [
+     0,
+     0,
+     120
+    ],
+    "cor": "#FFFFFF",
+    "pai": "rotor",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "asa1",
+    "forma": "caixa",
+    "tam": [
+     0.03,
+     0.07,
+     0.007
+    ],
+    "pos": [
+     0,
+     0.05,
+     0
+    ],
+    "giro": [
+     0,
+     20,
+     0
+    ],
+    "cor": "#FFFFFF",
+    "pai": "pa1"
+   },
+   {
+    "id": "ponta1",
+    "forma": "caixa",
+    "tam": [
+     0.019,
+     0.075,
+     0.005
+    ],
+    "pos": [
+     0.004,
+     0.0725,
+     0
+    ],
+    "cor": "#FFFFFF",
+    "pai": "asa1"
+   },
+   {
+    "id": "faixa1",
+    "forma": "caixa",
+    "tam": [
+     0.02,
+     0.012,
+     0.006
+    ],
+    "pos": [
+     0,
+     0.026,
+     0
+    ],
+    "cor": "#E53935",
+    "pai": "ponta1",
+    "sem_contorno": true
+   },
+   {
+    "id": "pa2",
+    "forma": "esfera",
+    "tam": [
+     0.002
+    ],
+    "pos": [
+     0,
+     0,
+     0.006
+    ],
+    "giro": [
+     0,
+     0,
+     240
+    ],
+    "cor": "#FFFFFF",
+    "pai": "rotor",
+    "oculta": true,
+    "sem_contorno": true
+   },
+   {
+    "id": "asa2",
+    "forma": "caixa",
+    "tam": [
+     0.03,
+     0.07,
+     0.007
+    ],
+    "pos": [
+     0,
+     0.05,
+     0
+    ],
+    "giro": [
+     0,
+     20,
+     0
+    ],
+    "cor": "#FFFFFF",
+    "pai": "pa2"
+   },
+   {
+    "id": "ponta2",
+    "forma": "caixa",
+    "tam": [
+     0.019,
+     0.075,
+     0.005
+    ],
+    "pos": [
+     0.004,
+     0.0725,
+     0
+    ],
+    "cor": "#FFFFFF",
+    "pai": "asa2"
+   },
+   {
+    "id": "faixa2",
+    "forma": "caixa",
+    "tam": [
+     0.02,
+     0.012,
+     0.006
+    ],
+    "pos": [
+     0,
+     0.026,
+     0
+    ],
+    "cor": "#E53935",
+    "pai": "ponta2",
+    "sem_contorno": true
+   }
+  ]
+ },
+ "falas": [
+  {
+   "id": "f1",
+   "quem": "tito",
+   "texto": "Vento de graça, soprando o dia inteiro. Dá para acender uma CIDADE com isso?",
+   "tom": "surpreso"
+  },
+  {
+   "id": "f2",
+   "quem": "tito",
+   "texto": "Se você prender umas pás num GERADOR, o vento gira tudo e faz eletricidade para as casas."
+  },
+  {
+   "id": "f3",
+   "quem": "tito",
+   "texto": "MAS as luzes mal PISCAM. Pás retas só são empurradas pelo vento, e giram devagar.",
+   "tom": "tenso"
+  },
+  {
+   "id": "f4",
+   "quem": "tito",
+   "texto": "Então, você faz pás compridas e tortas, igual à ASA de um avião: o vento PUXA cada pá para o lado.",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f5",
+   "quem": "tito",
+   "texto": "Agora a ponta de cada pá corre mais rápido que o próprio VENTO.",
+   "tom": "surpreso"
+  },
+  {
+   "id": "f6",
+   "quem": "tito",
+   "texto": "SÓ QUE pás gigantes giram devagar, umas QUINZE voltas por minuto. E o gerador precisa de mais de MIL.",
+   "tom": "tenso"
+  },
+  {
+   "id": "f7",
+   "quem": "tito",
+   "texto": "Então, você põe uma CAIXA de engrenagens: uma roda grande gira uma pequena, e o giro sai umas cem vezes mais rápido.",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f8",
+   "quem": "tito",
+   "texto": "MAS aí vem uma TEMPESTADE. O vento forte gira tudo rápido demais, e a turbina pode se DESPEDAÇAR!",
+   "tom": "tenso"
+  },
+  {
+   "id": "f9",
+   "quem": "tito",
+   "texto": "Então, você faz cada pá GIRAR no próprio eixo. Ela fica de lado, o vento passa direto, e tudo para.",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f10",
+   "quem": "tito",
+   "texto": "SÓ QUE o vento muda de LADO. Batendo de lado, ele não consegue girar as pás.",
+   "tom": "tenso"
+  },
+  {
+   "id": "f11",
+   "quem": "tito",
+   "texto": "Então, você põe um SENSOR de vento lá em cima, e um motor vira a turbina de frente para ele.",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f12",
+   "quem": "tito",
+   "texto": "MAS aqui embaixo o vento é FRACO, e chega bagunçado, batendo em árvores e casas.",
+   "tom": "tenso"
+  },
+  {
+   "id": "f13",
+   "quem": "tito",
+   "texto": "Então, você sobe tudo numa TORRE mais alta que um prédio de trinta andares, onde o vento é forte e firme.",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f14",
+   "quem": "tito",
+   "texto": "Uma pá de verdade pode passar de CEM metros: mais que as duas asas do maior avião de passageiros.",
+   "tom": "surpreso",
+   "pausa_depois": 0.3
+  },
+  {
+   "id": "f15",
+   "quem": "tito",
+   "texto": "Parabéns! Você construiu uma turbina eólica!",
+   "tom": "feliz"
+  }
+ ],
+ "chamada": {
+  "pergunta": "E agora, topa construir uma estação que limpa a água do rio?",
+  "texto": "Comenta",
+  "destaque": "ÁGUA"
+ },
+ "postagem": {
+  "titulo": "Como funciona a turbina eólica? O vento puxa, não empurra",
+  "descricao": "Como funciona a turbina eólica por dentro: pás que funcionam como asa de avião, a caixa de engrenagens que multiplica o giro, o gerador, o sensor que vira a turbina para o vento e as pás que ficam de lado na tempestade.",
+  "hashtags": [
+   "comofunciona",
+   "energiaeolica",
+   "energia",
+   "engenharia",
+   "curiosidades"
+  ],
+  "comentario": "Eu achava que o vento empurrava as pás. Ele puxa, igual na asa do avião! Você também achava?",
+  "capa": "f8:despedacar+0.4"
+ },
+ "cenas": [
+  {
+   "id": "construcao",
+   "cenario": "estudio",
+   "ambiente": "estudio",
+   "filtro": "vivo",
+   "personagens": {
+    "tito": {
+     "em": "apresentador",
+     "olhando": "maquete",
+     "expressao": "desconfiado"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "maquete",
+     "modelo": "turbina",
+     "em": "pedestal"
+    },
+    {
+     "tipo": "particulas",
+     "particula": "faiscas",
+     "em": [
+      -0.035,
+      0.0
+     ],
+     "alt": 1.2049999999999998,
+     "raio": 0.03,
+     "altura": 0.05,
+     "quantas": 10,
+     "aparece": "f8:forte",
+     "some": "f9:para"
+    },
+    {
+     "tipo": "particulas",
+     "particula": "folhas",
+     "em": [
+      0.18,
+      0.08
+     ],
+     "alt": 1.1400000000000001,
+     "raio": 0.1,
+     "altura": 0.12,
+     "quantas": 8,
+     "aparece": "f12:arvores",
+     "some": "f13:torre"
+    },
+    {
+     "tipo": "particulas",
+     "particula": "confete",
+     "em": [
+      0,
+      0
+     ],
+     "alt": 1.5,
+     "raio": 1.4,
+     "aparece": "f15:parabens"
+    }
+   ],
+   "cartoes": [
+    {
+     "de": "f7:giro",
+     "ate": "f8",
+     "grande": "# voltas",
+     "contar": [
+      15,
+      1500
+     ],
+     "pequeno": "por minuto, no gerador"
+    },
+    {
+     "de": "f14:cem",
+     "ate": "f14:fim+0.4",
+     "grande": "+ de # m",
+     "contar": [
+      0,
+      100
+     ],
+     "pequeno": "uma pá só"
+    }
+   ],
+   "animacoes": [
+    {
+     "peca": "rotor",
+     "faz": "girar",
+     "eixo": "z",
+     "voltas": 0.22,
+     "de": "inicio",
+     "ate": "f4"
+    },
+    {
+     "peca": "eixo_lento",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": 0.22,
+     "de": "inicio",
+     "ate": "f4"
+    },
+    {
+     "peca": "eng_grande",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": 0.22,
+     "de": "inicio",
+     "ate": "f4"
+    },
+    {
+     "peca": "rotor",
+     "faz": "girar",
+     "eixo": "z",
+     "voltas": 0.55,
+     "de": "f4:puxa",
+     "ate": "f8:tempestade"
+    },
+    {
+     "peca": "eixo_lento",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": 0.55,
+     "de": "f4:puxa",
+     "ate": "f8:tempestade"
+    },
+    {
+     "peca": "eng_grande",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": 0.55,
+     "de": "f4:puxa",
+     "ate": "f8:tempestade"
+    },
+    {
+     "peca": "rotor",
+     "faz": "girar",
+     "eixo": "z",
+     "voltas": 1.7,
+     "de": "f8:tempestade",
+     "ate": "f9:girar"
+    },
+    {
+     "peca": "eixo_lento",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": 1.7,
+     "de": "f8:tempestade",
+     "ate": "f9:girar"
+    },
+    {
+     "peca": "eng_grande",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": 1.7,
+     "de": "f8:tempestade",
+     "ate": "f9:girar"
+    },
+    {
+     "peca": "rotor",
+     "faz": "girar",
+     "eixo": "z",
+     "voltas": 0.35,
+     "de": "f9:girar",
+     "ate": "f9:para"
+    },
+    {
+     "peca": "eixo_lento",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": 0.35,
+     "de": "f9:girar",
+     "ate": "f9:para"
+    },
+    {
+     "peca": "eng_grande",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": 0.35,
+     "de": "f9:girar",
+     "ate": "f9:para"
+    },
+    {
+     "peca": "rotor",
+     "faz": "girar",
+     "eixo": "z",
+     "voltas": 0.5,
+     "de": "f11:frente",
+     "ate": "f12:fraco"
+    },
+    {
+     "peca": "eixo_lento",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": 0.5,
+     "de": "f11:frente",
+     "ate": "f12:fraco"
+    },
+    {
+     "peca": "eng_grande",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": 0.5,
+     "de": "f11:frente",
+     "ate": "f12:fraco"
+    },
+    {
+     "peca": "rotor",
+     "faz": "girar",
+     "eixo": "z",
+     "voltas": 0.18,
+     "de": "f12:fraco",
+     "ate": "f13:torre"
+    },
+    {
+     "peca": "eixo_lento",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": 0.18,
+     "de": "f12:fraco",
+     "ate": "f13:torre"
+    },
+    {
+     "peca": "eng_grande",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": 0.18,
+     "de": "f12:fraco",
+     "ate": "f13:torre"
+    },
+    {
+     "peca": "rotor",
+     "faz": "girar",
+     "eixo": "z",
+     "voltas": 0.65,
+     "de": "f13:torre",
+     "ate": "f15:fim+4"
+    },
+    {
+     "peca": "eixo_lento",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": 0.65,
+     "de": "f13:torre",
+     "ate": "f15:fim+4"
+    },
+    {
+     "peca": "eng_grande",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": 0.65,
+     "de": "f13:torre",
+     "ate": "f15:fim+4"
+    },
+    {
+     "peca": "gerador",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": 0.22,
+     "de": "inicio",
+     "ate": "f4"
+    },
+    {
+     "peca": "eixo_direto",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": 0.22,
+     "de": "inicio",
+     "ate": "f4"
+    },
+    {
+     "peca": "gerador",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": 0.55,
+     "de": "f4:puxa",
+     "ate": "f7:giro"
+    },
+    {
+     "peca": "eixo_direto",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": 0.55,
+     "de": "f4:puxa",
+     "ate": "f7:giro"
+    },
+    {
+     "peca": "gerador",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -2.2,
+     "de": "f7:giro",
+     "ate": "f8:tempestade"
+    },
+    {
+     "peca": "eng_peq",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -2.2,
+     "de": "f7:giro",
+     "ate": "f8:tempestade"
+    },
+    {
+     "peca": "eixo_rapido",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -2.2,
+     "de": "f7:giro",
+     "ate": "f8:tempestade"
+    },
+    {
+     "peca": "gerador",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -6.8,
+     "de": "f8:tempestade",
+     "ate": "f9:girar"
+    },
+    {
+     "peca": "eng_peq",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -6.8,
+     "de": "f8:tempestade",
+     "ate": "f9:girar"
+    },
+    {
+     "peca": "eixo_rapido",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -6.8,
+     "de": "f8:tempestade",
+     "ate": "f9:girar"
+    },
+    {
+     "peca": "gerador",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -1.4,
+     "de": "f9:girar",
+     "ate": "f9:para"
+    },
+    {
+     "peca": "eng_peq",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -1.4,
+     "de": "f9:girar",
+     "ate": "f9:para"
+    },
+    {
+     "peca": "eixo_rapido",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -1.4,
+     "de": "f9:girar",
+     "ate": "f9:para"
+    },
+    {
+     "peca": "gerador",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -2.0,
+     "de": "f11:frente",
+     "ate": "f12:fraco"
+    },
+    {
+     "peca": "eng_peq",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -2.0,
+     "de": "f11:frente",
+     "ate": "f12:fraco"
+    },
+    {
+     "peca": "eixo_rapido",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -2.0,
+     "de": "f11:frente",
+     "ate": "f12:fraco"
+    },
+    {
+     "peca": "gerador",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -0.72,
+     "de": "f12:fraco",
+     "ate": "f13:torre"
+    },
+    {
+     "peca": "eng_peq",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -0.72,
+     "de": "f12:fraco",
+     "ate": "f13:torre"
+    },
+    {
+     "peca": "eixo_rapido",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -0.72,
+     "de": "f12:fraco",
+     "ate": "f13:torre"
+    },
+    {
+     "peca": "gerador",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -2.6,
+     "de": "f13:torre",
+     "ate": "f15:fim+4"
+    },
+    {
+     "peca": "eng_peq",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -2.6,
+     "de": "f13:torre",
+     "ate": "f15:fim+4"
+    },
+    {
+     "peca": "eixo_rapido",
+     "faz": "girar",
+     "eixo": "y",
+     "voltas": -2.6,
+     "de": "f13:torre",
+     "ate": "f15:fim+4"
+    },
+    {
+     "peca": "nacele",
+     "faz": "transparente",
+     "opacidade": 0.28,
+     "de": "f2:gerador-0.3",
+     "ate": "f2:gerador"
+    },
+    {
+     "peca": "gerador",
+     "faz": "pulsar",
+     "intensidade": 0.5,
+     "de": "f2:gerador",
+     "ate": "f2:eletricidade"
+    },
+    {
+     "peca": "janela0",
+     "faz": "aquecer",
+     "intensidade": 0.15,
+     "de": "f2:eletricidade",
+     "ate": "f2:eletricidade+0.8"
+    },
+    {
+     "peca": "janela1",
+     "faz": "aquecer",
+     "intensidade": 0.15,
+     "de": "f2:eletricidade",
+     "ate": "f2:eletricidade+0.8"
+    },
+    {
+     "peca": "janela2",
+     "faz": "aquecer",
+     "intensidade": 0.15,
+     "de": "f2:eletricidade",
+     "ate": "f2:eletricidade+0.8"
+    },
+    {
+     "peca": "janela0",
+     "faz": "pulsar",
+     "intensidade": 0.6,
+     "de": "f2:eletricidade",
+     "ate": "f4:puxa"
+    },
+    {
+     "peca": "janela1",
+     "faz": "pulsar",
+     "intensidade": 0.6,
+     "de": "f2:eletricidade",
+     "ate": "f4:puxa"
+    },
+    {
+     "peca": "janela2",
+     "faz": "pulsar",
+     "intensidade": 0.6,
+     "de": "f2:eletricidade",
+     "ate": "f4:puxa"
+    },
+    {
+     "peca": "fio",
+     "faz": "fluxo",
+     "tipo": "eletricidade",
+     "quantidade": 4,
+     "velocidade": 0.5,
+     "intensidade": 0.25,
+     "de": "f2:eletricidade",
+     "ate": "f4"
+    },
+    {
+     "peca": "rotor",
+     "faz": "tremer",
+     "intensidade": 0.25,
+     "de": "f3:empurradas",
+     "ate": "f3:fim"
+    },
+    {
+     "peca": "pr0",
+     "faz": "sumir",
+     "de": "f4"
+    },
+    {
+     "peca": "pr1",
+     "faz": "sumir",
+     "de": "f4"
+    },
+    {
+     "peca": "pr2",
+     "faz": "sumir",
+     "de": "f4"
+    },
+    {
+     "peca": "pr3",
+     "faz": "sumir",
+     "de": "f4"
+    },
+    {
+     "peca": "pa0",
+     "faz": "aparecer",
+     "de": "f4:asa+0.0"
+    },
+    {
+     "peca": "pa1",
+     "faz": "aparecer",
+     "de": "f4:asa+0.1"
+    },
+    {
+     "peca": "pa2",
+     "faz": "aparecer",
+     "de": "f4:asa+0.2"
+    },
+    {
+     "peca": "janela0",
+     "faz": "aquecer",
+     "intensidade": 0.25,
+     "de": "f4:puxa+0.5",
+     "ate": "f4:puxa+1.3"
+    },
+    {
+     "peca": "janela1",
+     "faz": "aquecer",
+     "intensidade": 0.25,
+     "de": "f4:puxa+0.5",
+     "ate": "f4:puxa+1.3"
+    },
+    {
+     "peca": "janela2",
+     "faz": "aquecer",
+     "intensidade": 0.25,
+     "de": "f4:puxa+0.5",
+     "ate": "f4:puxa+1.3"
+    },
+    {
+     "peca": "fio",
+     "faz": "fluxo",
+     "tipo": "eletricidade",
+     "quantidade": 8,
+     "velocidade": 0.8,
+     "intensidade": 0.3,
+     "de": "f4:puxa+0.5",
+     "ate": "f6:quinze"
+    },
+    {
+     "peca": "cabeca",
+     "faz": "fluxo",
+     "tipo": "luz",
+     "quantidade": 12,
+     "velocidade": 2.2,
+     "intensidade": 0.3,
+     "de": "f5:ponta",
+     "ate": "f6",
+     "caminho": [
+      [
+       0.152,
+       0.035,
+       0.058
+      ],
+      [
+       0.13163586137523467,
+       0.11099999999999999,
+       0.058
+      ],
+      [
+       0.07600000000000001,
+       0.16663586137523467,
+       0.058
+      ],
+      [
+       9.307315673519884e-18,
+       0.187,
+       0.058
+      ],
+      [
+       -0.07599999999999997,
+       0.16663586137523467,
+       0.058
+      ],
+      [
+       -0.13163586137523467,
+       0.11099999999999999,
+       0.058
+      ],
+      [
+       -0.152,
+       0.035000000000000024,
+       0.058
+      ],
+      [
+       -0.13163586137523467,
+       -0.04100000000000001,
+       0.058
+      ],
+      [
+       -0.07600000000000007,
+       -0.09663586137523464,
+       0.058
+      ],
+      [
+       -2.792194702055965e-17,
+       -0.11699999999999999,
+       0.058
+      ],
+      [
+       0.07600000000000001,
+       -0.09663586137523467,
+       0.058
+      ],
+      [
+       0.13163586137523464,
+       -0.041000000000000064,
+       0.058
+      ],
+      [
+       0.152,
+       0.03499999999999997,
+       0.058
+      ]
+     ]
+    },
+    {
+     "peca": "janela0",
+     "faz": "esfriar",
+     "de": "f6:mil",
+     "ate": "f6:mil+0.4"
+    },
+    {
+     "peca": "janela1",
+     "faz": "esfriar",
+     "de": "f6:mil",
+     "ate": "f6:mil+0.4"
+    },
+    {
+     "peca": "janela2",
+     "faz": "esfriar",
+     "de": "f6:mil",
+     "ate": "f6:mil+0.4"
+    },
+    {
+     "peca": "janela0",
+     "faz": "aquecer",
+     "intensidade": 0.12,
+     "de": "f6:mil+0.45",
+     "ate": "f6:mil+1.0"
+    },
+    {
+     "peca": "janela1",
+     "faz": "aquecer",
+     "intensidade": 0.12,
+     "de": "f6:mil+0.45",
+     "ate": "f6:mil+1.0"
+    },
+    {
+     "peca": "janela2",
+     "faz": "aquecer",
+     "intensidade": 0.12,
+     "de": "f6:mil+0.45",
+     "ate": "f6:mil+1.0"
+    },
+    {
+     "peca": "gerador",
+     "faz": "pulsar",
+     "intensidade": 0.4,
+     "de": "f6:minuto",
+     "ate": "f7"
+    },
+    {
+     "peca": "eixo_direto",
+     "faz": "sumir",
+     "de": "f7:caixa"
+    },
+    {
+     "peca": "gerador",
+     "faz": "mover",
+     "desloc": [
+      0,
+      0.027,
+      0
+     ],
+     "de": "f7:caixa",
+     "ate": "f7:caixa+0.4"
+    },
+    {
+     "peca": "eng_grande",
+     "faz": "aparecer",
+     "de": "f7:engrenagens"
+    },
+    {
+     "peca": "eng_peq",
+     "faz": "aparecer",
+     "de": "f7:engrenagens+0.15"
+    },
+    {
+     "peca": "eixo_rapido",
+     "faz": "aparecer",
+     "de": "f7:engrenagens+0.3"
+    },
+    {
+     "peca": "eng_grande",
+     "faz": "pulsar",
+     "intensidade": 0.5,
+     "de": "f7:grande",
+     "ate": "f7:pequena"
+    },
+    {
+     "peca": "eng_peq",
+     "faz": "pulsar",
+     "intensidade": 0.6,
+     "de": "f7:pequena",
+     "ate": "f7:giro"
+    },
+    {
+     "peca": "janela0",
+     "faz": "aquecer",
+     "intensidade": 0.34,
+     "de": "f7:cem",
+     "ate": "f7:cem+0.8"
+    },
+    {
+     "peca": "janela1",
+     "faz": "aquecer",
+     "intensidade": 0.34,
+     "de": "f7:cem",
+     "ate": "f7:cem+0.8"
+    },
+    {
+     "peca": "janela2",
+     "faz": "aquecer",
+     "intensidade": 0.34,
+     "de": "f7:cem",
+     "ate": "f7:cem+0.8"
+    },
+    {
+     "peca": "fio",
+     "faz": "fluxo",
+     "tipo": "eletricidade",
+     "quantidade": 12,
+     "velocidade": 1.1,
+     "intensidade": 0.35,
+     "de": "f7:cem",
+     "ate": "f8:despedacar"
+    },
+    {
+     "peca": "cabeca",
+     "faz": "tremer",
+     "intensidade": 0.6,
+     "de": "f8:forte",
+     "ate": "f9:girar"
+    },
+    {
+     "peca": "janela0",
+     "faz": "pulsar",
+     "intensidade": 0.9,
+     "de": "f8:despedacar",
+     "ate": "f9:para"
+    },
+    {
+     "peca": "janela1",
+     "faz": "pulsar",
+     "intensidade": 0.9,
+     "de": "f8:despedacar",
+     "ate": "f9:para"
+    },
+    {
+     "peca": "janela2",
+     "faz": "pulsar",
+     "intensidade": 0.9,
+     "de": "f8:despedacar",
+     "ate": "f9:para"
+    },
+    {
+     "peca": "eng_peq",
+     "faz": "pulsar",
+     "intensidade": 0.9,
+     "de": "f8:forte",
+     "ate": "f9:girar"
+    },
+    {
+     "peca": "asa0",
+     "faz": "girar_para",
+     "eixo": "y",
+     "angulo": 70,
+     "de": "f9:girar",
+     "ate": "f9:girar+0.8"
+    },
+    {
+     "peca": "asa1",
+     "faz": "girar_para",
+     "eixo": "y",
+     "angulo": 70,
+     "de": "f9:girar",
+     "ate": "f9:girar+0.8"
+    },
+    {
+     "peca": "asa2",
+     "faz": "girar_para",
+     "eixo": "y",
+     "angulo": 70,
+     "de": "f9:girar",
+     "ate": "f9:girar+0.8"
+    },
+    {
+     "peca": "janela0",
+     "faz": "esfriar",
+     "de": "f9:para",
+     "ate": "f9:para+0.4"
+    },
+    {
+     "peca": "janela1",
+     "faz": "esfriar",
+     "de": "f9:para",
+     "ate": "f9:para+0.4"
+    },
+    {
+     "peca": "janela2",
+     "faz": "esfriar",
+     "de": "f9:para",
+     "ate": "f9:para+0.4"
+    },
+    {
+     "peca": "nacele",
+     "faz": "transparente",
+     "opacidade": 1,
+     "de": "f9:para",
+     "ate": "f10"
+    },
+    {
+     "peca": "asa0",
+     "faz": "girar_para",
+     "eixo": "y",
+     "angulo": -70,
+     "de": "f10",
+     "ate": "f10+0.6"
+    },
+    {
+     "peca": "asa1",
+     "faz": "girar_para",
+     "eixo": "y",
+     "angulo": -70,
+     "de": "f10",
+     "ate": "f10+0.6"
+    },
+    {
+     "peca": "asa2",
+     "faz": "girar_para",
+     "eixo": "y",
+     "angulo": -70,
+     "de": "f10",
+     "ate": "f10+0.6"
+    },
+    {
+     "peca": "rotor",
+     "faz": "tremer",
+     "intensidade": 0.2,
+     "de": "f10:lado",
+     "ate": "f10:fim"
+    },
+    {
+     "peca": "mastro",
+     "faz": "aparecer",
+     "de": "f11:sensor"
+    },
+    {
+     "peca": "sensor_piv",
+     "faz": "aparecer",
+     "de": "f11:sensor+0.1"
+    },
+    {
+     "peca": "sensor_piv",
+     "faz": "girar_para",
+     "eixo": "y",
+     "angulo": -90,
+     "de": "f11:sensor+0.5",
+     "ate": "f11:sensor+1.1"
+    },
+    {
+     "peca": "motor_giro",
+     "faz": "aparecer",
+     "de": "f11:motor"
+    },
+    {
+     "peca": "motor_giro",
+     "faz": "pulsar",
+     "intensidade": 0.8,
+     "de": "f11:motor",
+     "ate": "f11:frente"
+    },
+    {
+     "peca": "cabeca",
+     "faz": "girar_para",
+     "eixo": "y",
+     "angulo": -90,
+     "de": "f11:motor",
+     "ate": "f11:frente"
+    },
+    {
+     "peca": "sensor_piv",
+     "faz": "girar_para",
+     "eixo": "y",
+     "angulo": 90,
+     "de": "f11:motor",
+     "ate": "f11:frente"
+    },
+    {
+     "peca": "janela0",
+     "faz": "aquecer",
+     "intensidade": 0.3,
+     "de": "f11:frente+0.4",
+     "ate": "f11:frente+1.2"
+    },
+    {
+     "peca": "janela1",
+     "faz": "aquecer",
+     "intensidade": 0.3,
+     "de": "f11:frente+0.4",
+     "ate": "f11:frente+1.2"
+    },
+    {
+     "peca": "janela2",
+     "faz": "aquecer",
+     "intensidade": 0.3,
+     "de": "f11:frente+0.4",
+     "ate": "f11:frente+1.2"
+    },
+    {
+     "peca": "fio",
+     "faz": "fluxo",
+     "tipo": "eletricidade",
+     "quantidade": 8,
+     "velocidade": 0.8,
+     "intensidade": 0.3,
+     "de": "f11:frente+0.4",
+     "ate": "f12:fraco"
+    },
+    {
+     "peca": "arv0",
+     "faz": "aparecer",
+     "de": "f12:arvores+0.0"
+    },
+    {
+     "peca": "arv1",
+     "faz": "aparecer",
+     "de": "f12:arvores+0.12"
+    },
+    {
+     "peca": "janela0",
+     "faz": "esfriar",
+     "de": "f12:fraco",
+     "ate": "f12:fraco+0.4"
+    },
+    {
+     "peca": "janela1",
+     "faz": "esfriar",
+     "de": "f12:fraco",
+     "ate": "f12:fraco+0.4"
+    },
+    {
+     "peca": "janela2",
+     "faz": "esfriar",
+     "de": "f12:fraco",
+     "ate": "f12:fraco+0.4"
+    },
+    {
+     "peca": "janela0",
+     "faz": "aquecer",
+     "intensidade": 0.12,
+     "de": "f12:fraco+0.45",
+     "ate": "f12:fraco+1.0"
+    },
+    {
+     "peca": "janela1",
+     "faz": "aquecer",
+     "intensidade": 0.12,
+     "de": "f12:fraco+0.45",
+     "ate": "f12:fraco+1.0"
+    },
+    {
+     "peca": "janela2",
+     "faz": "aquecer",
+     "intensidade": 0.12,
+     "de": "f12:fraco+0.45",
+     "ate": "f12:fraco+1.0"
+    },
+    {
+     "peca": "janela0",
+     "faz": "pulsar",
+     "intensidade": 0.6,
+     "de": "f12:fraco",
+     "ate": "f13:torre"
+    },
+    {
+     "peca": "janela1",
+     "faz": "pulsar",
+     "intensidade": 0.6,
+     "de": "f12:fraco",
+     "ate": "f13:torre"
+    },
+    {
+     "peca": "janela2",
+     "faz": "pulsar",
+     "intensidade": 0.6,
+     "de": "f12:fraco",
+     "ate": "f13:torre"
+    },
+    {
+     "peca": "cabeca",
+     "faz": "mover",
+     "desloc": [
+      0,
+      0.34,
+      0
+     ],
+     "de": "f13:torre",
+     "ate": "f13:andares"
+    },
+    {
+     "peca": "janela0",
+     "faz": "aquecer",
+     "intensidade": 0.38,
+     "de": "f13:andares",
+     "ate": "f13:andares+0.8"
+    },
+    {
+     "peca": "janela1",
+     "faz": "aquecer",
+     "intensidade": 0.38,
+     "de": "f13:andares",
+     "ate": "f13:andares+0.8"
+    },
+    {
+     "peca": "janela2",
+     "faz": "aquecer",
+     "intensidade": 0.38,
+     "de": "f13:andares",
+     "ate": "f13:andares+0.8"
+    },
+    {
+     "peca": "fio",
+     "faz": "fluxo",
+     "tipo": "eletricidade",
+     "quantidade": 14,
+     "velocidade": 1.2,
+     "intensidade": 0.4,
+     "de": "f13:andares",
+     "ate": "f15:fim+4"
+    },
+    {
+     "peca": "asa0",
+     "faz": "pulsar",
+     "intensidade": 0.5,
+     "de": "f14",
+     "ate": "f14:cem+1.2"
+    },
+    {
+     "peca": "asa1",
+     "faz": "pulsar",
+     "intensidade": 0.5,
+     "de": "f14",
+     "ate": "f14:cem+1.2"
+    },
+    {
+     "peca": "asa2",
+     "faz": "pulsar",
+     "intensidade": 0.5,
+     "de": "f14",
+     "ate": "f14:cem+1.2"
+    },
+    {
+     "peca": "turbina",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 12,
+     "velocidade": 0.9,
+     "intensidade": 0.15,
+     "de": "inicio",
+     "ate": "f10:muda",
+     "caminho": [
+      [
+       0.42,
+       0.13,
+       -0.07
+      ],
+      [
+       0.12,
+       0.13,
+       -0.07
+      ],
+      [
+       -0.3,
+       0.13,
+       -0.07
+      ]
+     ]
+    },
+    {
+     "peca": "turbina",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 12,
+     "velocidade": 0.9,
+     "intensidade": 0.15,
+     "de": "inicio",
+     "ate": "f10:muda",
+     "caminho": [
+      [
+       0.42,
+       0.2,
+       0.04
+      ],
+      [
+       0.12,
+       0.2,
+       0.04
+      ],
+      [
+       -0.3,
+       0.2,
+       0.04
+      ]
+     ]
+    },
+    {
+     "peca": "turbina",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 12,
+     "velocidade": 0.9,
+     "intensidade": 0.15,
+     "de": "inicio",
+     "ate": "f10:muda",
+     "caminho": [
+      [
+       0.42,
+       0.26,
+       -0.02
+      ],
+      [
+       0.12,
+       0.26,
+       -0.02
+      ],
+      [
+       -0.3,
+       0.26,
+       -0.02
+      ]
+     ]
+    },
+    {
+     "peca": "turbina",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 12,
+     "velocidade": 0.9,
+     "intensidade": 0.15,
+     "de": "inicio",
+     "ate": "f10:muda",
+     "caminho": [
+      [
+       0.42,
+       0.16,
+       0.09
+      ],
+      [
+       0.12,
+       0.16,
+       0.09
+      ],
+      [
+       -0.3,
+       0.16,
+       0.09
+      ]
+     ]
+    },
+    {
+     "peca": "turbina",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 16,
+     "velocidade": 2.2,
+     "intensidade": 0.2,
+     "de": "f8:tempestade",
+     "ate": "f9:para",
+     "caminho": [
+      [
+       0.42,
+       0.13,
+       -0.07
+      ],
+      [
+       0.12,
+       0.13,
+       -0.07
+      ],
+      [
+       -0.3,
+       0.13,
+       -0.07
+      ]
+     ]
+    },
+    {
+     "peca": "turbina",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 16,
+     "velocidade": 2.2,
+     "intensidade": 0.2,
+     "de": "f8:tempestade",
+     "ate": "f9:para",
+     "caminho": [
+      [
+       0.42,
+       0.2,
+       0.04
+      ],
+      [
+       0.12,
+       0.2,
+       0.04
+      ],
+      [
+       -0.3,
+       0.2,
+       0.04
+      ]
+     ]
+    },
+    {
+     "peca": "turbina",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 16,
+     "velocidade": 2.2,
+     "intensidade": 0.2,
+     "de": "f8:tempestade",
+     "ate": "f9:para",
+     "caminho": [
+      [
+       0.42,
+       0.26,
+       -0.02
+      ],
+      [
+       0.12,
+       0.26,
+       -0.02
+      ],
+      [
+       -0.3,
+       0.26,
+       -0.02
+      ]
+     ]
+    },
+    {
+     "peca": "turbina",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 16,
+     "velocidade": 2.2,
+     "intensidade": 0.2,
+     "de": "f8:tempestade",
+     "ate": "f9:para",
+     "caminho": [
+      [
+       0.42,
+       0.16,
+       0.09
+      ],
+      [
+       0.12,
+       0.16,
+       0.09
+      ],
+      [
+       -0.3,
+       0.16,
+       0.09
+      ]
+     ]
+    },
+    {
+     "peca": "turbina",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 12,
+     "velocidade": 0.9,
+     "intensidade": 0.15,
+     "de": "f10:muda",
+     "ate": "f12:fraco",
+     "caminho": [
+      [
+       -0.07,
+       0.13,
+       0.45
+      ],
+      [
+       -0.07,
+       0.13,
+       0.12
+      ],
+      [
+       -0.07,
+       0.13,
+       -0.3
+      ]
+     ]
+    },
+    {
+     "peca": "turbina",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 12,
+     "velocidade": 0.9,
+     "intensidade": 0.15,
+     "de": "f10:muda",
+     "ate": "f12:fraco",
+     "caminho": [
+      [
+       0.04,
+       0.2,
+       0.45
+      ],
+      [
+       0.04,
+       0.2,
+       0.12
+      ],
+      [
+       0.04,
+       0.2,
+       -0.3
+      ]
+     ]
+    },
+    {
+     "peca": "turbina",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 12,
+     "velocidade": 0.9,
+     "intensidade": 0.15,
+     "de": "f10:muda",
+     "ate": "f12:fraco",
+     "caminho": [
+      [
+       -0.02,
+       0.26,
+       0.45
+      ],
+      [
+       -0.02,
+       0.26,
+       0.12
+      ],
+      [
+       -0.02,
+       0.26,
+       -0.3
+      ]
+     ]
+    },
+    {
+     "peca": "turbina",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 12,
+     "velocidade": 0.9,
+     "intensidade": 0.15,
+     "de": "f10:muda",
+     "ate": "f12:fraco",
+     "caminho": [
+      [
+       0.09,
+       0.16,
+       0.45
+      ],
+      [
+       0.09,
+       0.16,
+       0.12
+      ],
+      [
+       0.09,
+       0.16,
+       -0.3
+      ]
+     ]
+    },
+    {
+     "peca": "turbina",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 8,
+     "velocidade": 0.4,
+     "intensidade": 0.2,
+     "de": "f12:fraco",
+     "ate": "f13:torre",
+     "caminho": [
+      [
+       0.05,
+       0.05,
+       0.45
+      ],
+      [
+       0.12,
+       0.09,
+       0.27
+      ],
+      [
+       0.02,
+       0.05,
+       0.14
+      ],
+      [
+       0.1,
+       0.11,
+       0.0
+      ],
+      [
+       -0.02,
+       0.06,
+       -0.15
+      ],
+      [
+       0.03,
+       0.09,
+       -0.3
+      ]
+     ]
+    },
+    {
+     "peca": "turbina",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 8,
+     "velocidade": 0.4,
+     "intensidade": 0.2,
+     "de": "f12:fraco",
+     "ate": "f13:torre",
+     "caminho": [
+      [
+       -0.08,
+       0.08,
+       0.45
+      ],
+      [
+       -0.02,
+       0.04,
+       0.3
+      ],
+      [
+       -0.12,
+       0.1,
+       0.16
+      ],
+      [
+       -0.05,
+       0.05,
+       0.02
+      ],
+      [
+       -0.1,
+       0.09,
+       -0.3
+      ]
+     ]
+    },
+    {
+     "peca": "turbina",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 8,
+     "velocidade": 0.4,
+     "intensidade": 0.2,
+     "de": "f12:fraco",
+     "ate": "f13:torre",
+     "caminho": [
+      [
+       0.2,
+       0.06,
+       0.4
+      ],
+      [
+       0.14,
+       0.12,
+       0.22
+      ],
+      [
+       0.22,
+       0.05,
+       0.06
+      ],
+      [
+       0.15,
+       0.1,
+       -0.1
+      ],
+      [
+       0.2,
+       0.06,
+       -0.3
+      ]
+     ]
+    },
+    {
+     "peca": "turbina",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 12,
+     "velocidade": 1.3,
+     "intensidade": 0.16,
+     "de": "f13:vento",
+     "ate": "f15:fim+4",
+     "caminho": [
+      [
+       -0.08,
+       0.47,
+       0.5
+      ],
+      [
+       -0.08,
+       0.47,
+       0.12
+      ],
+      [
+       -0.08,
+       0.47,
+       -0.35
+      ]
+     ]
+    },
+    {
+     "peca": "turbina",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 12,
+     "velocidade": 1.3,
+     "intensidade": 0.16,
+     "de": "f13:vento",
+     "ate": "f15:fim+4",
+     "caminho": [
+      [
+       0.05,
+       0.55,
+       0.5
+      ],
+      [
+       0.05,
+       0.55,
+       0.12
+      ],
+      [
+       0.05,
+       0.55,
+       -0.35
+      ]
+     ]
+    },
+    {
+     "peca": "turbina",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 12,
+     "velocidade": 1.3,
+     "intensidade": 0.16,
+     "de": "f13:vento",
+     "ate": "f15:fim+4",
+     "caminho": [
+      [
+       -0.02,
+       0.63,
+       0.5
+      ],
+      [
+       -0.02,
+       0.63,
+       0.12
+      ],
+      [
+       -0.02,
+       0.63,
+       -0.35
+      ]
+     ]
+    },
+    {
+     "peca": "turbina",
+     "faz": "fluxo",
+     "tipo": "ar",
+     "quantidade": 12,
+     "velocidade": 1.3,
+     "intensidade": 0.16,
+     "de": "f13:vento",
+     "ate": "f15:fim+4",
+     "caminho": [
+      [
+       0.1,
+       0.5,
+       0.5
+      ],
+      [
+       0.1,
+       0.5,
+       0.12
+      ],
+      [
+       0.1,
+       0.5,
+       -0.35
+      ]
+     ]
+    }
+   ],
+   "acoes": [
+    {
+     "quem": "tito",
+     "olhar": "maquete",
+     "expressao": "desconfiado",
+     "de": "inicio"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "surpreso",
+     "de": "f1:da-0.3"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "gerador",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f2:gerador"
+    },
+    {
+     "quem": "tito",
+     "olhar": "maquete",
+     "expressao": "desconfiado",
+     "de": "f3"
+    },
+    {
+     "quem": "tito",
+     "faz": "bracos_cruzados",
+     "olhar": "camera",
+     "expressao": "desconfiado",
+     "de": "f3:empurradas",
+     "ate": "f4"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "asa0",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f4:asa"
+    },
+    {
+     "quem": "tito",
+     "olhar": "maquete",
+     "expressao": "surpreso",
+     "de": "f5"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "nervoso",
+     "de": "f6"
+    },
+    {
+     "quem": "tito",
+     "faz": "bracos_cruzados",
+     "olhar": "camera",
+     "expressao": "desconfiado",
+     "de": "f6:quinze",
+     "ate": "f7"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "eng_grande",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f7:engrenagens"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "medo",
+     "de": "f8"
+    },
+    {
+     "quem": "tito",
+     "faz": "maos_na_cabeca",
+     "olhar": "camera",
+     "expressao": "medo",
+     "de": "f8:despedacar",
+     "ate": "f9"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "asa0",
+     "olhar": "maquete",
+     "expressao": "determinado",
+     "de": "f9:girar"
+    },
+    {
+     "quem": "tito",
+     "olhar": "maquete",
+     "expressao": "desconfiado",
+     "de": "f10"
+    },
+    {
+     "quem": "tito",
+     "faz": "bracos_cruzados",
+     "olhar": "camera",
+     "expressao": "desconfiado",
+     "de": "f10:lado",
+     "ate": "f11"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "sensor",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f11:sensor"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "desconfiado",
+     "de": "f12"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "arv0",
+     "olhar": "maquete",
+     "expressao": "desconfiado",
+     "de": "f12:arvores"
+    },
+    {
+     "quem": "tito",
+     "olhar": "maquete",
+     "expressao": "surpreso",
+     "de": "f13:torre"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "nacele",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f13:andares"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "surpreso",
+     "de": "f14"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "feliz",
+     "de": "f15"
+    },
+    {
+     "quem": "tito",
+     "faz": "virar",
+     "para": [
+      -0.72,
+      2.0,
+      5.4
+     ],
+     "olhar": "camera",
+     "expressao": "feliz",
+     "de": "f15:construiu-0.3"
+    },
+    {
+     "quem": "tito",
+     "faz": "acenar",
+     "olhar": "camera",
+     "expressao": "feliz",
+     "de": "f15:construiu+0.4"
+    }
+   ],
+   "planos": [
+    {
+     "de": "inicio",
+     "tipo": "detalhe",
+     "camera": [
+      0.541,
+      1.272,
+      0.601
+     ],
+     "alvo": [
+      -0.04,
+      1.13,
+      0.04
+     ],
+     "movimento": "arco",
+     "intensidade": 0.3
+    },
+    {
+     "de": "f1:da-0.3",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "zoom_rapido",
+     "transicao": "chicote"
+    },
+    {
+     "de": "f2",
+     "tipo": "detalhe",
+     "camera": [
+      0.178,
+      1.381,
+      0.761
+     ],
+     "alvo": [
+      -0.06,
+      1.16,
+      0.03
+     ],
+     "movimento": "arco",
+     "intensidade": 0.25
+    },
+    {
+     "de": "f2:eletricidade",
+     "tipo": "detalhe",
+     "camera": [
+      -0.286,
+      1.298,
+      0.556
+     ],
+     "alvo": [
+      -0.12,
+      1.04,
+      0.1
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f3",
+     "tipo": "detalhe",
+     "camera": [
+      -0.154,
+      1.137,
+      0.539
+     ],
+     "alvo": [
+      -0.19,
+      1.05,
+      0.13
+     ],
+     "movimento": "tremer"
+    },
+    {
+     "de": "f3:empurradas",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "zoom_rapido",
+     "transicao": "chicote"
+    },
+    {
+     "de": "f4",
+     "tipo": "detalhe",
+     "camera": [
+      0.851,
+      1.313,
+      0.26
+     ],
+     "alvo": [
+      0.05,
+      1.195,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.25,
+     "transicao": "varrer"
+    },
+    {
+     "de": "f5",
+     "tipo": "detalhe",
+     "camera": [
+      0.946,
+      1.258,
+      0.063
+     ],
+     "alvo": [
+      0.05,
+      1.195,
+      0.0
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f6",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "zoom_rapido",
+     "transicao": "chicote"
+    },
+    {
+     "de": "f6:minuto",
+     "tipo": "detalhe",
+     "camera": [
+      0.041,
+      1.302,
+      0.38
+     ],
+     "alvo": [
+      -0.04,
+      1.205,
+      0.0
+     ],
+     "movimento": "aproximar",
+     "transicao": "zoom"
+    },
+    {
+     "de": "f7",
+     "tipo": "detalhe",
+     "camera": [
+      0.104,
+      1.377,
+      0.31
+     ],
+     "alvo": [
+      -0.04,
+      1.21,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.25,
+     "transicao": "varrer"
+    },
+    {
+     "de": "f7:cem",
+     "tipo": "detalhe",
+     "camera": [
+      0.284,
+      1.354,
+      0.801
+     ],
+     "alvo": [
+      -0.1,
+      1.12,
+      0.08
+     ],
+     "movimento": "subir",
+     "intensidade": 0.2
+    },
+    {
+     "de": "f8",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "dolly_zoom",
+     "transicao": "chicote"
+    },
+    {
+     "de": "f8:forte",
+     "tipo": "detalhe",
+     "camera": [
+      0.599,
+      1.336,
+      0.503
+     ],
+     "alvo": [
+      0.0,
+      1.17,
+      0.0
+     ],
+     "movimento": "tremer"
+    },
+    {
+     "de": "f9",
+     "tipo": "detalhe",
+     "camera": [
+      0.68,
+      1.317,
+      0.28
+     ],
+     "alvo": [
+      0.05,
+      1.195,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": -0.25,
+     "transicao": "varrer"
+    },
+    {
+     "de": "f10",
+     "tipo": "detalhe",
+     "camera": [
+      0.328,
+      1.655,
+      0.813
+     ],
+     "alvo": [
+      0.02,
+      1.18,
+      0.05
+     ],
+     "movimento": "arco",
+     "intensidade": 0.3
+    },
+    {
+     "de": "f10:lado",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "zoom_rapido",
+     "transicao": "chicote"
+    },
+    {
+     "de": "f11",
+     "tipo": "detalhe",
+     "camera": [
+      0.285,
+      1.574,
+      0.633
+     ],
+     "alvo": [
+      -0.08,
+      1.248,
+      0.0
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f11:motor",
+     "tipo": "detalhe",
+     "camera": [
+      0.444,
+      1.397,
+      0.588
+     ],
+     "alvo": [
+      0.0,
+      1.19,
+      0.02
+     ],
+     "movimento": "arco",
+     "intensidade": 0.3
+    },
+    {
+     "de": "f12",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "zoom_rapido",
+     "transicao": "chicote"
+    },
+    {
+     "de": "f12:chega",
+     "tipo": "detalhe",
+     "camera": [
+      0.375,
+      1.24,
+      1.16
+     ],
+     "alvo": [
+      0.08,
+      1.08,
+      0.06
+     ],
+     "movimento": "tremer"
+    },
+    {
+     "de": "f13",
+     "tipo": "detalhe",
+     "camera": [
+      0.632,
+      1.414,
+      1.239
+     ],
+     "alvo": [
+      0.0,
+      1.32,
+      0.05
+     ],
+     "movimento": "subir",
+     "intensidade": 0.3,
+     "transicao": "varrer"
+    },
+    {
+     "de": "f14",
+     "tipo": "detalhe",
+     "camera": [
+      -0.626,
+      1.612,
+      1.333
+     ],
+     "alvo": [
+      0.0,
+      1.36,
+      0.05
+     ],
+     "movimento": "arco",
+     "intensidade": 0.3,
+     "transicao": "desfoque"
+    },
+    {
+     "de": "f15",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "travelling",
+     "intensidade": 0.25,
+     "transicao": "chicote"
+    },
+    {
+     "de": "f15:construiu",
+     "tipo": "aberto",
+     "camera": [
+      -0.72,
+      1.75,
+      5.4
+     ],
+     "alvo": [
+      -0.72,
+      1.35,
+      0.2
+     ],
+     "movimento": "arco",
+     "intensidade": 0.25
+    }
+   ],
+   "sons": [
+    {
+     "de": "inicio",
+     "som": "sopro",
+     "volume": 0.7
+    },
+    {
+     "de": "f2:gerador",
+     "som": "pop",
+     "volume": 0.5
+    },
+    {
+     "de": "f2:eletricidade",
+     "som": "zap",
+     "volume": 0.5
+    },
+    {
+     "de": "f3:piscam",
+     "som": "chiado",
+     "volume": 0.5
+    },
+    {
+     "de": "f3:empurradas",
+     "som": "tensao_sobe",
+     "volume": 0.5
+    },
+    {
+     "de": "f4:asa",
+     "som": "pop",
+     "volume": 0.7
+    },
+    {
+     "de": "f4:puxa",
+     "som": "whoosh",
+     "volume": 0.6
+    },
+    {
+     "de": "f4:lado",
+     "som": "ding",
+     "volume": 0.6
+    },
+    {
+     "de": "f5:vento",
+     "som": "whoosh",
+     "volume": 0.5
+    },
+    {
+     "de": "f6:quinze",
+     "som": "tensao_sobe",
+     "volume": 0.4
+    },
+    {
+     "de": "f6:mil",
+     "som": "impacto",
+     "volume": 0.6
+    },
+    {
+     "de": "f7:caixa",
+     "som": "pop",
+     "volume": 0.6
+    },
+    {
+     "de": "f7:engrenagens",
+     "som": "engrenagem",
+     "volume": 0.7
+    },
+    {
+     "de": "f7:cem",
+     "som": "ding",
+     "volume": 0.8
+    },
+    {
+     "de": "f8:tempestade",
+     "som": "trovao",
+     "volume": 1.0
+    },
+    {
+     "de": "f8:forte",
+     "som": "turbulencia",
+     "volume": 0.7
+    },
+    {
+     "de": "f8:despedacar",
+     "som": "alarme",
+     "volume": 0.6
+    },
+    {
+     "de": "f8:despedacar",
+     "som": "impacto",
+     "volume": 0.8
+    },
+    {
+     "de": "f9:girar",
+     "som": "engrenagem",
+     "volume": 0.6
+    },
+    {
+     "de": "f9:para",
+     "som": "ding",
+     "volume": 0.7
+    },
+    {
+     "de": "f10:muda",
+     "som": "sopro",
+     "volume": 0.6
+    },
+    {
+     "de": "f10:lado",
+     "som": "impacto",
+     "volume": 0.5
+    },
+    {
+     "de": "f11:sensor",
+     "som": "pop",
+     "volume": 0.6
+    },
+    {
+     "de": "f11:motor",
+     "som": "engrenagem",
+     "volume": 0.6
+    },
+    {
+     "de": "f11:frente",
+     "som": "ding",
+     "volume": 0.7
+    },
+    {
+     "de": "f12:fraco",
+     "som": "tensao_sobe",
+     "volume": 0.4
+    },
+    {
+     "de": "f12:arvores",
+     "som": "folhas",
+     "volume": 0.6
+    },
+    {
+     "de": "f13:torre",
+     "som": "engrenagem",
+     "volume": 0.7
+    },
+    {
+     "de": "f13:andares",
+     "som": "ding",
+     "volume": 0.7
+    },
+    {
+     "de": "f13:forte",
+     "som": "sopro",
+     "volume": 0.6
+    },
+    {
+     "de": "f14:cem",
+     "som": "clique",
+     "volume": 0.5
+    },
+    {
+     "de": "f15:parabens",
+     "som": "ding",
+     "volume": 0.9
+    }
+   ],
+   "efeitos": [
+    {
+     "de": "f3:piscam",
+     "efeito": "zoom_soco"
+    },
+    {
+     "de": "f4:asa",
+     "ate": "f4:puxa",
+     "efeito": "circular",
+     "alvo": "asa0"
+    },
+    {
+     "de": "f6:mil",
+     "efeito": "zoom_soco"
+    },
+    {
+     "de": "f7:engrenagens",
+     "ate": "f7:giro",
+     "efeito": "circular",
+     "alvo": "eng_grande"
+    },
+    {
+     "de": "f8:tempestade",
+     "ate": "f8:tempestade+0.5",
+     "efeito": "relampago"
+    },
+    {
+     "de": "f8:tempestade",
+     "ate": "f9:para",
+     "efeito": "chuva",
+     "intensidade": 0.5
+    },
+    {
+     "de": "f8:forte",
+     "ate": "f8:fim",
+     "efeito": "tremor",
+     "intensidade": 0.4
+    },
+    {
+     "de": "f8:despedacar",
+     "ate": "f9",
+     "efeito": "letreiro",
+     "texto": "PERIGO!",
+     "cor": "#FF3B30",
+     "altura": 0.2
+    },
+    {
+     "de": "f8:despedacar",
+     "ate": "f9",
+     "efeito": "linhas",
+     "cor": "#FFE14A",
+     "intensidade": 0.6
+    },
+    {
+     "de": "f9:para",
+     "ate": "f10",
+     "efeito": "circular",
+     "alvo": "asa0"
+    },
+    {
+     "de": "f10:lado",
+     "efeito": "zoom_soco"
+    },
+    {
+     "de": "f11:sensor",
+     "ate": "f11:motor",
+     "efeito": "circular",
+     "alvo": "sensor"
+    },
+    {
+     "de": "f12:fraco",
+     "efeito": "zoom_soco"
+    },
+    {
+     "de": "f15:parabens",
+     "ate": "f15:fim+0.6",
+     "efeito": "linhas",
+     "intensidade": 0.6
+    }
+   ],
+   "rotulos": [
+    {
+     "alvo": "casa0",
+     "texto": "Cidade",
+     "de": "inicio+0.3",
+     "ate": "f1:da-0.3"
+    },
+    {
+     "alvo": "gerador",
+     "texto": "Gerador",
+     "de": "f2:gerador",
+     "ate": "f2:eletricidade"
+    },
+    {
+     "alvo": "asa0",
+     "texto": "Asa",
+     "de": "f4:asa",
+     "ate": "f5"
+    },
+    {
+     "alvo": "eng_grande",
+     "texto": "Engrenagens",
+     "de": "f7:engrenagens",
+     "ate": "f7:cem"
+    },
+    {
+     "alvo": "asa0",
+     "texto": "De lado",
+     "de": "f9:lado",
+     "ate": "f10"
+    },
+    {
+     "alvo": "sensor",
+     "texto": "Sensor",
+     "de": "f11:sensor",
+     "ate": "f11:motor"
+    },
+    {
+     "alvo": "motor_giro",
+     "texto": "Motor",
+     "de": "f11:motor",
+     "ate": "f12"
+    },
+    {
+     "alvo": "arv0",
+     "texto": "Árvores",
+     "de": "f12:arvores",
+     "ate": "f13"
+    },
+    {
+     "alvo": "torre",
+     "texto": "Torre",
+     "de": "f13:andares",
+     "ate": "f14"
+    }
+   ]
+  }
+ ]
+}
