@@ -783,7 +783,8 @@
     "vira para o lado do vento"
    ],
    "gancho": "Uma pá de turbina pode ser mais comprida que a asa inteira de um avião gigante.",
-   "status": "roteiro"
+   "status": "produzido",
+   "dia": "2026-12-07"
   },
   {
    "n": 46,
@@ -799,7 +800,7 @@
     "cloro"
    ],
    "gancho": "A água da torneira já foi água barrenta de rio, e passou por areia antes de chegar.",
-   "status": "pendente"
+   "status": "roteiro"
   },
   {
    "n": 47,
