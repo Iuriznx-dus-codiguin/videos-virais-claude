@@ -1,0 +1,158 @@
+{
+ "serie": "ilha-do-milhao",
+ "titulo": "ILHA DO MILHÃO",
+ "genero": "sobrevivência / reality na ilha deserta (8 batidas clássicas)",
+ "partes": 7,
+ "rotulo_parte": "DIA",
+ "sinopse": "O Thiago (22, entregador) entra num reality de sobrevivência numa ilha deserta: 4 participantes, 7 dias, 1 milhão de reais. Na primeira madrugada, o barco da produção vai embora de luz apagada. Sete partes, uma por dia de ilha, até o resgate do dia 7.",
+ "narrador": "thiago",
+ "personagens": {
+  "thiago": {
+   "nome": "Thiago",
+   "papel": "narrador e protagonista (22 anos, entregador de aplicativo): entrou no reality para salvar a casa da mãe, que vai a leilão; fala com 'você' no gancho e conta o resto em primeira pessoa, no presente",
+   "personalidade": "pé no chão, observador, faz piada quando está com medo; não confia em quem quer aparecer",
+   "voz": {
+    "descricao": "rapaz brasileiro de 22 anos, voz firme e animada de quem conta um causo pros amigos",
+    "instruct": "male, young adult, moderate pitch",
+    "amostra": "Se te largarem numa ilha deserta valendo um milhão, presta atenção no primeiro dia. Eu vou te contar por quê.",
+    "realce": true
+   },
+   "visual": {
+    "altura": 0.96,
+    "corpo": "#E8572A",
+    "cabeca": "#B07A55",
+    "olhos": "redondos",
+    "sobrancelhas": "grossas",
+    "acessorios": [
+     {
+      "tipo": "cabelo_curto",
+      "cor": "#1A120C"
+     },
+     {
+      "tipo": "mochila",
+      "cor": "#F2C12E"
+     }
+    ]
+   },
+   "cor_legenda": "#FFD60A"
+  },
+  "lurdes": {
+   "nome": "Dona Lurdes",
+   "papel": "participante (61 anos, merendeira aposentada, criou cinco filhos): sabe pescar, cozinhar e manter o fogo; é quem organiza o grupo",
+   "personalidade": "mandona e carinhosa, engraçada sem querer, não tem medo de nada que não seja trovão",
+   "voz": {
+    "descricao": "senhora brasileira de 61 anos, voz firme e calorosa de avó que manda na cozinha",
+    "instruct": "female, elderly, moderate pitch"
+   },
+   "visual": {
+    "altura": 0.86,
+    "corpo": "#8E4FBF",
+    "cabeca": "#7A4E33",
+    "olhos": "ovais",
+    "sobrancelhas": "finas",
+    "cilios": true,
+    "bochechas": "#C9756B",
+    "acessorios": [
+     {
+      "tipo": "cabelo_curto",
+      "cor": "#E6E6E6"
+     },
+     {
+      "tipo": "oculos",
+      "cor": "#C0392B"
+     }
+    ]
+   },
+   "cor_legenda": "#E9A8FF"
+  },
+  "kaua": {
+   "nome": "Kauã",
+   "papel": "participante (20 anos, influencer de academia): quer o milhão a qualquer custo e vive falando para a câmera",
+   "personalidade": "exibido, impulsivo, competitivo; por baixo, tem medo de perder",
+   "voz": {
+    "descricao": "rapaz brasileiro de 20 anos, voz grave e cheia de si, de quem grava vídeo pra internet",
+    "instruct": "male, young adult, low pitch"
+   },
+   "visual": {
+    "altura": 1.02,
+    "corpo": "#8FD13A",
+    "cabeca": "#D9A882",
+    "olhos": "ovais",
+    "sobrancelhas": "grossas",
+    "acessorios": [
+     {
+      "tipo": "bone",
+      "cor": "#111111"
+     }
+    ]
+   },
+   "cor_legenda": "#B6F26B"
+  },
+  "marcela": {
+   "nome": "Marcela",
+   "papel": "participante que diz ser professora de biologia (33 anos); na verdade é produtora do programa, infiltrada para cuidar do grupo e passar tudo para o Fábio por um rádio escondido (revelado na parte 5)",
+   "personalidade": "calma, prática, sabe demais; fala pouco e desvia de perguntas sobre ela",
+   "voz": {
+    "descricao": "mulher brasileira de 33 anos, voz calma, baixa e segura",
+    "instruct": "female, young adult, moderate pitch"
+   },
+   "visual": {
+    "altura": 0.95,
+    "corpo": "#1F6F78",
+    "cabeca": "#E2B48E",
+    "olhos": "ovais",
+    "sobrancelhas": "finas",
+    "cilios": true,
+    "acessorios": [
+     {
+      "tipo": "rabo_de_cavalo",
+      "cor": "#B5462B"
+     },
+     {
+      "tipo": "colete",
+      "cor": "#C2A878"
+     }
+    ]
+   },
+   "cor_legenda": "#7CF0C8"
+  },
+  "fabio": {
+   "nome": "Fábio",
+   "papel": "apresentador e dono do reality (50 anos): inventou o sumiço da produção como surpresa para a audiência e ficou sozinho na base da ilhota olhando as câmeras; fala pelo rádio do acampamento",
+   "personalidade": "sorridente na TV, controlador fora dela; aprende a pedir ajuda",
+   "voz": {
+    "descricao": "homem brasileiro de 50 anos, voz grave e redonda de apresentador de TV",
+    "instruct": "male, middle-aged, low pitch"
+   },
+   "etiqueta": "RÁDIO · PRODUÇÃO",
+   "visual": {
+    "altura": 1.0,
+    "corpo": "#1C2541",
+    "cabeca": "#E9C9A8",
+    "olhos": "sonolentos",
+    "sobrancelhas": "grossas",
+    "acessorios": [
+     {
+      "tipo": "cabelo_curto",
+      "cor": "#9A9A9A"
+     },
+     {
+      "tipo": "bigode",
+      "cor": "#9A9A9A"
+     }
+    ]
+   },
+   "cor_legenda": "#7CC4FF"
+  }
+ },
+ "fatos": [
+  "Reality 'Ilha do Milhão': 4 participantes (Thiago, Dona Lurdes, Kauã e Marcela), 7 dias numa ilha deserta, 1 milhão de reais para quem o público escolher no dia 7. Quem desiste aperta o botão vermelho do rádio do acampamento.",
+  "O programa deu só um facão, uma panela, uma lona e UM isqueiro (com pouco gás). A ilha não tem rio: água só de coco e de chuva.",
+  "A base da produção fica no farol velho da ilhota em frente (do outro lado de um canal que dá para atravessar a pé só na maré baixa, por 40 minutos).",
+  "Dia 1, 14h: o barco da produção deixa os participantes na praia e fica ancorado no mar, de luz acesa. Às 3h da madrugada ele liga o motor e vai embora de luz apagada."
+ ],
+ "ganchos_abertos": [
+  "Por que o barco da produção foi embora de madrugada, de luz apagada?",
+  "Como a Marcela sabe tanto da ilha, se diz que nunca veio aqui?"
+ ]
+}
