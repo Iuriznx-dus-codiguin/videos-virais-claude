@@ -231,7 +231,7 @@
             19.5
           ],
           "giro": 15,
-          "luzes": true,
+          "luzes": false,
           "caixas": false
         }
       ],
@@ -240,14 +240,14 @@
           "de": "inicio",
           "tipo": "drone",
           "alvo": [
-            -1.0,
-            1.2,
-            12.5
+            -1.5,
+            0.0,
+            14.0
           ],
           "camera": [
-            1.2,
-            7.5,
-            -0.8
+            1.5,
+            11.0,
+            -4.0
           ],
           "movimento": "descer",
           "intensidade": 0.3
@@ -273,8 +273,8 @@
             3.0
           ],
           "camera": [
-            1.0,
-            4.2,
+            3.0,
+            4.6,
             25.0
           ],
           "movimento": "arco",
@@ -340,7 +340,7 @@
           "olhando": [
             1.4,
             2.6,
-            6.5
+            7.9
           ],
           "expressao": "determinado"
         }
@@ -360,19 +360,19 @@
             19.5
           ],
           "giro": 15,
-          "luzes": true,
+          "luzes": false,
           "caixas": false
         }
       ],
       "planos": [
         {
           "de": "f4",
-          "tipo": "close",
+          "tipo": "medio",
           "alvo": "thiago",
           "camera": [
             1.4,
-            2.55,
-            6.5
+            2.6,
+            7.9
           ],
           "movimento": "aproximar",
           "intensidade": 0.2,
@@ -464,7 +464,7 @@
             19.5
           ],
           "giro": 15,
-          "luzes": true,
+          "luzes": false,
           "caixas": false
         },
         {
@@ -632,19 +632,19 @@
             19.5
           ],
           "giro": 15,
-          "luzes": true,
+          "luzes": false,
           "caixas": false
         }
       ],
       "planos": [
         {
           "de": "f7",
-          "tipo": "close",
+          "tipo": "medio",
           "alvo": "kaua",
           "camera": [
-            0.13,
-            2.75,
-            8.96
+            -0.15,
+            2.8,
+            4.63
           ],
           "movimento": "aproximar",
           "intensidade": 0.2,
@@ -652,12 +652,12 @@
         },
         {
           "de": "f8",
-          "tipo": "medio",
+          "tipo": "close",
           "alvo": "kaua",
           "camera": [
-            -0.15,
-            2.8,
-            4.63
+            0.13,
+            2.75,
+            8.96
           ],
           "movimento": "zoom_rapido",
           "intensidade": 0.2
@@ -771,7 +771,7 @@
             19.5
           ],
           "giro": 15,
-          "luzes": true,
+          "luzes": false,
           "caixas": false
         }
       ],
@@ -794,12 +794,12 @@
         },
         {
           "de": "f11",
-          "tipo": "close",
+          "tipo": "medio",
           "alvo": "lurdes",
           "camera": [
-            -0.03,
-            2.35,
-            5.16
+            0.67,
+            2.45,
+            4.07
           ],
           "movimento": "aproximar",
           "intensidade": 0.2
@@ -824,11 +824,6 @@
         }
       ],
       "manchetes": [
-        {
-          "de": "f10",
-          "ate": "f11",
-          "texto": "CORRIDA *CONTRA O ESCURO*"
-        },
         {
           "de": "f11",
           "texto": "AS ORDENS DA *DONA LURDES*",
@@ -944,7 +939,7 @@
             19.5
           ],
           "giro": 15,
-          "luzes": true,
+          "luzes": false,
           "caixas": false
         },
         {
@@ -1010,12 +1005,12 @@
         },
         {
           "de": "f13",
-          "tipo": "close",
+          "tipo": "medio",
           "alvo": "thiago",
           "camera": [
-            4.91,
-            1.9,
-            2.06
+            4.72,
+            1.5,
+            2.63
           ],
           "movimento": "aproximar",
           "intensidade": 0.2
@@ -1055,12 +1050,12 @@
         },
         {
           "de": "f15",
-          "tipo": "close",
+          "tipo": "medio",
           "alvo": "marcela",
           "camera": [
-            3.33,
-            2.3,
-            2.71
+            3.62,
+            2.4,
+            3.87
           ],
           "movimento": "aproximar",
           "intensidade": 0.2
@@ -1146,8 +1141,8 @@
       "personagens": {
         "thiago": {
           "em": [
-            6.7,
-            -0.5
+            6.3,
+            -0.9
           ],
           "olhando": [
             7.9,
@@ -1185,7 +1180,7 @@
         {
           "quem": "lurdes",
           "faz": "arrumar",
-          "de": "f17"
+          "de": "inicio"
         }
       ],
       "objetos": [
@@ -1196,7 +1191,7 @@
             19.5
           ],
           "giro": 15,
-          "luzes": true,
+          "luzes": false,
           "caixas": false
         },
         {
@@ -1216,8 +1211,8 @@
           "garrafas": 5,
           "pacotes": 0,
           "inicial": 0,
-          "enche": "f17:choveu",
-          "cheio": "f17:fim+1.2"
+          "enche": "f17+0.2",
+          "cheio": "f17:fim"
         },
         {
           "tipo": "fogueira",
@@ -1233,14 +1228,14 @@
           "de": "f17",
           "tipo": "medio",
           "alvo": [
-            7.5,
-            1.3,
-            0.2
+            8.0,
+            1.0,
+            0.3
           ],
           "camera": [
-            6.6,
-            2.4,
-            6.4
+            7.2,
+            2.2,
+            5.6
           ],
           "movimento": "aproximar",
           "intensidade": 0.25,
@@ -1252,7 +1247,7 @@
           "de": "f17",
           "ate": "f18",
           "efeito": "chuva",
-          "intensidade": 0.8
+          "intensidade": 1.0
         }
       ],
       "manchetes": [
