@@ -11,7 +11,7 @@ VOO VAZIO · Parte 7/7 (final): O pouso
 
 Quem salvou o voo: você ou a Vera?
 
-Último episódio! Comenta o que você achou do final. Amanhã começa uma história nova.
+Último episódio! Comenta o que você achou do final. Quinta (10/12), às 18h, começa uma história nova: ILHA DO MILHÃO.
 
 #voovazio #aviao #misterio #suspense #animacao #shorts
 
