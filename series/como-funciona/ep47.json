@@ -99,7 +99,6 @@
     ],
     "cor": "#FF1744",
     "sem_contorno": true,
-    "brilho": 0.3,
     "pos": [
      0.06,
      0.1455,
@@ -171,7 +170,7 @@
      0.075,
      0.003
     ],
-    "cor": "#5A1A1A",
+    "cor": "#4A2A2A",
     "sem_contorno": true,
     "pos": [
      0.06,
@@ -522,7 +521,6 @@
     ],
     "cor": "#FF1744",
     "sem_contorno": true,
-    "brilho": 0.3,
     "oculta": true,
     "pos": [
      0.06,
@@ -597,7 +595,7 @@
      0.075,
      0.003
     ],
-    "cor": "#5A1A1A",
+    "cor": "#4A2A2A",
     "sem_contorno": true,
     "pos": [
      0.06,
@@ -1778,7 +1776,7 @@
    "curiosidades"
   ],
   "comentario": "Eu achava que o preço estava escondido nas listrinhas. Você também achava?",
-  "capa": "f11:contrario+0.4"
+  "capa": "f15:preco+0.2"
  },
  "cenas": [
   {
@@ -2631,22 +2629,22 @@
     {
      "peca": "faixa_d0",
      "faz": "aparecer",
-     "de": "f10:numero+0.00"
+     "de": "f10:desenho+0.00"
     },
     {
      "peca": "faixa_d1",
      "faz": "aparecer",
-     "de": "f10:numero+0.20"
+     "de": "f10:desenho+0.20"
     },
     {
      "peca": "faixa_d2",
      "faz": "aparecer",
-     "de": "f10:numero+0.40"
+     "de": "f10:desenho+0.40"
     },
     {
      "peca": "faixa_d3",
      "faz": "aparecer",
-     "de": "f10:numero+0.60"
+     "de": "f10:desenho+0.60"
     },
     {
      "peca": "placa",
@@ -2903,22 +2901,6 @@
      "movimento": "aproximar"
     },
     {
-     "de": "f10:numero-0.3",
-     "tipo": "detalhe",
-     "camera": [
-      0.18,
-      1.261,
-      1.28
-     ],
-     "alvo": [
-      0.0,
-      1.125,
-      0.0
-     ],
-     "movimento": "arco",
-     "intensidade": 0.3
-    },
-    {
      "de": "f11",
      "tipo": "medio",
      "alvo": "tito",
@@ -3118,18 +3100,6 @@
      "alvo": "sensor"
     },
     {
-     "de": "f10:finas",
-     "ate": "f10:grossas",
-     "efeito": "circular",
-     "alvo": "b8"
-    },
-    {
-     "de": "f10:grossas",
-     "ate": "f10:numero",
-     "efeito": "circular",
-     "alvo": "b2"
-    },
-    {
      "de": "f11:contrario",
      "efeito": "zoom_soco"
     },
@@ -3176,28 +3146,16 @@
      "ate": "f9:fim"
     },
     {
-     "alvo": "b8",
-     "texto": "Fina",
-     "de": "f10:finas",
-     "ate": "f10:numero"
-    },
-    {
-     "alvo": "b2",
-     "texto": "Grossa",
-     "de": "f10:grossas",
-     "ate": "f10:numero"
-    },
-    {
      "alvo": "faixa_d0",
      "texto": "7",
-     "de": "f10:numero",
-     "ate": "f10:fim+0.3"
+     "de": "f10:listras",
+     "ate": "f10:fim+0.2"
     },
     {
-     "alvo": "faixa_d1",
-     "texto": "8",
-     "de": "f10:numero+0.2",
-     "ate": "f10:fim+0.3"
+     "alvo": "faixa_d3",
+     "texto": "3",
+     "de": "f10:finas",
+     "ate": "f10:fim+0.2"
     },
     {
      "alvo": "metade_e",

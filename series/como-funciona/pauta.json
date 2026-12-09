@@ -800,7 +800,8 @@
     "cloro"
    ],
    "gancho": "A água da torneira já foi água barrenta de rio, e passou por areia antes de chegar.",
-   "status": "roteiro"
+   "status": "produzido",
+   "dia": "2026-12-09"
   },
   {
    "n": 47,
@@ -817,7 +818,7 @@
    ],
    "gancho": "A ideia veio de um código Morse desenhado na areia da praia.",
    "estilo": "dúvida comum",
-   "status": "pendente"
+   "status": "roteiro"
   },
   {
    "n": 48,
