@@ -1,0 +1,3497 @@
+{
+ "serie": "como-funciona",
+ "parte": 47,
+ "titulo": "Como o caixa lê o código de barras?",
+ "musica": "curiosidade",
+ "personagens": {
+  "woodland_inv": {
+   "nome": "Joseph Woodland",
+   "papel": "engenheiro americano; em 1948, com Bernard Silver, aceitou o desafio de um supermercado; na praia de Miami desenhou o código Morse na areia e puxou os pontos e traços em listras; patente de 1952; não fala",
+   "visual": {
+    "altura": 1,
+    "corpo": "#6D4C41",
+    "cabeca": "#F5D6C0",
+    "olhos": "redondos",
+    "sobrancelhas": "grossas",
+    "acessorios": [
+     {
+      "tipo": "cabelo_curto",
+      "cor": "#3E2723"
+     },
+     {
+      "tipo": "colete",
+      "cor": "#8D6E63"
+     }
+    ]
+   }
+  }
+ },
+ "modelos": {
+  "caixa_pacote": [
+   {
+    "id": "balcao",
+    "forma": "caixa",
+    "tam": [
+     0.56,
+     0.14,
+     0.24
+    ],
+    "cor": "#ECEFF1",
+    "pos": [
+     0,
+     0.07,
+     0
+    ]
+   },
+   {
+    "id": "balcao_faixa",
+    "forma": "caixa",
+    "tam": [
+     0.562,
+     0.028,
+     0.242
+    ],
+    "cor": "#1E88E5",
+    "sem_contorno": true,
+    "pos": [
+     0,
+     0.1,
+     0
+    ]
+   },
+   {
+    "id": "esteira",
+    "forma": "caixa",
+    "tam": [
+     0.24,
+     0.008,
+     0.18
+    ],
+    "cor": "#263238",
+    "pos": [
+     -0.15,
+     0.144,
+     0
+    ]
+   },
+   {
+    "id": "vidro",
+    "forma": "caixa",
+    "tam": [
+     0.12,
+     0.004,
+     0.12
+    ],
+    "cor": "#455A64",
+    "pos": [
+     0.06,
+     0.142,
+     0
+    ]
+   },
+   {
+    "id": "laser_a",
+    "forma": "caixa",
+    "tam": [
+     0.1,
+     0.003,
+     0.005
+    ],
+    "cor": "#FF1744",
+    "sem_contorno": true,
+    "brilho": 0.3,
+    "pos": [
+     0.06,
+     0.1455,
+     0
+    ]
+   },
+   {
+    "id": "laser_b",
+    "forma": "caixa",
+    "tam": [
+     0.1,
+     0.003,
+     0.005
+    ],
+    "cor": "#FF1744",
+    "sem_contorno": true,
+    "giro": [
+     0,
+     60,
+     0
+    ],
+    "pos": [
+     0.06,
+     0.1455,
+     0
+    ]
+   },
+   {
+    "id": "laser_c",
+    "forma": "caixa",
+    "tam": [
+     0.1,
+     0.003,
+     0.005
+    ],
+    "cor": "#FF1744",
+    "sem_contorno": true,
+    "giro": [
+     0,
+     -60,
+     0
+    ],
+    "pos": [
+     0.06,
+     0.1455,
+     0
+    ]
+   },
+   {
+    "id": "torre",
+    "forma": "caixa",
+    "tam": [
+     0.13,
+     0.11,
+     0.03
+    ],
+    "cor": "#37474F",
+    "pos": [
+     0.06,
+     0.195,
+     -0.1
+    ]
+   },
+   {
+    "id": "torre_vidro",
+    "forma": "caixa",
+    "tam": [
+     0.1,
+     0.075,
+     0.003
+    ],
+    "cor": "#5A1A1A",
+    "sem_contorno": true,
+    "pos": [
+     0.06,
+     0.195,
+     -0.0835
+    ]
+   },
+   {
+    "id": "poste",
+    "forma": "cilindro",
+    "tam": [
+     0.008,
+     0.2
+    ],
+    "cor": "#90A4AE",
+    "pos": [
+     0.23,
+     0.24,
+     -0.085
+    ]
+   },
+   {
+    "id": "tela",
+    "forma": "caixa",
+    "tam": [
+     0.13,
+     0.085,
+     0.016
+    ],
+    "cor": "#263238",
+    "pos": [
+     0.23,
+     0.375,
+     -0.075
+    ]
+   },
+   {
+    "id": "tela_luz",
+    "forma": "caixa",
+    "tam": [
+     0.112,
+     0.068,
+     0.003
+    ],
+    "cor": "#4FC3F7",
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     0.0,
+     0.0,
+     0.0095
+    ],
+    "pai": "tela"
+   },
+   {
+    "id": "pacote",
+    "forma": "caixa",
+    "tam": [
+     0.09,
+     0.12,
+     0.05
+    ],
+    "cor": "#FB8C00",
+    "pos": [
+     0.0,
+     0.208,
+     0.02
+    ]
+   },
+   {
+    "id": "logo",
+    "forma": "cilindro",
+    "tam": [
+     0.022,
+     0.004
+    ],
+    "cor": "#FFEB3B",
+    "giro": [
+     90,
+     0,
+     0
+    ],
+    "pos": [
+     0.0,
+     0.03,
+     0.027
+    ],
+    "pai": "pacote"
+   },
+   {
+    "id": "etiqueta",
+    "forma": "caixa",
+    "tam": [
+     0.07,
+     0.034,
+     0.002
+    ],
+    "cor": "#FFFFFF",
+    "sem_contorno": true,
+    "pos": [
+     0.0,
+     -0.03,
+     0.026
+    ],
+    "pai": "pacote"
+   },
+   {
+    "id": "barra0",
+    "forma": "caixa",
+    "tam": [
+     0.0030210526315789473,
+     0.024480000000000002,
+     0.0015
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     -0.0272,
+     -0.03,
+     0.0275
+    ],
+    "pai": "pacote"
+   },
+   {
+    "id": "barra1",
+    "forma": "caixa",
+    "tam": [
+     0.006042105263157895,
+     0.024480000000000002,
+     0.0015
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     -0.0206,
+     -0.03,
+     0.0275
+    ],
+    "pai": "pacote"
+   },
+   {
+    "id": "barra2",
+    "forma": "caixa",
+    "tam": [
+     0.0030210526315789473,
+     0.024480000000000002,
+     0.0015
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     -0.0141,
+     -0.03,
+     0.0275
+    ],
+    "pai": "pacote"
+   },
+   {
+    "id": "barra3",
+    "forma": "caixa",
+    "tam": [
+     0.004028070175438597,
+     0.024480000000000002,
+     0.0015
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     -0.0086,
+     -0.03,
+     0.0275
+    ],
+    "pai": "pacote"
+   },
+   {
+    "id": "barra4",
+    "forma": "caixa",
+    "tam": [
+     0.008056140350877193,
+     0.024480000000000002,
+     0.0015
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     -0.0005,
+     -0.03,
+     0.0275
+    ],
+    "pai": "pacote"
+   },
+   {
+    "id": "barra5",
+    "forma": "caixa",
+    "tam": [
+     0.0030210526315789473,
+     0.024480000000000002,
+     0.0015
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     0.007,
+     -0.03,
+     0.0275
+    ],
+    "pai": "pacote"
+   },
+   {
+    "id": "barra6",
+    "forma": "caixa",
+    "tam": [
+     0.005035087719298246,
+     0.024480000000000002,
+     0.0015
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     0.0131,
+     -0.03,
+     0.0275
+    ],
+    "pai": "pacote"
+   },
+   {
+    "id": "barra7",
+    "forma": "caixa",
+    "tam": [
+     0.0030210526315789473,
+     0.024480000000000002,
+     0.0015
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     0.0191,
+     -0.03,
+     0.0275
+    ],
+    "pai": "pacote"
+   },
+   {
+    "id": "barra8",
+    "forma": "caixa",
+    "tam": [
+     0.006042105263157895,
+     0.024480000000000002,
+     0.0015
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     0.0257,
+     -0.03,
+     0.0275
+    ],
+    "pai": "pacote"
+   },
+   {
+    "id": "risco_laser",
+    "forma": "caixa",
+    "tam": [
+     0.07700000000000001,
+     0.0025,
+     0.0015
+    ],
+    "cor": "#FF1744",
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     0.0,
+     -0.03,
+     0.029
+    ],
+    "pai": "pacote"
+   }
+  ],
+  "caixa_chiclete": [
+   {
+    "id": "balcao",
+    "forma": "caixa",
+    "tam": [
+     0.56,
+     0.14,
+     0.24
+    ],
+    "cor": "#ECEFF1",
+    "pos": [
+     0,
+     0.07,
+     0
+    ]
+   },
+   {
+    "id": "balcao_faixa",
+    "forma": "caixa",
+    "tam": [
+     0.562,
+     0.028,
+     0.242
+    ],
+    "cor": "#1E88E5",
+    "sem_contorno": true,
+    "pos": [
+     0,
+     0.1,
+     0
+    ]
+   },
+   {
+    "id": "esteira",
+    "forma": "caixa",
+    "tam": [
+     0.24,
+     0.008,
+     0.18
+    ],
+    "cor": "#263238",
+    "pos": [
+     -0.15,
+     0.144,
+     0
+    ]
+   },
+   {
+    "id": "vidro",
+    "forma": "caixa",
+    "tam": [
+     0.12,
+     0.004,
+     0.12
+    ],
+    "cor": "#455A64",
+    "pos": [
+     0.06,
+     0.142,
+     0
+    ]
+   },
+   {
+    "id": "laser_a",
+    "forma": "caixa",
+    "tam": [
+     0.1,
+     0.003,
+     0.005
+    ],
+    "cor": "#FF1744",
+    "sem_contorno": true,
+    "brilho": 0.3,
+    "oculta": true,
+    "pos": [
+     0.06,
+     0.1455,
+     0
+    ]
+   },
+   {
+    "id": "laser_b",
+    "forma": "caixa",
+    "tam": [
+     0.1,
+     0.003,
+     0.005
+    ],
+    "cor": "#FF1744",
+    "sem_contorno": true,
+    "giro": [
+     0,
+     60,
+     0
+    ],
+    "oculta": true,
+    "pos": [
+     0.06,
+     0.1455,
+     0
+    ]
+   },
+   {
+    "id": "laser_c",
+    "forma": "caixa",
+    "tam": [
+     0.1,
+     0.003,
+     0.005
+    ],
+    "cor": "#FF1744",
+    "sem_contorno": true,
+    "giro": [
+     0,
+     -60,
+     0
+    ],
+    "oculta": true,
+    "pos": [
+     0.06,
+     0.1455,
+     0
+    ]
+   },
+   {
+    "id": "torre",
+    "forma": "caixa",
+    "tam": [
+     0.13,
+     0.11,
+     0.03
+    ],
+    "cor": "#37474F",
+    "pos": [
+     0.06,
+     0.195,
+     -0.1
+    ]
+   },
+   {
+    "id": "torre_vidro",
+    "forma": "caixa",
+    "tam": [
+     0.1,
+     0.075,
+     0.003
+    ],
+    "cor": "#5A1A1A",
+    "sem_contorno": true,
+    "pos": [
+     0.06,
+     0.195,
+     -0.0835
+    ]
+   },
+   {
+    "id": "poste",
+    "forma": "cilindro",
+    "tam": [
+     0.008,
+     0.2
+    ],
+    "cor": "#90A4AE",
+    "pos": [
+     0.23,
+     0.24,
+     -0.085
+    ]
+   },
+   {
+    "id": "tela",
+    "forma": "caixa",
+    "tam": [
+     0.13,
+     0.085,
+     0.016
+    ],
+    "cor": "#263238",
+    "pos": [
+     0.23,
+     0.375,
+     -0.075
+    ]
+   },
+   {
+    "id": "tela_luz",
+    "forma": "caixa",
+    "tam": [
+     0.112,
+     0.068,
+     0.003
+    ],
+    "cor": "#4FC3F7",
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     0.0,
+     0.0,
+     0.0095
+    ],
+    "pai": "tela"
+   },
+   {
+    "id": "pacote",
+    "forma": "caixa",
+    "tam": [
+     0.085,
+     0.026,
+     0.036
+    ],
+    "cor": "#FDD835",
+    "pos": [
+     -0.08,
+     0.161,
+     0.02
+    ]
+   },
+   {
+    "id": "etiqueta",
+    "forma": "caixa",
+    "tam": [
+     0.05,
+     0.018,
+     0.002
+    ],
+    "cor": "#FFFFFF",
+    "sem_contorno": true,
+    "pos": [
+     0.0,
+     0.0,
+     0.019
+    ],
+    "pai": "pacote"
+   },
+   {
+    "id": "barra0",
+    "forma": "caixa",
+    "tam": [
+     0.002157894736842105,
+     0.01296,
+     0.0015
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     -0.0194,
+     0.0,
+     0.0205
+    ],
+    "pai": "pacote"
+   },
+   {
+    "id": "barra1",
+    "forma": "caixa",
+    "tam": [
+     0.00431578947368421,
+     0.01296,
+     0.0015
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     -0.0147,
+     0.0,
+     0.0205
+    ],
+    "pai": "pacote"
+   },
+   {
+    "id": "barra2",
+    "forma": "caixa",
+    "tam": [
+     0.002157894736842105,
+     0.01296,
+     0.0015
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     -0.0101,
+     0.0,
+     0.0205
+    ],
+    "pai": "pacote"
+   },
+   {
+    "id": "barra3",
+    "forma": "caixa",
+    "tam": [
+     0.0028771929824561405,
+     0.01296,
+     0.0015
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     -0.0061,
+     0.0,
+     0.0205
+    ],
+    "pai": "pacote"
+   },
+   {
+    "id": "barra4",
+    "forma": "caixa",
+    "tam": [
+     0.005754385964912281,
+     0.01296,
+     0.0015
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     -0.0004,
+     0.0,
+     0.0205
+    ],
+    "pai": "pacote"
+   },
+   {
+    "id": "barra5",
+    "forma": "caixa",
+    "tam": [
+     0.002157894736842105,
+     0.01296,
+     0.0015
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     0.005,
+     0.0,
+     0.0205
+    ],
+    "pai": "pacote"
+   },
+   {
+    "id": "barra6",
+    "forma": "caixa",
+    "tam": [
+     0.0035964912280701754,
+     0.01296,
+     0.0015
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     0.0094,
+     0.0,
+     0.0205
+    ],
+    "pai": "pacote"
+   },
+   {
+    "id": "barra7",
+    "forma": "caixa",
+    "tam": [
+     0.002157894736842105,
+     0.01296,
+     0.0015
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     0.0137,
+     0.0,
+     0.0205
+    ],
+    "pai": "pacote"
+   },
+   {
+    "id": "barra8",
+    "forma": "caixa",
+    "tam": [
+     0.00431578947368421,
+     0.01296,
+     0.0015
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     0.0183,
+     0.0,
+     0.0205
+    ],
+    "pai": "pacote"
+   },
+   {
+    "id": "risco_laser",
+    "forma": "caixa",
+    "tam": [
+     0.05500000000000001,
+     0.0025,
+     0.0015
+    ],
+    "cor": "#FF1744",
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     0.0,
+     0.0,
+     0.022
+    ],
+    "pai": "pacote"
+   }
+  ],
+  "areia_1948": [
+   {
+    "id": "moldura",
+    "forma": "caixa",
+    "tam": [
+     0.24,
+     0.02,
+     0.15
+    ],
+    "cor": "#5D4037",
+    "pos": [
+     0,
+     0.01,
+     0
+    ]
+   },
+   {
+    "id": "areia",
+    "forma": "caixa",
+    "tam": [
+     0.22,
+     0.006,
+     0.13
+    ],
+    "cor": "#EED9A4",
+    "pos": [
+     0,
+     0.022,
+     0
+    ]
+   },
+   {
+    "id": "ponto0",
+    "forma": "cilindro",
+    "tam": [
+     0.009,
+     0.0016
+    ],
+    "cor": "#4E342E",
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     -0.078,
+     0.0258,
+     -0.038
+    ]
+   },
+   {
+    "id": "listra0",
+    "forma": "caixa",
+    "tam": [
+     0.007,
+     0.0018,
+     0.085
+    ],
+    "cor": "#4E342E",
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     -0.078,
+     0.0262,
+     0.004
+    ]
+   },
+   {
+    "id": "traco1",
+    "forma": "caixa",
+    "tam": [
+     0.036,
+     0.0016,
+     0.013
+    ],
+    "cor": "#4E342E",
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     -0.039,
+     0.0258,
+     -0.038
+    ]
+   },
+   {
+    "id": "listra1",
+    "forma": "caixa",
+    "tam": [
+     0.024,
+     0.0018,
+     0.085
+    ],
+    "cor": "#4E342E",
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     -0.039,
+     0.0262,
+     0.004
+    ]
+   },
+   {
+    "id": "ponto2",
+    "forma": "cilindro",
+    "tam": [
+     0.009,
+     0.0016
+    ],
+    "cor": "#4E342E",
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     0.0,
+     0.0258,
+     -0.038
+    ]
+   },
+   {
+    "id": "listra2",
+    "forma": "caixa",
+    "tam": [
+     0.007,
+     0.0018,
+     0.085
+    ],
+    "cor": "#4E342E",
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     0.0,
+     0.0262,
+     0.004
+    ]
+   },
+   {
+    "id": "ponto3",
+    "forma": "cilindro",
+    "tam": [
+     0.009,
+     0.0016
+    ],
+    "cor": "#4E342E",
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     0.03,
+     0.0258,
+     -0.038
+    ]
+   },
+   {
+    "id": "listra3",
+    "forma": "caixa",
+    "tam": [
+     0.007,
+     0.0018,
+     0.085
+    ],
+    "cor": "#4E342E",
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     0.03,
+     0.0262,
+     0.004
+    ]
+   },
+   {
+    "id": "traco4",
+    "forma": "caixa",
+    "tam": [
+     0.036,
+     0.0016,
+     0.013
+    ],
+    "cor": "#4E342E",
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     0.069,
+     0.0258,
+     -0.038
+    ]
+   },
+   {
+    "id": "listra4",
+    "forma": "caixa",
+    "tam": [
+     0.024,
+     0.0018,
+     0.085
+    ],
+    "cor": "#4E342E",
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     0.069,
+     0.0262,
+     0.004
+    ]
+   },
+   {
+    "id": "maquina",
+    "forma": "caixa",
+    "tam": [
+     0.09,
+     0.15,
+     0.08
+    ],
+    "cor": "#37474F",
+    "oculta": true,
+    "pos": [
+     0.185,
+     0.075,
+     -0.02
+    ]
+   },
+   {
+    "id": "maquina_porta",
+    "forma": "caixa",
+    "tam": [
+     0.06,
+     0.05,
+     0.004
+    ],
+    "cor": "#212121",
+    "oculta": true,
+    "pos": [
+     0.185,
+     0.06,
+     0.022
+    ]
+   },
+   {
+    "id": "lampada",
+    "forma": "esfera",
+    "tam": [
+     0.02
+    ],
+    "cor": "#FFF59D",
+    "brilho": 1.2,
+    "oculta": true,
+    "pos": [
+     0.185,
+     0.17,
+     -0.02
+    ]
+   }
+  ],
+  "listras": [
+   {
+    "id": "base",
+    "forma": "caixa",
+    "tam": [
+     0.38,
+     0.02,
+     0.1
+    ],
+    "cor": "#455A64",
+    "pos": [
+     0,
+     0.01,
+     0
+    ]
+   },
+   {
+    "id": "pe",
+    "forma": "caixa",
+    "tam": [
+     0.04,
+     0.03,
+     0.02
+    ],
+    "cor": "#546E7A",
+    "pos": [
+     0,
+     0.03,
+     -0.01
+    ]
+   },
+   {
+    "id": "placa",
+    "forma": "caixa",
+    "tam": [
+     0.34,
+     0.2,
+     0.012
+    ],
+    "cor": "#FAFAFA",
+    "pos": [
+     0.0,
+     0.135,
+     0.0
+    ]
+   },
+   {
+    "id": "b0",
+    "forma": "caixa",
+    "tam": [
+     0.006,
+     0.15,
+     0.003
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     -0.114,
+     0.005,
+     0.0075
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "b1",
+    "forma": "caixa",
+    "tam": [
+     0.006,
+     0.15,
+     0.003
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     -0.102,
+     0.005,
+     0.0075
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "b2",
+    "forma": "caixa",
+    "tam": [
+     0.018000000000000002,
+     0.13,
+     0.003
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     -0.084,
+     0.015,
+     0.0075
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "b3",
+    "forma": "caixa",
+    "tam": [
+     0.012,
+     0.13,
+     0.003
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     -0.063,
+     0.015,
+     0.0075
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "b4",
+    "forma": "caixa",
+    "tam": [
+     0.012,
+     0.13,
+     0.003
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     -0.045,
+     0.015,
+     0.0075
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "b5",
+    "forma": "caixa",
+    "tam": [
+     0.018000000000000002,
+     0.13,
+     0.003
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     -0.024,
+     0.015,
+     0.0075
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "b6",
+    "forma": "caixa",
+    "tam": [
+     0.006,
+     0.15,
+     0.003
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     -0.006,
+     0.005,
+     0.0075
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "b7",
+    "forma": "caixa",
+    "tam": [
+     0.006,
+     0.15,
+     0.003
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     0.006,
+     0.005,
+     0.0075
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "b8",
+    "forma": "caixa",
+    "tam": [
+     0.006,
+     0.13,
+     0.003
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     0.018,
+     0.015,
+     0.0075
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "b9",
+    "forma": "caixa",
+    "tam": [
+     0.018000000000000002,
+     0.13,
+     0.003
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     0.042,
+     0.015,
+     0.0075
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "b10",
+    "forma": "caixa",
+    "tam": [
+     0.006,
+     0.13,
+     0.003
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     0.06,
+     0.015,
+     0.0075
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "b11",
+    "forma": "caixa",
+    "tam": [
+     0.006,
+     0.13,
+     0.003
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     0.09,
+     0.015,
+     0.0075
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "b12",
+    "forma": "caixa",
+    "tam": [
+     0.006,
+     0.15,
+     0.003
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     0.102,
+     0.005,
+     0.0075
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "b13",
+    "forma": "caixa",
+    "tam": [
+     0.006,
+     0.15,
+     0.003
+    ],
+    "cor": "#111111",
+    "sem_contorno": true,
+    "pos": [
+     0.114,
+     0.005,
+     0.0075
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "faixa_d0",
+    "forma": "caixa",
+    "tam": [
+     0.03899999999999999,
+     0.011,
+     0.003
+    ],
+    "cor": "#29B6F6",
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     -0.078,
+     -0.062,
+     0.0075
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "faixa_d1",
+    "forma": "caixa",
+    "tam": [
+     0.03900000000000001,
+     0.011,
+     0.003
+    ],
+    "cor": "#29B6F6",
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     -0.036,
+     -0.062,
+     0.0075
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "faixa_d2",
+    "forma": "caixa",
+    "tam": [
+     0.03900000000000001,
+     0.011,
+     0.003
+    ],
+    "cor": "#29B6F6",
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     0.036,
+     -0.062,
+     0.0075
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "faixa_d3",
+    "forma": "caixa",
+    "tam": [
+     0.03899999999999998,
+     0.011,
+     0.003
+    ],
+    "cor": "#29B6F6",
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     0.078,
+     -0.062,
+     0.0075
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "metade_e",
+    "forma": "caixa",
+    "tam": [
+     0.084,
+     0.012,
+     0.003
+    ],
+    "cor": "#1565C0",
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     -0.057,
+     -0.082,
+     0.0075
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "metade_d",
+    "forma": "caixa",
+    "tam": [
+     0.08399999999999999,
+     0.012,
+     0.003
+    ],
+    "cor": "#FF6D00",
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     0.057,
+     -0.082,
+     0.0075
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "verif",
+    "forma": "caixa",
+    "tam": [
+     0.045999999999999985,
+     0.14,
+     0.002
+    ],
+    "cor": "#00E676",
+    "sem_contorno": true,
+    "opacidade": 0.4,
+    "oculta": true,
+    "pos": [
+     0.078,
+     0.012,
+     0.011
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "mancha",
+    "forma": "cilindro",
+    "tam": [
+     0.02,
+     0.003
+    ],
+    "cor": "#795548",
+    "giro": [
+     90,
+     0,
+     0
+    ],
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     -0.074,
+     0.03,
+     0.0105
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "mancha2",
+    "forma": "cilindro",
+    "tam": [
+     0.012,
+     0.003
+    ],
+    "cor": "#6D4C41",
+    "giro": [
+     90,
+     0,
+     0
+    ],
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     -0.09,
+     -0.005,
+     0.0105
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "reflexo",
+    "forma": "caixa",
+    "tam": [
+     0.022,
+     0.13,
+     0.002
+    ],
+    "cor": "#FFF176",
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     0.075,
+     0.015,
+     0.0085
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "seta_volta",
+    "forma": "seta",
+    "tam": [
+     0.06,
+     0.006
+    ],
+    "cor": "#FFD600",
+    "giro": [
+     0,
+     0,
+     -135
+    ],
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     0.115,
+     0.095,
+     0.0275
+    ]
+   },
+   {
+    "id": "laser",
+    "forma": "caixa",
+    "tam": [
+     0.004,
+     0.175,
+     0.003
+    ],
+    "cor": "#FF1744",
+    "brilho": 0.3,
+    "sem_contorno": true,
+    "oculta": true,
+    "pos": [
+     -0.131,
+     0.005,
+     0.0115
+    ],
+    "pai": "placa"
+   },
+   {
+    "id": "sensor",
+    "forma": "caixa",
+    "tam": [
+     0.05,
+     0.034,
+     0.04
+    ],
+    "cor": "#FFC107",
+    "oculta": true,
+    "pos": [
+     0.158,
+     0.037,
+     0.03
+    ]
+   },
+   {
+    "id": "olho",
+    "forma": "esfera",
+    "tam": [
+     0.011
+    ],
+    "cor": "#263238",
+    "oculta": true,
+    "pos": [
+     0.0,
+     0.003,
+     0.022
+    ],
+    "pai": "sensor"
+   },
+   {
+    "id": "erro",
+    "forma": "esfera",
+    "tam": [
+     0.009
+    ],
+    "cor": "#FF1744",
+    "brilho": 0.6,
+    "oculta": true,
+    "pos": [
+     0.142,
+     0.062,
+     0.03
+    ]
+   }
+  ]
+ },
+ "falas": [
+  {
+   "id": "f1",
+   "quem": "tito",
+   "texto": "Bip! Bastou passar o pacote. Como o caixa sabe o que é só com essas LISTRINHAS?",
+   "tom": "surpreso"
+  },
+  {
+   "id": "f2",
+   "quem": "tito",
+   "texto": "A resposta começou com um desenho de dedo na AREIA da praia.",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f3",
+   "quem": "tito",
+   "texto": "Em 1948, um supermercado pediu uma máquina que lesse os produtos SOZINHA.",
+   "off": true
+  },
+  {
+   "id": "f4",
+   "quem": "tito",
+   "texto": "Na praia, Joseph Woodland desenhou na areia os pontos e traços do código MORSE.",
+   "off": true
+  },
+  {
+   "id": "f5",
+   "quem": "tito",
+   "texto": "E puxou cada um para baixo: ponto virou listra FINA, e traço, listra GROSSA.",
+   "off": true,
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f6",
+   "quem": "tito",
+   "texto": "MAS a máquina de ler era ENORME, com uma lâmpada fortíssima. Não cabia num caixa.",
+   "off": true,
+   "tom": "tenso"
+  },
+  {
+   "id": "f7",
+   "quem": "tito",
+   "texto": "Só deu certo com o LASER: em 1974, um CHICLETE estreou o código de hoje.",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f8",
+   "quem": "tito",
+   "texto": "Funciona assim: o leitor joga uma luz VERMELHA, que corre pelas listras."
+  },
+  {
+   "id": "f9",
+   "quem": "tito",
+   "texto": "O branco devolve a luz, e o preto engole. Um SENSOR vê o pisca-pisca."
+  },
+  {
+   "id": "f10",
+   "quem": "tito",
+   "texto": "Cada desenho de listras finas e grossas é um NÚMERO.",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f11",
+   "quem": "tito",
+   "texto": "MAS e se o pacote passar de cabeça para BAIXO? O leitor ia ler tudo AO CONTRÁRIO!",
+   "tom": "tenso"
+  },
+  {
+   "id": "f12",
+   "quem": "tito",
+   "texto": "Por isso, cada metade desenha os números de um jeito DIFERENTE, e o leitor descobre por onde começou.",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f13",
+   "quem": "tito",
+   "texto": "MAS uma listra suja ou amassada pode virar OUTRO número. E você pagaria outra coisa!",
+   "tom": "tenso"
+  },
+  {
+   "id": "f14",
+   "quem": "tito",
+   "texto": "Por isso, o último número é uma CONTA dos outros. Se a conta não bate, o caixa nem apita.",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f15",
+   "quem": "tito",
+   "texto": "E o mais curioso: as listras NÃO têm o preço. Elas só dizem qual é o produto.",
+   "tom": "surpreso",
+   "pausa_depois": 0.2
+  },
+  {
+   "id": "f16",
+   "quem": "tito",
+   "texto": "O preço mora no computador da loja. Por isso, com as MESMAS listrinhas, cada mercado cobra o seu.",
+   "tom": "feliz"
+  }
+ ],
+ "chamada": {
+  "pergunta": "E agora, topa construir uma montanha-russa?",
+  "texto": "Comenta",
+  "destaque": "MONTANHA"
+ },
+ "postagem": {
+  "titulo": "Como funciona o código de barras? Ele não tem o preço",
+  "descricao": "Como funciona o código de barras por dentro: a luz vermelha que corre pelas listras, o sensor que vê o claro e o escuro, as duas metades que dizem a direção e o último número que confere a conta. E Joseph Woodland, que tirou a ideia do código Morse desenhado na areia da praia.",
+  "hashtags": [
+   "comofunciona",
+   "codigodebarras",
+   "tecnologia",
+   "supermercado",
+   "curiosidades"
+  ],
+  "comentario": "Eu achava que o preço estava escondido nas listrinhas. Você também achava?",
+  "capa": "f11:contrario+0.4"
+ },
+ "cenas": [
+  {
+   "id": "gancho",
+   "cenario": "estudio",
+   "ambiente": "estudio",
+   "filtro": "vivo",
+   "personagens": {
+    "tito": {
+     "em": "apresentador",
+     "olhando": "maquete",
+     "expressao": "desconfiado"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "maquete",
+     "modelo": "caixa_pacote",
+     "em": "pedestal"
+    }
+   ],
+   "animacoes": [
+    {
+     "peca": "pacote",
+     "faz": "mover",
+     "desloc": [
+      0.06,
+      0,
+      0
+     ],
+     "de": "inicio",
+     "ate": "f1:bip"
+    },
+    {
+     "peca": "risco_laser",
+     "faz": "aparecer",
+     "de": "f1:bip-0.10"
+    },
+    {
+     "peca": "risco_laser",
+     "faz": "sumir",
+     "de": "f1:bip+0.50"
+    },
+    {
+     "peca": "tela_luz",
+     "faz": "aparecer",
+     "de": "f1:bip"
+    },
+    {
+     "peca": "pacote",
+     "faz": "mover",
+     "desloc": [
+      0.14,
+      0,
+      0
+     ],
+     "de": "f1:pacote",
+     "ate": "f1:como"
+    },
+    {
+     "peca": "laser_a",
+     "faz": "pulsar",
+     "de": "inicio",
+     "ate": "f2:fim"
+    }
+   ],
+   "acoes": [
+    {
+     "quem": "tito",
+     "olhar": "maquete",
+     "expressao": "desconfiado",
+     "de": "inicio"
+    },
+    {
+     "quem": "tito",
+     "faz": "susto",
+     "olhar": "maquete",
+     "expressao": "surpreso",
+     "de": "f1:bip"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "desconfiado",
+     "de": "f1:como-0.3"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "etiqueta",
+     "olhar": "camera",
+     "expressao": "desconfiado",
+     "de": "f1:listrinhas"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "feliz",
+     "de": "f2"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": [
+      0,
+      3,
+      0
+     ],
+     "olhar": "camera",
+     "expressao": "surpreso",
+     "de": "f2:desenho"
+    }
+   ],
+   "planos": [
+    {
+     "de": "inicio",
+     "tipo": "detalhe",
+     "camera": [
+      0.305,
+      1.35,
+      0.57
+     ],
+     "alvo": [
+      0.06,
+      1.2,
+      0.02
+     ],
+     "movimento": "arco",
+     "intensidade": 0.35
+    },
+    {
+     "de": "f1:como-0.3",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "zoom_rapido",
+     "transicao": "chicote"
+    },
+    {
+     "de": "f1:listrinhas-0.2",
+     "tipo": "detalhe",
+     "camera": [
+      0.255,
+      1.205,
+      0.359
+     ],
+     "alvo": [
+      0.2,
+      1.172,
+      0.046
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f2",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "travelling",
+     "intensidade": 0.3,
+     "transicao": "chicote"
+    }
+   ],
+   "sons": [
+    {
+     "de": "f1:bip",
+     "som": "bip",
+     "volume": 0.8
+    },
+    {
+     "de": "f1:listrinhas",
+     "som": "tensao_sobe",
+     "volume": 0.4
+    },
+    {
+     "de": "f2:areia",
+     "som": "whoosh",
+     "volume": 0.5
+    }
+   ],
+   "efeitos": [
+    {
+     "de": "f1:bip",
+     "efeito": "zoom_soco"
+    }
+   ],
+   "rotulos": [
+    {
+     "alvo": "etiqueta",
+     "texto": "Código",
+     "de": "f1:listrinhas",
+     "ate": "f1:fim"
+    }
+   ]
+  },
+  {
+   "id": "eua_1948",
+   "cenario": "oficina",
+   "ambiente": "oficina",
+   "filtro": "sepia",
+   "de": "f3",
+   "personagens": {
+    "woodland_inv": {
+     "em": [
+      -1.0,
+      -0.3
+     ],
+     "olhando": [
+      1.2,
+      2.2,
+      3.0
+     ],
+     "expressao": "serio"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "maquete",
+     "modelo": "areia_1948",
+     "em": [
+      0,
+      -1.05
+     ],
+     "alt": 0.92,
+     "escala": 1.5
+    }
+   ],
+   "cartoes": [
+    {
+     "de": "f3:supermercado",
+     "ate": "f3:fim",
+     "grande": "1948",
+     "pequeno": "Joseph Woodland e Bernard Silver · EUA"
+    }
+   ],
+   "animacoes": [
+    {
+     "peca": "ponto0",
+     "faz": "aparecer",
+     "de": "f4:pontos+0.00"
+    },
+    {
+     "peca": "traco1",
+     "faz": "aparecer",
+     "de": "f4:pontos+0.25"
+    },
+    {
+     "peca": "ponto2",
+     "faz": "aparecer",
+     "de": "f4:pontos+0.50"
+    },
+    {
+     "peca": "ponto3",
+     "faz": "aparecer",
+     "de": "f4:pontos+0.75"
+    },
+    {
+     "peca": "traco4",
+     "faz": "aparecer",
+     "de": "f4:pontos+1.00"
+    },
+    {
+     "peca": "listra0",
+     "faz": "crescer",
+     "de": "f5:puxou+0.00",
+     "ate": "f5:puxou+0.35"
+    },
+    {
+     "peca": "listra1",
+     "faz": "crescer",
+     "de": "f5:puxou+0.30",
+     "ate": "f5:puxou+0.65"
+    },
+    {
+     "peca": "listra2",
+     "faz": "crescer",
+     "de": "f5:puxou+0.60",
+     "ate": "f5:puxou+0.95"
+    },
+    {
+     "peca": "listra3",
+     "faz": "crescer",
+     "de": "f5:puxou+0.90",
+     "ate": "f5:puxou+1.25"
+    },
+    {
+     "peca": "listra4",
+     "faz": "crescer",
+     "de": "f5:puxou+1.20",
+     "ate": "f5:puxou+1.55"
+    },
+    {
+     "peca": "maquina",
+     "faz": "crescer",
+     "de": "f6:enorme-0.3",
+     "ate": "f6:enorme+0.3"
+    },
+    {
+     "peca": "maquina_porta",
+     "faz": "aparecer",
+     "de": "f6:enorme+0.3"
+    },
+    {
+     "peca": "lampada",
+     "faz": "aparecer",
+     "de": "f6:lampada"
+    },
+    {
+     "peca": "maquina",
+     "faz": "tremer",
+     "de": "f6:fortissima",
+     "ate": "f6:fim"
+    }
+   ],
+   "acoes": [
+    {
+     "quem": "woodland_inv",
+     "faz": "virar",
+     "para": [
+      0.45,
+      2.75,
+      3.3
+     ],
+     "olhar": "camera",
+     "expressao": "serio",
+     "de": "f3"
+    },
+    {
+     "quem": "woodland_inv",
+     "faz": "bracos_cruzados",
+     "olhar": "camera",
+     "expressao": "determinado",
+     "de": "f3:maquina",
+     "ate": "f4"
+    },
+    {
+     "quem": "woodland_inv",
+     "faz": "estender_mao",
+     "para": "areia_1948",
+     "olhar": "areia_1948",
+     "expressao": "determinado",
+     "de": "f4:desenhou"
+    },
+    {
+     "quem": "woodland_inv",
+     "faz": "estender_mao",
+     "para": "areia_1948",
+     "olhar": "areia_1948",
+     "expressao": "feliz",
+     "de": "f5:puxou"
+    },
+    {
+     "quem": "woodland_inv",
+     "faz": "acenar",
+     "olhar": "camera",
+     "expressao": "feliz",
+     "de": "f5:grossa"
+    },
+    {
+     "quem": "woodland_inv",
+     "olhar": "areia_1948",
+     "expressao": "serio",
+     "de": "f6"
+    },
+    {
+     "quem": "woodland_inv",
+     "faz": "virar",
+     "para": [
+      0.3,
+      2.85,
+      2.2
+     ],
+     "olhar": "camera",
+     "expressao": "surpreso",
+     "de": "f6:cabia-0.6"
+    },
+    {
+     "quem": "woodland_inv",
+     "faz": "maos_na_cabeca",
+     "olhar": "camera",
+     "expressao": "nervoso",
+     "de": "f6:cabia",
+     "ate": "f6:fim+0.3"
+    }
+   ],
+   "planos": [
+    {
+     "de": "inicio",
+     "tipo": "aberto",
+     "camera": [
+      0.9,
+      2.85,
+      3.9
+     ],
+     "alvo": [
+      -0.4,
+      2.2,
+      -0.7
+     ],
+     "movimento": "arco",
+     "intensidade": 0.6,
+     "transicao": "desfoque"
+    },
+    {
+     "de": "f3:pediu",
+     "tipo": "medio",
+     "camera": [
+      0.45,
+      2.75,
+      3.3
+     ],
+     "alvo": "woodland_inv",
+     "movimento": "travelling",
+     "intensidade": 0.3
+    },
+    {
+     "de": "f4",
+     "tipo": "detalhe",
+     "camera": [
+      0.0,
+      1.295,
+      -0.63
+     ],
+     "alvo": [
+      0.0,
+      0.959,
+      -1.092
+     ],
+     "movimento": "arco",
+     "intensidade": 0.35
+    },
+    {
+     "de": "f5",
+     "tipo": "detalhe",
+     "camera": [
+      0.0,
+      1.37,
+      -0.42
+     ],
+     "alvo": [
+      0.0,
+      0.959,
+      -1.042
+     ],
+     "movimento": "arco",
+     "intensidade": -0.2
+    },
+    {
+     "de": "f6",
+     "tipo": "medio",
+     "camera": [
+      0.45,
+      2.75,
+      3.3
+     ],
+     "alvo": "woodland_inv",
+     "movimento": "travelling",
+     "intensidade": -0.3
+    },
+    {
+     "de": "f6:enorme-0.4",
+     "tipo": "detalhe",
+     "camera": [
+      0.09,
+      1.22,
+      -0.225
+     ],
+     "alvo": [
+      0.21,
+      1.055,
+      -1.065
+     ],
+     "movimento": "zoom_rapido"
+    },
+    {
+     "de": "f6:cabia",
+     "tipo": "medio",
+     "camera": [
+      0.45,
+      2.75,
+      3.3
+     ],
+     "alvo": "woodland_inv",
+     "movimento": "aproximar"
+    }
+   ],
+   "sons": [
+    {
+     "de": "f3:supermercado",
+     "som": "pop",
+     "volume": 0.6
+    },
+    {
+     "de": "f4:pontos",
+     "som": "clique",
+     "volume": 0.4
+    },
+    {
+     "de": "f4:morse",
+     "som": "bip",
+     "volume": 0.4
+    },
+    {
+     "de": "f5:puxou",
+     "som": "whoosh",
+     "volume": 0.4
+    },
+    {
+     "de": "f5:grossa",
+     "som": "ding",
+     "volume": 0.7
+    },
+    {
+     "de": "f6:mas",
+     "som": "tensao_sobe",
+     "volume": 0.5
+    },
+    {
+     "de": "f6:enorme",
+     "som": "impacto",
+     "volume": 0.7
+    },
+    {
+     "de": "f6:lampada",
+     "som": "zap",
+     "volume": 0.5
+    }
+   ],
+   "efeitos": [
+    {
+     "de": "f6:enorme",
+     "efeito": "zoom_soco"
+    },
+    {
+     "de": "f6:enorme",
+     "ate": "f6:enorme+0.4",
+     "efeito": "tremor",
+     "intensidade": 0.35
+    },
+    {
+     "de": "f6:lampada",
+     "efeito": "flash"
+    }
+   ],
+   "rotulos": [
+    {
+     "alvo": "traco1",
+     "texto": "Morse",
+     "de": "f4:morse",
+     "ate": "f4:fim+0.2"
+    },
+    {
+     "alvo": "listra0",
+     "texto": "Fina",
+     "de": "f5:fina",
+     "ate": "f5:fim"
+    },
+    {
+     "alvo": "listra1",
+     "texto": "Grossa",
+     "de": "f5:grossa",
+     "ate": "f5:fim"
+    }
+   ]
+  },
+  {
+   "id": "estreia_1974",
+   "cenario": "estudio",
+   "ambiente": "estudio",
+   "filtro": "vivo",
+   "de": "f7",
+   "personagens": {
+    "tito": {
+     "em": "apresentador",
+     "olhando": "maquete",
+     "expressao": "feliz"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "maquete",
+     "modelo": "caixa_chiclete",
+     "em": "pedestal"
+    }
+   ],
+   "cartoes": [
+    {
+     "de": "f7:chiclete+0.3",
+     "ate": "f7:fim+0.2",
+     "grande": "1974",
+     "pequeno": "o primeiro: um chiclete, nos EUA"
+    }
+   ],
+   "animacoes": [
+    {
+     "peca": "laser_a",
+     "faz": "aparecer",
+     "de": "f7:laser"
+    },
+    {
+     "peca": "laser_b",
+     "faz": "aparecer",
+     "de": "f7:laser"
+    },
+    {
+     "peca": "laser_c",
+     "faz": "aparecer",
+     "de": "f7:laser"
+    },
+    {
+     "peca": "pacote",
+     "faz": "mover",
+     "desloc": [
+      0.14,
+      0,
+      0
+     ],
+     "de": "f7:chiclete-0.3",
+     "ate": "f7:chiclete+0.30"
+    },
+    {
+     "peca": "risco_laser",
+     "faz": "aparecer",
+     "de": "f7:chiclete+0.20"
+    },
+    {
+     "peca": "risco_laser",
+     "faz": "sumir",
+     "de": "f7:chiclete+0.80"
+    },
+    {
+     "peca": "tela_luz",
+     "faz": "aparecer",
+     "de": "f7:chiclete+0.30"
+    }
+   ],
+   "acoes": [
+    {
+     "quem": "tito",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "inicio"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "vidro",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f7:laser"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "surpreso",
+     "de": "f7:estreou"
+    }
+   ],
+   "planos": [
+    {
+     "de": "inicio",
+     "tipo": "detalhe",
+     "camera": [
+      0.208,
+      1.379,
+      0.417
+     ],
+     "alvo": [
+      0.04,
+      1.16,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.35,
+     "transicao": "desfoque"
+    },
+    {
+     "de": "f7:chiclete-0.4",
+     "tipo": "detalhe",
+     "camera": [
+      0.145,
+      1.237,
+      0.382
+     ],
+     "alvo": [
+      0.06,
+      1.162,
+      0.04
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f7:estreou",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "travelling",
+     "intensidade": 0.3,
+     "transicao": "chicote"
+    }
+   ],
+   "sons": [
+    {
+     "de": "f7:laser",
+     "som": "zap",
+     "volume": 0.5
+    },
+    {
+     "de": "f7:chiclete+0.3",
+     "som": "bip",
+     "volume": 0.8
+    },
+    {
+     "de": "f7:codigo",
+     "som": "ding",
+     "volume": 0.6
+    }
+   ],
+   "efeitos": [
+    {
+     "de": "f7:laser",
+     "ate": "f7:chiclete-0.4",
+     "efeito": "circular",
+     "alvo": "vidro"
+    }
+   ],
+   "rotulos": [
+    {
+     "alvo": "vidro",
+     "texto": "Laser",
+     "de": "f7:laser",
+     "ate": "f7:chiclete-0.4"
+    }
+   ]
+  },
+  {
+   "id": "por_dentro",
+   "cenario": "estudio",
+   "ambiente": "estudio",
+   "filtro": "vivo",
+   "de": "f8",
+   "personagens": {
+    "tito": {
+     "em": "apresentador",
+     "olhando": "maquete",
+     "expressao": "feliz"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "maquete",
+     "modelo": "listras",
+     "em": "pedestal"
+    }
+   ],
+   "cartoes": [
+    {
+     "de": "f14:conta",
+     "ate": "f14:fim+0.3",
+     "grande": "DÍGITO VERIFI­CADOR",
+     "pequeno": "o último número confere os outros"
+    }
+   ],
+   "animacoes": [
+    {
+     "peca": "laser",
+     "faz": "aparecer",
+     "de": "f8:luz"
+    },
+    {
+     "peca": "laser",
+     "faz": "mover",
+     "desloc": [
+      0.262,
+      0,
+      0
+     ],
+     "de": "f8:corre",
+     "ate": "f8:listras:fim+0.4"
+    },
+    {
+     "peca": "laser",
+     "faz": "mover",
+     "desloc": [
+      -0.262,
+      0,
+      0
+     ],
+     "de": "f9",
+     "ate": "f9+0.3"
+    },
+    {
+     "peca": "reflexo",
+     "faz": "aparecer",
+     "de": "f9:branco"
+    },
+    {
+     "peca": "seta_volta",
+     "faz": "aparecer",
+     "de": "f9:devolve"
+    },
+    {
+     "peca": "reflexo",
+     "faz": "sumir",
+     "de": "f9:sensor"
+    },
+    {
+     "peca": "seta_volta",
+     "faz": "sumir",
+     "de": "f9:sensor"
+    },
+    {
+     "peca": "sensor",
+     "faz": "aparecer",
+     "de": "f9:sensor"
+    },
+    {
+     "peca": "olho",
+     "faz": "aparecer",
+     "de": "f9:sensor"
+    },
+    {
+     "peca": "olho",
+     "faz": "pulsar",
+     "de": "f9:ve",
+     "ate": "f10:fim"
+    },
+    {
+     "peca": "laser",
+     "faz": "mover",
+     "desloc": [
+      0.262,
+      0,
+      0
+     ],
+     "de": "f9:ve",
+     "ate": "f9:fim+0.3"
+    },
+    {
+     "peca": "laser",
+     "faz": "mover",
+     "desloc": [
+      -0.262,
+      0,
+      0
+     ],
+     "de": "f10",
+     "ate": "f10+0.3"
+    },
+    {
+     "peca": "faixa_d0",
+     "faz": "aparecer",
+     "de": "f10:numero+0.00"
+    },
+    {
+     "peca": "faixa_d1",
+     "faz": "aparecer",
+     "de": "f10:numero+0.20"
+    },
+    {
+     "peca": "faixa_d2",
+     "faz": "aparecer",
+     "de": "f10:numero+0.40"
+    },
+    {
+     "peca": "faixa_d3",
+     "faz": "aparecer",
+     "de": "f10:numero+0.60"
+    },
+    {
+     "peca": "placa",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": 180,
+     "de": "f11:baixo-0.2",
+     "ate": "f11:baixo+0.4"
+    },
+    {
+     "peca": "laser",
+     "faz": "mover",
+     "desloc": [
+      -0.262,
+      0,
+      0
+     ],
+     "de": "f11:contrario-0.3",
+     "ate": "f11:contrario+1.0"
+    },
+    {
+     "peca": "placa",
+     "faz": "tremer",
+     "de": "f11:contrario",
+     "ate": "f11:contrario+0.5"
+    },
+    {
+     "peca": "metade_e",
+     "faz": "aparecer",
+     "de": "f12:metade"
+    },
+    {
+     "peca": "metade_d",
+     "faz": "aparecer",
+     "de": "f12:diferente"
+    },
+    {
+     "peca": "placa",
+     "faz": "girar_para",
+     "eixo": "z",
+     "angulo": -180,
+     "de": "f12:descobre",
+     "ate": "f12:descobre+0.6"
+    },
+    {
+     "peca": "mancha",
+     "faz": "aparecer",
+     "de": "f13:suja"
+    },
+    {
+     "peca": "mancha2",
+     "faz": "aparecer",
+     "de": "f13:amassada"
+    },
+    {
+     "peca": "placa",
+     "faz": "tremer",
+     "de": "f13:amassada",
+     "ate": "f13:amassada+0.5"
+    },
+    {
+     "peca": "verif",
+     "faz": "aparecer",
+     "de": "f14:ultimo"
+    },
+    {
+     "peca": "verif",
+     "faz": "pulsar",
+     "de": "f14:conta",
+     "ate": "f14:outros:fim"
+    },
+    {
+     "peca": "laser",
+     "faz": "mover",
+     "desloc": [
+      0.262,
+      0,
+      0
+     ],
+     "de": "f14:bate-0.6",
+     "ate": "f14:bate+0.4"
+    },
+    {
+     "peca": "erro",
+     "faz": "aparecer",
+     "de": "f14:bate"
+    },
+    {
+     "peca": "erro",
+     "faz": "pulsar",
+     "de": "f14:bate",
+     "ate": "f14:fim+0.3"
+    }
+   ],
+   "acoes": [
+    {
+     "quem": "tito",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "inicio"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "placa",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f8:luz"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "sensor",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f9:sensor"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "nervoso",
+     "de": "f11"
+    },
+    {
+     "quem": "tito",
+     "faz": "maos_na_cabeca",
+     "olhar": "camera",
+     "expressao": "nervoso",
+     "de": "f11:baixo",
+     "ate": "f11:fim"
+    },
+    {
+     "quem": "tito",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f12"
+    },
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "nervoso",
+     "de": "f13"
+    },
+    {
+     "quem": "tito",
+     "faz": "bracos_cruzados",
+     "olhar": "camera",
+     "expressao": "desconfiado",
+     "de": "f13:voce",
+     "ate": "f14"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "verif",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f14:ultimo"
+    }
+   ],
+   "planos": [
+    {
+     "de": "inicio",
+     "tipo": "detalhe",
+     "camera": [
+      0.18,
+      1.261,
+      1.28
+     ],
+     "alvo": [
+      0.0,
+      1.125,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.3,
+     "transicao": "zoom"
+    },
+    {
+     "de": "f8:corre-0.2",
+     "tipo": "detalhe",
+     "camera": [
+      0.043,
+      1.203,
+      0.896
+     ],
+     "alvo": [
+      -0.02,
+      1.14,
+      0.0
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f9",
+     "tipo": "detalhe",
+     "camera": [
+      0.147,
+      1.155,
+      0.491
+     ],
+     "alvo": [
+      0.06,
+      1.12,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.3
+    },
+    {
+     "de": "f9:sensor",
+     "tipo": "detalhe",
+     "camera": [
+      0.256,
+      1.164,
+      0.449
+     ],
+     "alvo": [
+      0.12,
+      1.07,
+      0.03
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f9:ve",
+     "tipo": "detalhe",
+     "camera": [
+      -0.224,
+      1.306,
+      1.268
+     ],
+     "alvo": [
+      0.0,
+      1.125,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": -0.3
+    },
+    {
+     "de": "f10",
+     "tipo": "detalhe",
+     "camera": [
+      0.043,
+      1.203,
+      0.896
+     ],
+     "alvo": [
+      -0.02,
+      1.14,
+      0.0
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f10:numero-0.3",
+     "tipo": "detalhe",
+     "camera": [
+      0.18,
+      1.261,
+      1.28
+     ],
+     "alvo": [
+      0.0,
+      1.125,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.3
+    },
+    {
+     "de": "f11",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "dolly_zoom",
+     "transicao": "chicote"
+    },
+    {
+     "de": "f11:baixo-0.3",
+     "tipo": "detalhe",
+     "camera": [
+      0.18,
+      1.261,
+      1.28
+     ],
+     "alvo": [
+      0.0,
+      1.125,
+      0.0
+     ],
+     "movimento": "tremer"
+    },
+    {
+     "de": "f12",
+     "tipo": "detalhe",
+     "camera": [
+      -0.224,
+      1.306,
+      1.268
+     ],
+     "alvo": [
+      0.0,
+      1.125,
+      0.0
+     ],
+     "movimento": "arco",
+     "intensidade": 0.3,
+     "transicao": "varrer"
+    },
+    {
+     "de": "f12:descobre",
+     "tipo": "detalhe",
+     "camera": [
+      0.043,
+      1.203,
+      0.896
+     ],
+     "alvo": [
+      -0.02,
+      1.14,
+      0.0
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f13",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "zoom_rapido",
+     "transicao": "chicote"
+    },
+    {
+     "de": "f13:suja-0.2",
+     "tipo": "detalhe",
+     "camera": [
+      -0.003,
+      1.155,
+      0.496
+     ],
+     "alvo": [
+      -0.055,
+      1.12,
+      0.0
+     ],
+     "movimento": "tremer"
+    },
+    {
+     "de": "f13:voce",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "travelling",
+     "intensidade": 0.3,
+     "transicao": "chicote"
+    },
+    {
+     "de": "f14",
+     "tipo": "detalhe",
+     "camera": [
+      0.156,
+      1.2,
+      0.542
+     ],
+     "alvo": [
+      0.06,
+      1.2,
+      0.0
+     ],
+     "movimento": "aproximar",
+     "transicao": "zoom"
+    },
+    {
+     "de": "f14:se",
+     "tipo": "detalhe",
+     "camera": [
+      0.256,
+      1.164,
+      0.449
+     ],
+     "alvo": [
+      0.12,
+      1.07,
+      0.03
+     ],
+     "movimento": "arco",
+     "intensidade": 0.3
+    }
+   ],
+   "sons": [
+    {
+     "de": "f8:luz",
+     "som": "zap",
+     "volume": 0.5
+    },
+    {
+     "de": "f8:corre",
+     "som": "whoosh",
+     "volume": 0.4
+    },
+    {
+     "de": "f9:branco",
+     "som": "pop",
+     "volume": 0.5
+    },
+    {
+     "de": "f9:sensor",
+     "som": "pop",
+     "volume": 0.7
+    },
+    {
+     "de": "f9:ve",
+     "som": "bip",
+     "volume": 0.4
+    },
+    {
+     "de": "f10:numero",
+     "som": "ding",
+     "volume": 0.7
+    },
+    {
+     "de": "f11:mas",
+     "som": "tensao_sobe",
+     "volume": 0.5
+    },
+    {
+     "de": "f11:contrario",
+     "som": "impacto",
+     "volume": 0.7
+    },
+    {
+     "de": "f12:diferente",
+     "som": "pop",
+     "volume": 0.6
+    },
+    {
+     "de": "f12:comecou",
+     "som": "ding",
+     "volume": 0.8
+    },
+    {
+     "de": "f13:suja",
+     "som": "impacto",
+     "volume": 0.6
+    },
+    {
+     "de": "f13:outro",
+     "som": "tensao_sobe",
+     "volume": 0.4
+    },
+    {
+     "de": "f14:ultimo",
+     "som": "pop",
+     "volume": 0.7
+    },
+    {
+     "de": "f14:bate",
+     "som": "alarme",
+     "volume": 0.35
+    }
+   ],
+   "efeitos": [
+    {
+     "de": "f9:sensor",
+     "ate": "f9:ve",
+     "efeito": "circular",
+     "alvo": "sensor"
+    },
+    {
+     "de": "f10:finas",
+     "ate": "f10:grossas",
+     "efeito": "circular",
+     "alvo": "b8"
+    },
+    {
+     "de": "f10:grossas",
+     "ate": "f10:numero",
+     "efeito": "circular",
+     "alvo": "b2"
+    },
+    {
+     "de": "f11:contrario",
+     "efeito": "zoom_soco"
+    },
+    {
+     "de": "f11:contrario",
+     "ate": "f11:contrario+0.4",
+     "efeito": "tremor",
+     "intensidade": 0.35
+    },
+    {
+     "de": "f13:suja",
+     "ate": "f13:suja+0.4",
+     "efeito": "tremor",
+     "intensidade": 0.3
+    },
+    {
+     "de": "f14:ultimo",
+     "ate": "f14:se",
+     "efeito": "circular",
+     "alvo": "verif"
+    },
+    {
+     "de": "f14:bate",
+     "efeito": "zoom_soco"
+    }
+   ],
+   "rotulos": [
+    {
+     "alvo": "reflexo",
+     "texto": "Luz volta",
+     "de": "f9:branco",
+     "ate": "f9:preto"
+    },
+    {
+     "alvo": "b11",
+     "texto": "Luz some",
+     "de": "f9:preto",
+     "ate": "f9:sensor"
+    },
+    {
+     "alvo": "sensor",
+     "texto": "Sensor",
+     "de": "f9:sensor",
+     "ate": "f9:fim"
+    },
+    {
+     "alvo": "b8",
+     "texto": "Fina",
+     "de": "f10:finas",
+     "ate": "f10:numero"
+    },
+    {
+     "alvo": "b2",
+     "texto": "Grossa",
+     "de": "f10:grossas",
+     "ate": "f10:numero"
+    },
+    {
+     "alvo": "faixa_d0",
+     "texto": "7",
+     "de": "f10:numero",
+     "ate": "f10:fim+0.3"
+    },
+    {
+     "alvo": "faixa_d1",
+     "texto": "8",
+     "de": "f10:numero+0.2",
+     "ate": "f10:fim+0.3"
+    },
+    {
+     "alvo": "metade_e",
+     "texto": "Jeito 1",
+     "de": "f12:metade",
+     "ate": "f12:descobre"
+    },
+    {
+     "alvo": "metade_d",
+     "texto": "Jeito 2",
+     "de": "f12:diferente",
+     "ate": "f12:descobre"
+    },
+    {
+     "alvo": "faixa_d0",
+     "texto": "7 ou 1?",
+     "de": "f13:outro",
+     "ate": "f13:fim"
+    },
+    {
+     "alvo": "verif",
+     "texto": "Último",
+     "de": "f14:ultimo",
+     "ate": "f14:conta"
+    }
+   ]
+  },
+  {
+   "id": "fim",
+   "cenario": "estudio",
+   "ambiente": "estudio",
+   "filtro": "vivo",
+   "de": "f15",
+   "personagens": {
+    "tito": {
+     "em": "apresentador",
+     "olhando": "camera",
+     "expressao": "surpreso"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "maquete",
+     "modelo": "caixa_pacote",
+     "em": "pedestal"
+    }
+   ],
+   "animacoes": [
+    {
+     "peca": "pacote",
+     "faz": "mover",
+     "desloc": [
+      0.06,
+      0,
+      0
+     ],
+     "de": "f15:curioso",
+     "ate": "f15:listras"
+    },
+    {
+     "peca": "risco_laser",
+     "faz": "aparecer",
+     "de": "f15:listras-0.10"
+    },
+    {
+     "peca": "risco_laser",
+     "faz": "sumir",
+     "de": "f15:listras+0.50"
+    },
+    {
+     "peca": "tela_luz",
+     "faz": "aparecer",
+     "de": "f15:listras"
+    },
+    {
+     "peca": "laser_a",
+     "faz": "pulsar",
+     "de": "inicio",
+     "ate": "f16:fim"
+    },
+    {
+     "peca": "caixa_pacote",
+     "faz": "fluxo",
+     "tipo": "eletricidade",
+     "caminho": [
+      [
+       0.11,
+       0.14800000000000002,
+       0.0
+      ],
+      [
+       0.16,
+       0.14800000000000002,
+       -0.06
+      ],
+      [
+       0.23,
+       0.15000000000000002,
+       -0.085
+      ],
+      [
+       0.23,
+       0.33,
+       -0.085
+      ]
+     ],
+     "de": "f15:produto",
+     "ate": "f16:loja+0.4",
+     "intensidade": 0.4
+    },
+    {
+     "peca": "tela_luz",
+     "faz": "pulsar",
+     "de": "f16",
+     "ate": "f16:loja+0.6"
+    }
+   ],
+   "acoes": [
+    {
+     "quem": "tito",
+     "olhar": "camera",
+     "expressao": "surpreso",
+     "de": "inicio"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "etiqueta",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f15:produto"
+    },
+    {
+     "quem": "tito",
+     "faz": "apontar",
+     "para": "tela",
+     "olhar": "maquete",
+     "expressao": "feliz",
+     "de": "f16:preco"
+    },
+    {
+     "quem": "tito",
+     "faz": "virar",
+     "para": [
+      -0.9,
+      2.0,
+      5.8
+     ],
+     "olhar": "camera",
+     "expressao": "feliz",
+     "de": "f16:mesmas-0.3"
+    },
+    {
+     "quem": "tito",
+     "faz": "acenar",
+     "olhar": "camera",
+     "expressao": "feliz",
+     "de": "f16:mercado"
+    }
+   ],
+   "planos": [
+    {
+     "de": "inicio",
+     "tipo": "medio",
+     "alvo": "tito",
+     "lado": "tres_quartos_direita",
+     "movimento": "travelling",
+     "intensidade": -0.3,
+     "transicao": "desfoque"
+    },
+    {
+     "de": "f15:listras-0.3",
+     "tipo": "detalhe",
+     "camera": [
+      0.305,
+      1.35,
+      0.57
+     ],
+     "alvo": [
+      0.06,
+      1.2,
+      0.02
+     ],
+     "movimento": "arco",
+     "intensidade": 0.35
+    },
+    {
+     "de": "f15:produto",
+     "tipo": "detalhe",
+     "camera": [
+      0.393,
+      1.502,
+      1.177
+     ],
+     "alvo": [
+      0.1,
+      1.2,
+      0.0
+     ],
+     "movimento": "aproximar"
+    },
+    {
+     "de": "f16",
+     "tipo": "detalhe",
+     "camera": [
+      0.33,
+      1.393,
+      0.408
+     ],
+     "alvo": [
+      0.23,
+      1.36,
+      -0.06
+     ],
+     "movimento": "arco",
+     "intensidade": 0.3,
+     "transicao": "chicote"
+    },
+    {
+     "de": "f16:mesmas-0.2",
+     "tipo": "aberto",
+     "camera": [
+      -0.9,
+      2.0,
+      5.8
+     ],
+     "alvo": [
+      -0.9,
+      1.5,
+      0.3
+     ],
+     "movimento": "arco",
+     "intensidade": 0.5
+    }
+   ],
+   "sons": [
+    {
+     "de": "f15:listras",
+     "som": "bip",
+     "volume": 0.8
+    },
+    {
+     "de": "f15:nao",
+     "som": "tensao_sobe",
+     "volume": 0.4
+    },
+    {
+     "de": "f15:produto",
+     "som": "zap",
+     "volume": 0.4
+    },
+    {
+     "de": "f16:loja",
+     "som": "ding",
+     "volume": 0.7
+    },
+    {
+     "de": "f16:mercado",
+     "som": "ding",
+     "volume": 0.8
+    }
+   ],
+   "efeitos": [
+    {
+     "de": "f15:nao",
+     "efeito": "zoom_soco"
+    },
+    {
+     "de": "f16:loja",
+     "ate": "f16:mesmas",
+     "efeito": "circular",
+     "alvo": "tela_luz"
+    },
+    {
+     "de": "f16:mercado",
+     "ate": "f16:fim+0.6",
+     "efeito": "linhas",
+     "intensidade": 0.5
+    }
+   ],
+   "rotulos": [
+    {
+     "alvo": "etiqueta",
+     "texto": "Sem preço",
+     "de": "f15:nao",
+     "ate": "f15:fim"
+    },
+    {
+     "alvo": "tela_luz",
+     "texto": "R$ 4,99",
+     "de": "f16:loja",
+     "ate": "f16:mesmas"
+    }
+   ]
+  }
+ ]
+}
