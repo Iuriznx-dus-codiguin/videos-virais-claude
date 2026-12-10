@@ -20,7 +20,7 @@ Um reality de sobrevivência numa ilha deserta: 4 participantes, 7 dias e 1 milh
 
 ILHA DO MILHÃO · Dia 1/7: Sete dias, um milhão
 
-Apertava o botão ou ficava na ilha? Segue o perfil pra não perder a dia 2.
+Apertava o botão ou ficava na ilha? Segue o perfil pra não perder o dia 2.
 
 #ilhadomilhao #ilhadeserta #sobrevivencia #reality #animacao
 
