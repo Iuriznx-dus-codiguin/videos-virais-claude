@@ -1387,7 +1387,8 @@
             1
           ],
           "garrafas": 5,
-          "pacotes": 0
+          "pacotes": 0,
+          "inicial": 5
         },
         {
           "tipo": "fogueira",
@@ -1598,7 +1599,8 @@
             1
           ],
           "garrafas": 5,
-          "pacotes": 0
+          "pacotes": 0,
+          "inicial": 5
         },
         {
           "tipo": "fogueira",

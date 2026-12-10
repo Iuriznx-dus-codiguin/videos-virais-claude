@@ -248,7 +248,8 @@
             1.0
           ],
           "garrafas": 5,
-          "pacotes": 0
+          "pacotes": 0,
+          "inicial": 5
         },
         {
           "tipo": "fogueira",
@@ -443,7 +444,8 @@
             1.0
           ],
           "garrafas": 5,
-          "pacotes": 0
+          "pacotes": 0,
+          "inicial": 5
         },
         {
           "tipo": "fogueira",
@@ -776,15 +778,8 @@
         {
           "alvo": "kaua",
           "texto": "KAUÃ · INFLUENCER, 20",
-          "de": "f7",
-          "ate": "f7:fim",
-          "altura": 0.72
-        },
-        {
-          "alvo": "lurdes",
-          "texto": "DONA LURDES · 61 ANOS",
-          "de": "f9",
-          "ate": "f9:fim",
+          "de": "f6:Kauã",
+          "ate": "f6:fim",
           "altura": 0.72
         }
       ],
@@ -872,7 +867,8 @@
             1.0
           ],
           "garrafas": 5,
-          "pacotes": 0
+          "pacotes": 0,
+          "inicial": 5
         },
         {
           "tipo": "fogueira",
@@ -1120,23 +1116,27 @@
         {
           "de": "f12",
           "tipo": "medio",
-          "alvo": "lurdes",
+          "alvo": [
+            8.0,
+            0.8,
+            0.2
+          ],
           "camera": [
-            7.98,
-            1.3,
-            2.79
+            7.300000000000001,
+            2.4,
+            5.0
           ],
           "movimento": "travelling",
           "intensidade": 0.25
         },
         {
           "de": "f13",
-          "tipo": "close",
+          "tipo": "medio",
           "alvo": "lurdes",
           "camera": [
-            7.98,
-            2.4,
-            2.79
+            7.91,
+            2.5,
+            3.79
           ],
           "movimento": "zoom_rapido",
           "intensidade": 0.2
@@ -1150,9 +1150,9 @@
             0.6
           ],
           "camera": [
-            4.4,
-            1.3,
-            2.7
+            7.4,
+            1.2,
+            1.8
           ],
           "movimento": "aproximar",
           "intensidade": 0.25
@@ -1180,6 +1180,15 @@
           ],
           "movimento": "aproximar",
           "intensidade": 0.2
+        }
+      ],
+      "rotulos": [
+        {
+          "alvo": "lurdes",
+          "texto": "DONA LURDES · 61 ANOS",
+          "de": "f13",
+          "ate": "f13:fim",
+          "altura": 0.72
         }
       ],
       "manchetes": [
@@ -1366,11 +1375,15 @@
         {
           "de": "f16",
           "tipo": "medio",
-          "alvo": "kaua",
+          "alvo": [
+            5.4,
+            1.6,
+            0.2
+          ],
           "camera": [
-            5.9,
-            2.5,
-            4.4
+            6.2,
+            2.2,
+            5.0
           ],
           "movimento": "arco",
           "intensidade": 0.25,
@@ -1468,8 +1481,8 @@
         },
         "thiago": {
           "em": [
-            5.6,
-            1.6
+            4.1,
+            2.3
           ],
           "olhando": [
             8.3,
@@ -1590,7 +1603,8 @@
             1.0
           ],
           "garrafas": 5,
-          "pacotes": 0
+          "pacotes": 0,
+          "inicial": 5
         },
         {
           "tipo": "fogueira",
@@ -1618,14 +1632,14 @@
           "de": "f18",
           "tipo": "aberto",
           "alvo": [
-            7.6,
+            7.8,
             1.6,
             -0.6
           ],
           "camera": [
-            3.2,
+            5.3,
             3.4,
-            9.6
+            9.8
           ],
           "movimento": "travelling",
           "intensidade": 0.25,
@@ -1636,7 +1650,7 @@
           "tipo": "close",
           "alvo": "lurdes",
           "camera": [
-            8.18,
+            8.34,
             2.3,
             -4.0
           ],
@@ -1644,17 +1658,33 @@
           "intensidade": 0.2
         },
         {
-          "de": "f20",
-          "tipo": "medio",
+          "de": "f19:luz",
+          "tipo": "detalhe",
           "alvo": [
-            6.6,
-            1.6,
-            0.6
-          ],
-          "camera": [
             10.0,
             4.34,
             -3.28
+          ],
+          "camera": [
+            9.0,
+            3.0,
+            0.8
+          ],
+          "movimento": "zoom_rapido",
+          "intensidade": 0.25
+        },
+        {
+          "de": "f20",
+          "tipo": "aberto",
+          "alvo": [
+            6.6,
+            1.9,
+            0.5
+          ],
+          "camera": [
+            9.49,
+            4.14,
+            -2.85
           ],
           "movimento": "fixo",
           "transicao": "zoom"
@@ -1664,9 +1694,9 @@
           "tipo": "close",
           "alvo": "thiago",
           "camera": [
-            8.21,
+            6.73,
             2.6,
-            0.9
+            1.67
           ],
           "movimento": "dolly_zoom",
           "intensidade": 0.8
@@ -1676,9 +1706,9 @@
           "tipo": "close",
           "alvo": "thiago",
           "camera": [
-            8.21,
+            6.73,
             2.6,
-            0.9
+            1.67
           ],
           "movimento": "aproximar",
           "intensidade": 0.15
@@ -1695,8 +1725,8 @@
       ],
       "efeitos": [
         {
-          "de": "f19+0.3",
-          "ate": "f19:fim",
+          "de": "f19:luz+0.2",
+          "ate": "f19:fim+0.2",
           "efeito": "circular",
           "alvo": [
             10.0,
@@ -1767,6 +1797,6 @@
       "animacao"
     ],
     "comentario": "Eu pedia ajuda: se ela grava, alguém está vendo. E você: quebrava ou pedia ajuda?",
-    "capa": "f9:menino+0.2"
+    "capa": "f7:minutos"
   }
 }
