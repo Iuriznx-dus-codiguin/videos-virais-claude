@@ -46,7 +46,8 @@
       "id": "f7",
       "quem": "thiago",
       "off": true,
-      "texto": "O primeiro instinto do Kauã, o influencer, é correr pra mata caçar."
+      "texto": "O primeiro instinto do Kauã, o influencer, é correr pra mata caçar.",
+      "semente": 203
     },
     {
       "id": "f8",
@@ -152,11 +153,11 @@
         "thiago": {
           "em": [
             0.6,
-            7.0
+            7
           ],
           "olhando": [
-            -4.0,
-            2.0,
+            -4,
+            2,
             19.5
           ],
           "expressao": "determinado"
@@ -167,8 +168,8 @@
             7.6
           ],
           "olhando": [
-            -4.0,
-            2.0,
+            -4,
+            2,
             19.5
           ],
           "expressao": "serio"
@@ -179,8 +180,8 @@
             7.8
           ],
           "olhando": [
-            -4.0,
-            2.0,
+            -4,
+            2,
             19.5
           ],
           "expressao": "feliz"
@@ -191,8 +192,8 @@
             6.6
           ],
           "olhando": [
-            -4.0,
-            2.0,
+            -4,
+            2,
             19.5
           ],
           "expressao": "serio"
@@ -204,7 +205,7 @@
           "olhar": [
             0.6,
             2.6,
-            13.0
+            13
           ],
           "de": "f1:MILHÃO"
         },
@@ -227,7 +228,7 @@
         {
           "tipo": "barco",
           "em": [
-            -4.0,
+            -4,
             19.5
           ],
           "giro": 15,
@@ -241,13 +242,13 @@
           "tipo": "drone",
           "alvo": [
             -1.5,
-            0.0,
-            14.0
+            0,
+            14
           ],
           "camera": [
             1.5,
-            11.0,
-            -4.0
+            11,
+            -4
           ],
           "movimento": "descer",
           "intensidade": 0.3
@@ -259,7 +260,7 @@
           "camera": [
             0.6,
             2.6,
-            10.0
+            10
           ],
           "movimento": "zoom_rapido",
           "intensidade": 0.25
@@ -270,12 +271,12 @@
           "alvo": [
             -0.5,
             2.2,
-            3.0
+            3
           ],
           "camera": [
-            3.0,
+            3,
             4.6,
-            25.0
+            25
           ],
           "movimento": "arco",
           "intensidade": 0.25
@@ -356,7 +357,7 @@
         {
           "tipo": "barco",
           "em": [
-            -4.0,
+            -4,
             19.5
           ],
           "giro": 15,
@@ -410,7 +411,7 @@
         "thiago": {
           "em": [
             0.6,
-            7.0
+            7
           ],
           "olhando": [
             2.9,
@@ -427,7 +428,7 @@
           "olhando": [
             0.6,
             2.4,
-            7.0
+            7
           ],
           "expressao": "serio"
         },
@@ -439,7 +440,7 @@
           "olhando": [
             0.6,
             2.6,
-            7.0
+            7
           ],
           "expressao": "feliz"
         },
@@ -451,7 +452,7 @@
           "olhando": [
             0.6,
             2.4,
-            7.0
+            7
           ],
           "expressao": "serio"
         }
@@ -460,7 +461,7 @@
         {
           "tipo": "barco",
           "em": [
-            -4.0,
+            -4,
             19.5
           ],
           "giro": 15,
@@ -481,12 +482,12 @@
           "de": "f5",
           "tipo": "aberto",
           "alvo": [
-            0.0,
+            0,
             1.6,
             7.2
           ],
           "camera": [
-            -1.0,
+            -1,
             3.4,
             15.5
           ],
@@ -503,7 +504,7 @@
           ],
           "camera": [
             4.3,
-            1.0,
+            1,
             3.5999999999999996
           ],
           "movimento": "zoom_rapido",
@@ -548,7 +549,7 @@
         "thiago": {
           "em": [
             0.6,
-            7.0
+            7
           ],
           "olhando": [
             2.9,
@@ -577,7 +578,7 @@
           "olhando": [
             0.6,
             2.6,
-            7.0
+            7
           ],
           "expressao": "feliz"
         },
@@ -604,7 +605,7 @@
           "quem": "kaua",
           "faz": "correr",
           "para": [
-            3.0,
+            3,
             -4.6
           ],
           "de": "f8:fim+0.1"
@@ -612,7 +613,7 @@
         {
           "quem": "thiago",
           "olhar": [
-            3.0,
+            3,
             1.8,
             -4.6
           ],
@@ -628,7 +629,7 @@
         {
           "tipo": "barco",
           "em": [
-            -4.0,
+            -4,
             19.5
           ],
           "giro": 15,
@@ -678,14 +679,14 @@
           "de": "f9:preta",
           "tipo": "detalhe",
           "alvo": [
-            3.0,
+            3,
             1.6,
             -5.5
           ],
           "camera": [
             3.6,
             2.2,
-            4.0
+            4
           ],
           "movimento": "zoom_rapido",
           "intensidade": 0.2
@@ -729,7 +730,7 @@
         "thiago": {
           "em": [
             0.6,
-            7.0
+            7
           ],
           "olhando": [
             -1.6,
@@ -746,7 +747,7 @@
           "olhando": [
             0.6,
             2.6,
-            7.0
+            7
           ],
           "expressao": "determinado"
         },
@@ -758,7 +759,7 @@
           "olhando": [
             0.6,
             2.4,
-            7.0
+            7
           ],
           "expressao": "serio"
         }
@@ -767,7 +768,7 @@
         {
           "tipo": "barco",
           "em": [
-            -4.0,
+            -4,
             19.5
           ],
           "giro": 15,
@@ -785,9 +786,9 @@
             6.8
           ],
           "camera": [
-            3.0,
+            3,
             3.6,
-            17.0
+            17
           ],
           "movimento": "travelling",
           "intensidade": 0.3
@@ -864,7 +865,7 @@
           "olhando": [
             7.9,
             0.3,
-            1.0
+            1
           ],
           "expressao": "determinado"
         },
@@ -875,7 +876,7 @@
           ],
           "olhando": [
             4.1,
-            6.0,
+            6,
             5.8
           ],
           "expressao": "serio"
@@ -906,7 +907,7 @@
           "quem": "marcela",
           "olhar": [
             4.6,
-            7.0,
+            7,
             7.8
           ],
           "de": "f15"
@@ -935,7 +936,7 @@
         {
           "tipo": "barco",
           "em": [
-            -4.0,
+            -4,
             19.5
           ],
           "giro": 15,
@@ -954,7 +955,7 @@
           "tipo": "mantimentos",
           "em": [
             7.9,
-            1.0
+            1
           ],
           "garrafas": 5,
           "pacotes": 0,
@@ -980,7 +981,7 @@
           ],
           "alt": 0.3,
           "raio": 0.5,
-          "altura": 2.0,
+          "altura": 2,
           "quantas": 25,
           "aparece": "f13+0.9"
         }
@@ -992,7 +993,7 @@
           "alvo": [
             6.6,
             0.9,
-            0.0
+            0
           ],
           "camera": [
             4.2,
@@ -1035,14 +1036,14 @@
           "de": "f14",
           "tipo": "drone",
           "alvo": [
-            0.0,
-            0.0,
-            1.0
+            0,
+            0,
+            1
           ],
           "camera": [
-            2.0,
-            24.0,
-            28.0
+            2,
+            24,
+            28
           ],
           "movimento": "descer",
           "intensidade": 0.25,
@@ -1147,7 +1148,7 @@
           "olhando": [
             7.9,
             0.3,
-            1.0
+            1
           ],
           "expressao": "surpreso"
         },
@@ -1159,7 +1160,7 @@
           "olhando": [
             7.9,
             0.3,
-            1.0
+            1
           ],
           "expressao": "feliz"
         },
@@ -1170,8 +1171,8 @@
           ],
           "olhando": [
             4.4,
-            6.0,
-            5.0
+            6,
+            5
           ],
           "expressao": "serio"
         }
@@ -1187,7 +1188,7 @@
         {
           "tipo": "barco",
           "em": [
-            -4.0,
+            -4,
             19.5
           ],
           "giro": 15,
@@ -1206,7 +1207,7 @@
           "tipo": "mantimentos",
           "em": [
             7.9,
-            1.0
+            1
           ],
           "garrafas": 5,
           "pacotes": 0,
@@ -1228,8 +1229,8 @@
           "de": "f17",
           "tipo": "medio",
           "alvo": [
-            8.0,
-            1.0,
+            8,
+            1,
             0.3
           ],
           "camera": [
@@ -1247,7 +1248,7 @@
           "de": "f17",
           "ate": "f18",
           "efeito": "chuva",
-          "intensidade": 1.0
+          "intensidade": 1
         }
       ],
       "manchetes": [
@@ -1302,7 +1303,7 @@
         },
         "marcela": {
           "em": [
-            7.0,
+            7,
             -0.2
           ],
           "olhando": [
@@ -1318,9 +1319,9 @@
             -4.4
           ],
           "olhando": [
-            5.0,
-            1.0,
-            -1.0
+            5,
+            1,
+            -1
           ],
           "expressao": "cansado"
         }
@@ -1345,16 +1346,16 @@
           "quem": "kaua",
           "faz": "andar",
           "para": [
-            5.0,
-            -1.0
+            5,
+            -1
           ],
           "de": "f18"
         },
         {
           "quem": "thiago",
           "olhar": [
-            -4.0,
-            2.0,
+            -4,
+            2,
             19.5
           ],
           "de": "f19"
@@ -1364,7 +1365,7 @@
         {
           "tipo": "barco",
           "em": [
-            -4.0,
+            -4,
             19.5
           ],
           "giro": 15,
@@ -1383,7 +1384,7 @@
           "tipo": "mantimentos",
           "em": [
             7.9,
-            1.0
+            1
           ],
           "garrafas": 5,
           "pacotes": 0
@@ -1405,7 +1406,7 @@
           ],
           "alt": 0.3,
           "raio": 0.5,
-          "altura": 2.0,
+          "altura": 2,
           "quantas": 25
         }
       ],
@@ -1414,14 +1415,14 @@
           "de": "f18",
           "tipo": "aberto",
           "alvo": [
-            5.0,
+            5,
             0.9,
             -0.4
           ],
           "camera": [
             1.6,
             4.2,
-            11.0
+            11
           ],
           "movimento": "arco",
           "intensidade": 0.25,
@@ -1431,8 +1432,8 @@
           "de": "f19",
           "tipo": "detalhe",
           "alvo": [
-            -4.0,
-            2.0,
+            -4,
+            2,
             19.5
           ],
           "camera": [
@@ -1483,8 +1484,8 @@
             1.6
           ],
           "olhando": [
-            -4.0,
-            2.0,
+            -4,
+            2,
             19.5
           ],
           "expressao": "cansado"
@@ -1504,7 +1505,7 @@
         },
         "marcela": {
           "em": [
-            7.0,
+            7,
             -0.2
           ],
           "olhando": [
@@ -1517,8 +1518,8 @@
         },
         "kaua": {
           "em": [
-            5.0,
-            -1.0
+            5,
+            -1
           ],
           "olhando": [
             5.4,
@@ -1558,8 +1559,8 @@
         {
           "quem": "thiago",
           "olhar": [
-            -4.0,
-            2.0,
+            -4,
+            2,
             19.5
           ],
           "de": "f20:motor"
@@ -1574,7 +1575,7 @@
         {
           "tipo": "barco",
           "em": [
-            -4.0,
+            -4,
             19.5
           ],
           "giro": 15,
@@ -1594,7 +1595,7 @@
           "tipo": "mantimentos",
           "em": [
             7.9,
-            1.0
+            1
           ],
           "garrafas": 5,
           "pacotes": 0
@@ -1638,8 +1639,8 @@
           "de": "f21",
           "tipo": "detalhe",
           "alvo": [
-            -4.0,
-            2.0,
+            -4,
+            2,
             19.5
           ],
           "camera": [
@@ -1687,8 +1688,8 @@
           "ate": "f21:APAGADA",
           "efeito": "circular",
           "alvo": [
-            -4.0,
-            2.0,
+            -4,
+            2,
             19.5
           ]
         }

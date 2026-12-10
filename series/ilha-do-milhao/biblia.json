@@ -15,7 +15,8 @@
         "descricao": "rapaz brasileiro de 22 anos, voz firme e animada de quem conta um causo pros amigos",
         "instruct": "male, young adult, moderate pitch",
         "amostra": "Se te largarem numa ilha deserta valendo um milhão, presta atenção no primeiro dia. Eu vou te contar por quê.",
-        "realce": true
+        "realce": true,
+        "semente": 1
       },
       "visual": {
         "altura": 0.96,
@@ -42,7 +43,8 @@
       "personalidade": "mandona e carinhosa, engraçada sem querer, não tem medo de nada que não seja trovão",
       "voz": {
         "descricao": "senhora brasileira de 61 anos, voz firme e calorosa de avó que manda na cozinha",
-        "instruct": "female, elderly, moderate pitch"
+        "instruct": "female, elderly, moderate pitch",
+        "semente": 1
       },
       "visual": {
         "altura": 0.86,
@@ -75,7 +77,8 @@
       "personalidade": "exibido, impulsivo, competitivo; por baixo, tem medo de perder",
       "voz": {
         "descricao": "rapaz brasileiro de 20 anos, voz grave e cheia de si, de quem grava vídeo pra internet",
-        "instruct": "male, young adult, low pitch"
+        "instruct": "male, young adult, low pitch",
+        "semente": 3
       },
       "visual": {
         "altura": 1.02,
@@ -102,7 +105,8 @@
       "personalidade": "calma, prática, sabe demais; fala pouco e desvia de perguntas sobre ela",
       "voz": {
         "descricao": "mulher brasileira de 33 anos, voz calma, baixa e segura",
-        "instruct": "female, young adult, moderate pitch"
+        "instruct": "female, young adult, moderate pitch",
+        "semente": 1
       },
       "visual": {
         "altura": 0.95,
@@ -134,7 +138,7 @@
       },
       "etiqueta": "RÁDIO · PRODUÇÃO",
       "visual": {
-        "altura": 1.0,
+        "altura": 1,
         "corpo": "#1C2541",
         "cabeca": "#E9C9A8",
         "olhos": "sonolentos",
