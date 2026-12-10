@@ -274,9 +274,9 @@
             3
           ],
           "camera": [
-            3,
+            6.5,
             4.6,
-            25
+            24.0
           ],
           "movimento": "arco",
           "intensidade": 0.25
