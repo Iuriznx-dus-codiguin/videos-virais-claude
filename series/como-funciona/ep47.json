@@ -1678,13 +1678,15 @@
    "id": "f3",
    "quem": "tito",
    "texto": "Em 1948, um supermercado pediu uma máquina que lesse os produtos SOZINHA.",
-   "off": true
+   "off": true,
+   "semente": 103
   },
   {
    "id": "f4",
    "quem": "tito",
    "texto": "Na praia, Joseph Woodland desenhou na areia os pontos e traços do código MORSE.",
-   "off": true
+   "off": true,
+   "semente": 103
   },
   {
    "id": "f5",
