@@ -41,7 +41,8 @@
       "id": "f6",
       "quem": "thiago",
       "off": true,
-      "texto": "O Kauã, o influencer, quer nadar até aquele farol."
+      "texto": "O Kauã, o influencer, quer nadar até aquele farol.",
+      "semente": 203
     },
     {
       "id": "f7",
@@ -154,9 +155,9 @@
             8.4
           ],
           "olhando": [
-            -4.0,
-            2.0,
-            22.0
+            -4,
+            2,
+            22
           ],
           "expressao": "nervoso"
         },
@@ -166,33 +167,33 @@
             8.8
           ],
           "olhando": [
-            -4.0,
-            2.0,
-            22.0
+            -4,
+            2,
+            22
           ],
           "expressao": "serio"
         },
         "kaua": {
           "em": [
             2.9,
-            9.0
+            9
           ],
           "olhando": [
-            -4.0,
-            2.0,
-            22.0
+            -4,
+            2,
+            22
           ],
           "expressao": "bravo"
         },
         "marcela": {
           "em": [
             -3.6,
-            8.0
+            8
           ],
           "olhando": [
-            -4.0,
-            2.0,
-            22.0
+            -4,
+            2,
+            22
           ],
           "expressao": "serio"
         }
@@ -201,9 +202,9 @@
         {
           "quem": "thiago",
           "olhar": [
-            -4.0,
+            -4,
             2.6,
-            22.0
+            22
           ],
           "de": "f1:ABANDONAR"
         }
@@ -212,15 +213,15 @@
         {
           "tipo": "farol",
           "em": [
-            -16.0,
-            50.0
+            -16,
+            50
           ],
           "modo": "apagado"
         },
         {
           "tipo": "feixe_luz",
           "de": [
-            10.0,
+            10,
             4.34,
             -3.28
           ],
@@ -231,7 +232,7 @@
           "alt": 4.29,
           "largura": 0.09,
           "cor": "#FF2020",
-          "intensidade": 1.0
+          "intensidade": 1
         },
         {
           "tipo": "radio",
@@ -245,7 +246,7 @@
           "tipo": "mantimentos",
           "em": [
             7.9,
-            1.0
+            1
           ],
           "garrafas": 5,
           "pacotes": 0,
@@ -268,7 +269,7 @@
           ],
           "alt": 0.3,
           "raio": 0.5,
-          "altura": 2.0,
+          "altura": 2,
           "quantas": 20
         }
       ],
@@ -278,13 +279,13 @@
           "tipo": "drone",
           "alvo": [
             -0.4,
-            0.0,
-            11.0
+            0,
+            11
           ],
           "camera": [
             -0.4,
-            11.0,
-            -4.0
+            11,
+            -4
           ],
           "movimento": "descer",
           "intensidade": 0.3
@@ -307,11 +308,11 @@
           "alvo": [
             8.4,
             2.4,
-            -2.0
+            -2
           ],
           "camera": [
-            4.0,
-            3.0,
+            4,
+            3,
             8.4
           ],
           "movimento": "arco",
@@ -321,12 +322,12 @@
           "de": "f3",
           "tipo": "detalhe",
           "alvo": [
-            -16.0,
-            7.0,
-            50.0
+            -16,
+            7,
+            50
           ],
           "camera": [
-            -6.0,
+            -6,
             2.4,
             10.8
           ],
@@ -408,15 +409,15 @@
         {
           "tipo": "farol",
           "em": [
-            -16.0,
-            50.0
+            -16,
+            50
           ],
           "modo": "apagado"
         },
         {
           "tipo": "feixe_luz",
           "de": [
-            10.0,
+            10,
             4.34,
             -3.28
           ],
@@ -427,7 +428,7 @@
           "alt": 4.29,
           "largura": 0.09,
           "cor": "#FF2020",
-          "intensidade": 1.0
+          "intensidade": 1
         },
         {
           "tipo": "radio",
@@ -441,7 +442,7 @@
           "tipo": "mantimentos",
           "em": [
             7.9,
-            1.0
+            1
           ],
           "garrafas": 5,
           "pacotes": 0,
@@ -463,7 +464,7 @@
           "alvo": "thiago",
           "camera": [
             2.8,
-            2.0,
+            2,
             -0.9
           ],
           "movimento": "aproximar",
@@ -535,15 +536,15 @@
         {
           "tipo": "farol",
           "em": [
-            -16.0,
-            50.0
+            -16,
+            50
           ],
           "modo": "apagado"
         },
         {
           "tipo": "feixe_luz",
           "de": [
-            10.0,
+            10,
             4.34,
             -3.28
           ],
@@ -554,7 +555,7 @@
           "alt": 4.29,
           "largura": 0.09,
           "cor": "#FF2020",
-          "intensidade": 1.0
+          "intensidade": 1
         }
       ],
       "planos": [
@@ -609,7 +610,7 @@
         "lurdes": {
           "em": [
             -2.6,
-            8.0
+            8
           ],
           "olhando": [
             1.4,
@@ -624,16 +625,16 @@
             9.2
           ],
           "olhando": [
-            -16.0,
-            7.0,
-            50.0
+            -16,
+            7,
+            50
           ],
           "expressao": "determinado"
         },
         "marcela": {
           "em": [
             -4.2,
-            7.0
+            7
           ],
           "olhando": [
             1.4,
@@ -648,9 +649,9 @@
           "quem": "kaua",
           "faz": "apontar",
           "para": [
-            -16.0,
-            7.0,
-            50.0
+            -16,
+            7,
+            50
           ],
           "de": "f6:farol"
         },
@@ -701,8 +702,8 @@
         {
           "tipo": "farol",
           "em": [
-            -16.0,
-            50.0
+            -16,
+            50
           ],
           "modo": "apagado"
         }
@@ -737,14 +738,14 @@
           "de": "f8",
           "tipo": "detalhe",
           "alvo": [
-            -16.0,
-            7.0,
-            50.0
+            -16,
+            7,
+            50
           ],
           "camera": [
             -5.5,
             2.4,
-            11.0
+            11
           ],
           "movimento": "aproximar",
           "intensidade": 0.25
@@ -822,7 +823,7 @@
           "olhando": [
             7.9,
             0.3,
-            3.0
+            3
           ],
           "expressao": "nervoso"
         }
@@ -831,15 +832,15 @@
         {
           "tipo": "farol",
           "em": [
-            -16.0,
-            50.0
+            -16,
+            50
           ],
           "modo": "apagado"
         },
         {
           "tipo": "feixe_luz",
           "de": [
-            10.0,
+            10,
             4.34,
             -3.28
           ],
@@ -850,7 +851,7 @@
           "alt": 4.29,
           "largura": 0.09,
           "cor": "#FF2020",
-          "intensidade": 1.0
+          "intensidade": 1
         },
         {
           "tipo": "radio",
@@ -864,7 +865,7 @@
           "tipo": "mantimentos",
           "em": [
             7.9,
-            1.0
+            1
           ],
           "garrafas": 5,
           "pacotes": 0,
@@ -886,7 +887,7 @@
           "alvo": [
             7.9,
             0.35,
-            1.0
+            1
           ],
           "camera": [
             6.300000000000001,
@@ -959,7 +960,7 @@
           "olhando": [
             7.9,
             0.3,
-            1.0
+            1
           ],
           "expressao": "determinado"
         },
@@ -971,7 +972,7 @@
           "olhando": [
             4.1,
             2.6,
-            5.0
+            5
           ],
           "expressao": "determinado",
           "segura": "galhos"
@@ -1017,7 +1018,7 @@
           "faz": "andar",
           "para": [
             3.6,
-            0.0
+            0
           ],
           "de": "f14"
         },
@@ -1026,7 +1027,7 @@
           "olhar": [
             4.1,
             2.6,
-            5.0
+            5
           ],
           "de": "f15"
         }
@@ -1035,15 +1036,15 @@
         {
           "tipo": "farol",
           "em": [
-            -16.0,
-            50.0
+            -16,
+            50
           ],
           "modo": "apagado"
         },
         {
           "tipo": "feixe_luz",
           "de": [
-            10.0,
+            10,
             4.34,
             -3.28
           ],
@@ -1054,7 +1055,7 @@
           "alt": 4.29,
           "largura": 0.09,
           "cor": "#FF2020",
-          "intensidade": 1.0
+          "intensidade": 1
         },
         {
           "tipo": "radio",
@@ -1068,7 +1069,7 @@
           "tipo": "mantimentos",
           "em": [
             7.9,
-            1.0
+            1
           ],
           "garrafas": 5,
           "pacotes": 0,
@@ -1091,7 +1092,7 @@
           ],
           "alt": 0.3,
           "raio": 0.5,
-          "altura": 2.0,
+          "altura": 2,
           "quantas": 20
         }
       ],
@@ -1105,7 +1106,7 @@
             -8.4
           ],
           "camera": [
-            5.0,
+            5,
             1.2,
             -1.6
           ],
@@ -1117,14 +1118,14 @@
           "de": "f12",
           "tipo": "medio",
           "alvo": [
-            8.0,
+            8,
             0.8,
             0.2
           ],
           "camera": [
             7.300000000000001,
             2.4,
-            5.0
+            5
           ],
           "movimento": "travelling",
           "intensidade": 0.25
@@ -1252,7 +1253,7 @@
           ],
           "olhando": [
             5.4,
-            1.0,
+            1,
             0.6
           ],
           "expressao": "determinado",
@@ -1278,7 +1279,7 @@
           "olhando": [
             7.9,
             0.3,
-            1.0
+            1
           ],
           "expressao": "feliz"
         }
@@ -1309,15 +1310,15 @@
         {
           "tipo": "farol",
           "em": [
-            -16.0,
-            50.0
+            -16,
+            50
           ],
           "modo": "apagado"
         },
         {
           "tipo": "feixe_luz",
           "de": [
-            10.0,
+            10,
             4.34,
             -3.28
           ],
@@ -1328,7 +1329,7 @@
           "alt": 4.29,
           "largura": 0.09,
           "cor": "#FF2020",
-          "intensidade": 1.0
+          "intensidade": 1
         },
         {
           "tipo": "radio",
@@ -1342,7 +1343,7 @@
           "tipo": "mantimentos",
           "em": [
             7.9,
-            1.0
+            1
           ],
           "garrafas": 5,
           "pacotes": 0,
@@ -1383,7 +1384,7 @@
           "camera": [
             6.2,
             2.2,
-            5.0
+            5
           ],
           "movimento": "arco",
           "intensidade": 0.25,
@@ -1393,7 +1394,7 @@
           "de": "f17",
           "tipo": "aberto",
           "alvo": [
-            6.0,
+            6,
             1.2,
             0.6
           ],
@@ -1411,7 +1412,7 @@
           "alvo": [
             7.9,
             0.35,
-            1.0
+            1
           ],
           "camera": [
             6.300000000000001,
@@ -1427,7 +1428,7 @@
           "de": "f17",
           "ate": "f18",
           "efeito": "chuva",
-          "intensidade": 1.0
+          "intensidade": 1
         }
       ],
       "manchetes": [
@@ -1474,8 +1475,8 @@
           ],
           "olhando": [
             8.3,
-            1.0,
-            -1.0
+            1,
+            -1
           ],
           "expressao": "feliz"
         },
@@ -1487,7 +1488,7 @@
           "olhando": [
             8.3,
             2.4,
-            -1.0
+            -1
           ],
           "expressao": "aliviado"
         },
@@ -1515,7 +1516,7 @@
           "faz": "andar",
           "para": [
             8.3,
-            -1.0
+            -1
           ],
           "de": "inicio"
         },
@@ -1532,7 +1533,7 @@
         {
           "quem": "lurdes",
           "olhar": [
-            10.0,
+            10,
             4.34,
             -3.28
           ],
@@ -1546,7 +1547,7 @@
         {
           "quem": "thiago",
           "olhar": [
-            10.0,
+            10,
             4.34,
             -3.28
           ],
@@ -1567,15 +1568,15 @@
         {
           "tipo": "farol",
           "em": [
-            -16.0,
-            50.0
+            -16,
+            50
           ],
           "modo": "apagado"
         },
         {
           "tipo": "feixe_luz",
           "de": [
-            10.0,
+            10,
             4.34,
             -3.28
           ],
@@ -1586,7 +1587,7 @@
           "alt": 4.29,
           "largura": 0.09,
           "cor": "#FF2020",
-          "intensidade": 1.0
+          "intensidade": 1
         },
         {
           "tipo": "radio",
@@ -1600,7 +1601,7 @@
           "tipo": "mantimentos",
           "em": [
             7.9,
-            1.0
+            1
           ],
           "garrafas": 5,
           "pacotes": 0,
@@ -1623,7 +1624,7 @@
           ],
           "alt": 0.3,
           "raio": 0.5,
-          "altura": 2.0,
+          "altura": 2,
           "quantas": 20
         }
       ],
@@ -1652,7 +1653,7 @@
           "camera": [
             8.34,
             2.3,
-            -4.0
+            -4
           ],
           "movimento": "aproximar",
           "intensidade": 0.2
@@ -1661,13 +1662,13 @@
           "de": "f19:luz",
           "tipo": "detalhe",
           "alvo": [
-            10.0,
+            10,
             4.34,
             -3.28
           ],
           "camera": [
-            9.0,
-            3.0,
+            9,
+            3,
             0.8
           ],
           "movimento": "zoom_rapido",
@@ -1729,7 +1730,7 @@
           "ate": "f19:fim+0.2",
           "efeito": "circular",
           "alvo": [
-            10.0,
+            10,
             4.34,
             -3.28
           ],
