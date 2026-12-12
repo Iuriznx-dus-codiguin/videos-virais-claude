@@ -835,7 +835,8 @@
     "freios no fim"
    ],
    "gancho": "Depois da primeira subida, ela não tem motor nenhum.",
-   "status": "roteiro"
+   "status": "produzido",
+   "dia": "2026-12-13"
   },
   {
    "n": 49,
@@ -852,7 +853,7 @@
    ],
    "gancho": "A primeira radiografia foi da mão da esposa dele, com a aliança.",
    "estilo": "fato impossível",
-   "status": "pendente"
+   "status": "roteiro"
   },
   {
    "n": 50,
