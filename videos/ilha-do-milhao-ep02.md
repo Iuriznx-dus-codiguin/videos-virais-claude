@@ -20,7 +20,7 @@ Um reality numa ilha deserta valendo 1 milhão de reais: na primeira madrugada, 
 
 ILHA DO MILHÃO · Dia 2/7: O rádio mudo
 
-Quebrava a câmera ou pedia ajuda pra ela? Segue o perfil pra não perder a dia 3.
+Quebrava a câmera ou pedia ajuda pra ela? Segue o perfil pra não perder o dia 3.
 
 #ilhadomilhao #ilhadeserta #sobrevivencia #reality #animacao
 
