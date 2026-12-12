@@ -510,7 +510,7 @@
             -3.09
           ],
           "alt": 4.29,
-          "largura": 0.16,
+          "largura": 0.3,
           "cor": "#FF2020",
           "intensidade": 1.0
         },
@@ -526,7 +526,7 @@
             -6.89
           ],
           "alt": 4.85,
-          "largura": 0.16,
+          "largura": 0.3,
           "cor": "#FF2020",
           "intensidade": 1.0,
           "aparece": "f4:árvores"
@@ -543,7 +543,7 @@
             -4.06
           ],
           "alt": 5.2,
-          "largura": 0.16,
+          "largura": 0.3,
           "cor": "#FF2020",
           "intensidade": 1.0,
           "aparece": "f4:árvores+0.4"
@@ -560,7 +560,7 @@
             -6.95
           ],
           "alt": 5.9,
-          "largura": 0.16,
+          "largura": 0.3,
           "cor": "#FF2020",
           "intensidade": 1.0,
           "aparece": "f4:conta"
@@ -577,7 +577,7 @@
             -10.33
           ],
           "alt": 6.25,
-          "largura": 0.16,
+          "largura": 0.3,
           "cor": "#FF2020",
           "intensidade": 1.0,
           "aparece": "f4:conta+0.3"
@@ -594,7 +594,7 @@
             2.45
           ],
           "alt": 4.71,
-          "largura": 0.16,
+          "largura": 0.3,
           "cor": "#FF2020",
           "intensidade": 1.0,
           "aparece": "f4:conta+0.6"
@@ -611,7 +611,7 @@
             -5.41
           ],
           "alt": 4.99,
-          "largura": 0.16,
+          "largura": 0.3,
           "cor": "#FF2020",
           "intensidade": 1.0,
           "aparece": "f4:conta+0.9"
@@ -628,7 +628,7 @@
             -7.95
           ],
           "alt": 5.55,
-          "largura": 0.16,
+          "largura": 0.3,
           "cor": "#FF2020",
           "intensidade": 1.0,
           "aparece": "f4:QUARENTA"
@@ -639,14 +639,14 @@
           "de": "f4",
           "tipo": "aberto",
           "alvo": [
-            1.0,
-            3.6,
-            -5.0
+            0.4,
+            5.0,
+            -6.0
           ],
           "camera": [
-            1.6,
-            2.6,
-            7.0
+            1.4,
+            2.4,
+            8.5
           ],
           "movimento": "travelling",
           "intensidade": -0.25,
@@ -1169,7 +1169,7 @@
           "alvo": "kaua",
           "camera": [
             0.4,
-            2.2,
+            1.7,
             17.8
           ],
           "movimento": "travelling",
@@ -1178,12 +1178,12 @@
         },
         {
           "de": "f10",
-          "tipo": "medio",
+          "tipo": "aberto",
           "alvo": "thiago",
           "camera": [
-            -1.0,
-            1.8,
-            16.7
+            0.4,
+            2.2,
+            18.6
           ],
           "movimento": "aproximar",
           "intensidade": 0.2
@@ -1463,8 +1463,8 @@
         },
         "kaua": {
           "em": [
-            -6.2,
-            8.6
+            -8.5,
+            10.5
           ],
           "olhando": [
             -5.8,
@@ -1569,12 +1569,16 @@
       "planos": [
         {
           "de": "f14",
-          "tipo": "medio",
-          "alvo": "lurdes",
+          "tipo": "aberto",
+          "alvo": [
+            -1.4,
+            1.4,
+            12.4
+          ],
           "camera": [
-            -0.8,
-            2.0,
-            16.6
+            1.4,
+            2.6,
+            18.6
           ],
           "movimento": "arco",
           "intensidade": 0.2,
