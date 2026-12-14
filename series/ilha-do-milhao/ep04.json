@@ -192,8 +192,8 @@
         },
         "marcela": {
           "em": [
-            -2.4,
-            9.6
+            0.6,
+            6.4
           ],
           "olhando": [
             -16.0,
@@ -292,14 +292,14 @@
           "de": "inicio",
           "tipo": "geral",
           "alvo": [
-            2.4,
-            1.6,
-            3.6
+            2.6,
+            2.0,
+            2.6
           ],
           "camera": [
-            5.0,
-            7.5,
-            19.5
+            3.2,
+            3.4,
+            17.0
           ],
           "movimento": "arco",
           "intensidade": 0.2
@@ -368,24 +368,60 @@
       "id": "abrigo",
       "de": "f2",
       "personagens": {},
-      "objetos": [],
+      "objetos": [
+        {
+          "tipo": "fogueira",
+          "em": [
+            0.25,
+            0.55
+          ],
+          "escala": 0.45,
+          "fogo": "chamas"
+        },
+        {
+          "tipo": "particulas",
+          "particula": "fagulhas",
+          "em": [
+            0.25,
+            0.55
+          ],
+          "alt": 0.2,
+          "raio": 0.3,
+          "altura": 1.4,
+          "quantas": 12
+        }
+      ],
       "planos": [
         {
           "de": "f2",
           "tipo": "aberto",
           "alvo": [
             0.0,
-            1.5,
-            0.3
+            1.1,
+            -1.3
           ],
           "camera": [
-            -2.6,
-            2.1,
-            7.6
+            0.0,
+            1.3,
+            2.4
           ],
-          "movimento": "arco",
-          "intensidade": 0.2,
+          "movimento": "aproximar",
+          "intensidade": 0.25,
           "transicao": "chicote"
+        }
+      ],
+      "efeitos": [
+        {
+          "de": "f2:abrigo",
+          "ate": "f2:abrigo+0.5",
+          "efeito": "relampago"
+        }
+      ],
+      "sons": [
+        {
+          "de": "f2:abrigo",
+          "som": "trovao",
+          "volume": 0.3
         }
       ],
       "manchetes": [
@@ -845,7 +881,7 @@
           "alvo": "lurdes",
           "texto": "DONA LURDES · 61 ANOS",
           "de": "f9:Lurdes",
-          "ate": "f9:raízes",
+          "ate": "f9:galho",
           "altura": 0.72
         }
       ],
@@ -865,7 +901,7 @@
       "luz": "noite",
       "ambiente": "selva",
       "id": "acende",
-      "de": "f9:figueira",
+      "de": "f9:raízes",
       "personagens": {
         "lurdes": {
           "em": [
@@ -942,13 +978,17 @@
       ],
       "planos": [
         {
-          "de": "f9:figueira",
+          "de": "f9:raízes",
           "tipo": "medio",
-          "alvo": "lurdes",
+          "alvo": [
+            0.25,
+            0.7,
+            0.45
+          ],
           "camera": [
-            0.9,
-            1.3,
-            3.1
+            0.85,
+            1.05,
+            3.3
           ],
           "movimento": "aproximar",
           "intensidade": 0.2
@@ -980,7 +1020,7 @@
       ],
       "manchetes": [
         {
-          "de": "f9:figueira",
+          "de": "f9:raízes",
           "ate": "f10",
           "texto": "FOGO *NAS RAÍZES*",
           "cor": "#2FD27A"
@@ -991,7 +1031,7 @@
         }
       ],
       "relogio": {
-        "de": "f9:figueira",
+        "de": "f9:raízes",
         "hora": "22:09"
       },
       "sons": [
@@ -1258,18 +1298,6 @@
             50.0
           ],
           "expressao": "medo"
-        },
-        "thiago": {
-          "em": [
-            -2.4,
-            -2.3
-          ],
-          "olhando": [
-            -16.0,
-            3.0,
-            50.0
-          ],
-          "expressao": "medo"
         }
       },
       "acoes": [
@@ -1295,9 +1323,9 @@
           "tipo": "close",
           "alvo": "kaua",
           "camera": [
-            -2.26,
+            -4.4,
             2.8,
-            1.03
+            1.32
           ],
           "movimento": "aproximar",
           "intensidade": 0.2
@@ -1341,23 +1369,10 @@
           "expressao": "determinado",
           "escala": 0.75
         },
-        "marcela": {
-          "em": [
-            -1.8,
-            -0.5
-          ],
-          "olhando": [
-            0.25,
-            0.3,
-            0.55
-          ],
-          "expressao": "cansado",
-          "escala": 0.75
-        },
         "kaua": {
           "em": [
-            1.9,
-            -0.3
+            1.5,
+            -1.1
           ],
           "olhando": [
             0.25,
@@ -1369,11 +1384,6 @@
         }
       },
       "acoes": [
-        {
-          "quem": "marcela",
-          "faz": "sentar",
-          "de": "inicio"
-        },
         {
           "quem": "kaua",
           "faz": "sentar",
@@ -1435,11 +1445,15 @@
         {
           "de": "f16",
           "tipo": "medio",
-          "alvo": "lurdes",
-          "camera": [
+          "alvo": [
+            0.25,
             0.75,
-            1.25,
-            -1.3
+            0.95
+          ],
+          "camera": [
+            -1.5,
+            1.35,
+            -1.25
           ],
           "movimento": "aproximar",
           "intensidade": 0.2
@@ -1487,8 +1501,8 @@
       "personagens": {
         "thiago": {
           "em": [
-            -0.5,
-            1.0
+            -1.6,
+            -1.4
           ],
           "olhando": [
             0.8,
@@ -1499,8 +1513,8 @@
         },
         "lurdes": {
           "em": [
-            2.1,
-            0.7
+            1.4,
+            -2.6
           ],
           "olhando": [
             0.8,
@@ -1511,8 +1525,8 @@
         },
         "kaua": {
           "em": [
-            1.0,
-            -3.0
+            -0.6,
+            -2.8
           ],
           "olhando": [
             0.8,
@@ -1523,7 +1537,7 @@
         },
         "marcela": {
           "em": [
-            -1.6,
+            3.0,
             -1.9
           ],
           "olhando": [
@@ -1558,9 +1572,9 @@
         {
           "quem": "lurdes",
           "olhar": [
-            -1.35,
+            1.4,
             2.4,
-            3.1
+            1.0
           ],
           "de": "f19"
         }
@@ -1592,9 +1606,9 @@
           "de": "f17",
           "tipo": "geral",
           "alvo": [
-            0.6,
             0.8,
-            -0.5
+            0.8,
+            -0.9
           ],
           "camera": [
             1.2,
@@ -1610,9 +1624,9 @@
           "tipo": "medio",
           "alvo": "kaua",
           "camera": [
-            3.59,
-            1.9,
-            -0.5
+            1.29,
+            1.7,
+            0.03
           ],
           "movimento": "aproximar",
           "intensidade": 0.2
@@ -1638,9 +1652,9 @@
           "tipo": "medio",
           "alvo": "lurdes",
           "camera": [
-            -1.35,
+            1.4,
             2.4,
-            3.1
+            1.0
           ],
           "movimento": "arco",
           "intensidade": 0.15
@@ -1844,7 +1858,7 @@
         {
           "quem": "marcela",
           "expressao": "medo",
-          "de": "f22:FÁBIO"
+          "de": "f22:responde+0.6"
         },
         {
           "quem": "thiago",
@@ -1866,6 +1880,15 @@
           "modo": "apagado"
         }
       ],
+      "insercoes": [
+        {
+          "de": "f22",
+          "ate": "f22:responde+0.55",
+          "tipo": "radio",
+          "titulo": "RÁDIO ESCONDIDO",
+          "quem": "marcela"
+        }
+      ],
       "planos": [
         {
           "de": "f21",
@@ -1882,15 +1905,19 @@
         },
         {
           "de": "f21:rádio",
-          "tipo": "medio",
-          "alvo": "marcela",
+          "tipo": "americano",
+          "alvo": [
+            -5.0,
+            1.6,
+            9.4
+          ],
           "camera": [
-            -7.72,
-            2.75,
-            12.73
+            -8.09,
+            2.3,
+            12.81
           ],
           "movimento": "zoom_rapido",
-          "intensidade": 0.25
+          "intensidade": 0.2
         },
         {
           "de": "f22",
@@ -1905,7 +1932,7 @@
           "intensidade": 0.15
         },
         {
-          "de": "f22:FÁBIO",
+          "de": "f22:responde+0.6",
           "tipo": "close",
           "alvo": "marcela",
           "camera": [
@@ -1934,13 +1961,6 @@
           "de": "f21",
           "ate": "fim",
           "efeito": "barras"
-        },
-        {
-          "de": "f21:rádio+0.2",
-          "ate": "f21:fim",
-          "efeito": "circular",
-          "alvo": "marcela",
-          "cor": "#FFD60A"
         }
       ],
       "manchetes": [
@@ -1970,7 +1990,7 @@
           "volume": 0.2
         },
         {
-          "de": "f22:FÁBIO",
+          "de": "f22:responde+0.6",
           "som": "impacto",
           "volume": 0.45
         }
