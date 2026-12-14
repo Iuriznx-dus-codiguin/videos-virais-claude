@@ -20,7 +20,7 @@ Um reality numa ilha deserta valendo 1 milhão de reais: na primeira madrugada, 
 
 ILHA DO MILHÃO · Dia 3/7: As câmeras
 
-Obedecia o Fábio ou ficava na praia? Segue o perfil pra não perder a dia 4.
+Obedecia o Fábio ou ficava na praia? Segue o perfil pra não perder o dia 4.
 
 #ilhadomilhao #ilhadeserta #sobrevivencia #reality #animacao
 
