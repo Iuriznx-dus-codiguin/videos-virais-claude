@@ -134,7 +134,8 @@
       "personalidade": "sorridente na TV, controlador fora dela; aprende a pedir ajuda",
       "voz": {
         "descricao": "homem brasileiro de 50 anos, voz grave e redonda de apresentador de TV",
-        "instruct": "male, middle-aged, low pitch"
+        "instruct": "male, middle-aged, low pitch",
+        "semente": 1
       },
       "etiqueta": "RÁDIO · PRODUÇÃO",
       "visual": {
