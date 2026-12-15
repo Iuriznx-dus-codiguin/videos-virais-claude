@@ -853,7 +853,8 @@
    ],
    "gancho": "A primeira radiografia foi da mão da esposa dele, com a aliança.",
    "estilo": "fato impossível",
-   "status": "roteiro"
+   "status": "produzido",
+   "dia": "2026-12-15"
   },
   {
    "n": 50,
@@ -869,7 +870,7 @@
     "ralo"
    ],
    "gancho": "O cano da pia é torto de propósito: a água parada na curva segura o cheiro do esgoto.",
-   "status": "pendente"
+   "status": "roteiro"
   },
   {
    "n": 51,
