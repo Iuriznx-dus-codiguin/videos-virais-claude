@@ -1018,6 +1018,341 @@
    ],
    "gancho": "Sem a hélice do rabo, o helicóptero giraria feito pião.",
    "status": "pendente"
+  },
+  {
+   "n": 60,
+   "id": "fosforo",
+   "nome": "Fósforo",
+   "curto": "FÓSFORO",
+   "framework": "laboratorio",
+   "invencao": "John Walker, Inglaterra, 1826 (fósforo de atrito, descoberto por acidente); o fósforo de segurança, que só acende na caixinha, é sueco (irmãos Lundström, 1855)",
+   "conceitos": [
+    "atrito que esquenta",
+    "fósforo vermelho na lixa da caixa",
+    "cabeça com o que alimenta o fogo",
+    "palito que mantém a chama"
+   ],
+   "gancho": "O fósforo de segurança não acende sozinho: metade do fogo está na lixa da caixinha.",
+   "estilo": "dúvida comum",
+   "status": "pendente"
+  },
+  {
+   "n": 61,
+   "id": "estrada",
+   "nome": "Estrada asfaltada",
+   "curto": "ESTRADA",
+   "framework": "voce_constroi",
+   "invencao": "Estradas romanas em camadas; estrada de brita compactada de John McAdam (Escócia, começo do século XIX) e o asfalto por cima depois",
+   "conceitos": [
+    "camadas de brita",
+    "asfalto que cola as pedras",
+    "pista mais alta no meio para a chuva escorrer",
+    "valetas de drenagem"
+   ],
+   "gancho": "A estrada é mais alta no meio de propósito: a chuva escorre para os lados.",
+   "status": "pendente"
+  },
+  {
+   "n": 62,
+   "id": "cafe-espresso",
+   "nome": "Máquina de café espresso",
+   "curto": "ESPRESSO",
+   "framework": "laboratorio",
+   "invencao": "Angelo Moriondo, Turim, Itália, patente de 1884; Luigi Bezzera e Desiderio Pavoni fizeram a de xícara única (1901-1905)",
+   "conceitos": [
+    "água quente empurrada com força",
+    "pó bem apertado",
+    "crema",
+    "pressão bem maior que a do ar"
+   ],
+   "gancho": "Espresso não é um tipo de café mais forte: é o jeito de fazer, rápido, com água empurrada pelo pó.",
+   "estilo": "mito",
+   "status": "pendente"
+  },
+  {
+   "n": 63,
+   "id": "usina-nuclear",
+   "nome": "Usina nuclear",
+   "curto": "NUCLEAR",
+   "framework": "voce_constroi",
+   "invencao": "Primeiro reator: Chicago, 1942; primeira usina ligada à rede: Obninsk (URSS), 1954; Angra 1 começou em 1985",
+   "conceitos": [
+    "urânio que esquenta a água",
+    "barras de controle",
+    "vapor que gira a turbina",
+    "prédio de contenção",
+    "torre de resfriamento"
+   ],
+   "gancho": "No fundo, a usina nuclear é uma chaleira gigante: o urânio só serve para ferver água.",
+   "status": "pendente"
+  },
+  {
+   "n": 64,
+   "id": "lava-loucas",
+   "nome": "Lava-louças",
+   "curto": "LAVA-LOUÇAS",
+   "framework": "laboratorio",
+   "invencao": "Josephine Cochrane, EUA, patente de 1886 (queria parar de ver a louça fina lascar nas mãos de quem lavava)",
+   "conceitos": [
+    "braço que gira com jatos",
+    "água quente com detergente",
+    "cestos que seguram a louça",
+    "resistência que seca"
+   ],
+   "gancho": "Ela foi inventada por uma mulher que nem lavava a louça: queria que parassem de lascar a dela.",
+   "estilo": "dúvida comum",
+   "status": "pendente"
+  },
+  {
+   "n": 65,
+   "id": "submarino",
+   "nome": "Submarino",
+   "curto": "SUBMARINO",
+   "framework": "voce_constroi",
+   "invencao": "Cornelis Drebbel, 1620 (barco a remo que andava submerso no Tâmisa); submarinos modernos no fim do século XIX",
+   "conceitos": [
+    "tanques de lastro que enchem de água",
+    "ar comprimido que esvazia os tanques",
+    "casco grosso contra a pressão",
+    "periscópio"
+   ],
+   "gancho": "Para subir, o submarino não usa motor: ele sopra ar nos tanques e vira uma boia.",
+   "status": "pendente"
+  },
+  {
+   "n": 66,
+   "id": "cartao-aproximacao",
+   "nome": "Cartão por aproximação",
+   "curto": "CARTÃO",
+   "framework": "laboratorio",
+   "invencao": "Cartão com chip: Roland Moreno, França, 1974; o pagamento por aproximação usa a ideia das etiquetas de rádio (RFID) dos anos 1970-80",
+   "conceitos": [
+    "antena enrolada dentro do cartão",
+    "a maquininha manda energia pelo ar",
+    "chip que responde com um código",
+    "só funciona bem pertinho"
+   ],
+   "gancho": "O cartão não tem bateria: quem dá energia para ele é a própria maquininha.",
+   "estilo": "dúvida comum",
+   "status": "pendente"
+  },
+  {
+   "n": 67,
+   "id": "poco-artesiano",
+   "nome": "Poço artesiano",
+   "curto": "POÇO",
+   "framework": "voce_constroi",
+   "invencao": "Poços cavados há milhares de anos; o nome vem de Artois, na França, onde no século XII a água jorrava sozinha",
+   "conceitos": [
+    "água guardada entre as rochas",
+    "cano de revestimento",
+    "filtro no fundo",
+    "bomba submersa",
+    "tampa de proteção"
+   ],
+   "gancho": "No poço artesiano de verdade, a água sobe sozinha: ela está apertada entre camadas de rocha.",
+   "status": "pendente"
+  },
+  {
+   "n": 68,
+   "id": "panela-antiaderente",
+   "nome": "Panela antiaderente",
+   "curto": "TEFLON",
+   "framework": "laboratorio",
+   "invencao": "Roy Plunkett descobriu o teflon por acidente na DuPont, EUA, 1938; Marc Grégoire fez a primeira frigideira antiaderente na França, 1954 (ideia da esposa, Colette)",
+   "conceitos": [
+    "teflon, onde nada gruda",
+    "fundo áspero que segura o teflon",
+    "camadas",
+    "não pode esquentar vazia"
+   ],
+   "gancho": "Se nada gruda no teflon... como grudaram o teflon na panela?",
+   "estilo": "fato impossível",
+   "status": "pendente"
+  },
+  {
+   "n": 69,
+   "id": "telhado",
+   "nome": "Telhado",
+   "curto": "TELHADO",
+   "framework": "voce_constroi",
+   "invencao": "Telhas de barro há milhares de anos; calhas, mantas e forros vieram com o tempo",
+   "conceitos": [
+    "inclinação para a água escorrer",
+    "telhas sobrepostas",
+    "calha",
+    "manta embaixo das telhas",
+    "cumeeira"
+   ],
+   "gancho": "A telha de cima sempre fica por cima da de baixo: é assim que a chuva escorre sem entrar.",
+   "status": "pendente"
+  },
+  {
+   "n": 70,
+   "id": "marca-passo",
+   "nome": "Marca-passo",
+   "curto": "MARCA-PASSO",
+   "framework": "laboratorio",
+   "invencao": "Rune Elmqvist e Åke Senning, Suécia, 1958 (o primeiro implantado, no paciente Arne Larsson); Wilson Greatbatch, EUA, 1960",
+   "conceitos": [
+    "o coração bate com choquinhos elétricos",
+    "bateria que dura anos",
+    "fio que vai até o coração",
+    "só dá o choque quando o coração atrasa"
+   ],
+   "gancho": "O primeiro paciente com marca-passo viveu mais que o médico e o inventor do aparelho.",
+   "estilo": "fato impossível",
+   "status": "pendente"
+  },
+  {
+   "n": 71,
+   "id": "predio-terremoto",
+   "nome": "Prédio à prova de terremoto",
+   "curto": "TERREMOTO",
+   "framework": "voce_constroi",
+   "invencao": "Isolamento de base e amortecedores desenvolvidos a partir dos anos 1970-80 (Japão, Nova Zelândia, Taiwan)",
+   "conceitos": [
+    "estrutura que dobra sem quebrar",
+    "base em cima de borrachas",
+    "amortecedor de massa no topo",
+    "travamento em X"
+   ],
+   "gancho": "No alto do Taipei 101 tem uma bola de aço de 660 toneladas que balança ao contrário do prédio.",
+   "status": "pendente"
+  },
+  {
+   "n": 72,
+   "id": "fone-cancelamento",
+   "nome": "Fone com cancelamento de ruído",
+   "curto": "FONE",
+   "framework": "laboratorio",
+   "invencao": "Amar Bose teve a ideia num voo em 1978, com fones que não abafavam o barulho; os primeiros foram para pilotos nos anos 1980",
+   "conceitos": [
+    "microfone que ouve o barulho de fora",
+    "onda ao contrário",
+    "uma onda apaga a outra",
+    "chip rápido"
+   ],
+   "gancho": "Para fazer silêncio, o fone toca MAIS som: um barulho ao contrário que apaga o de fora.",
+   "estilo": "fato impossível",
+   "status": "pendente"
+  },
+  {
+   "n": 73,
+   "id": "rede-eletrica",
+   "nome": "Rede elétrica",
+   "curto": "ENERGIA",
+   "framework": "voce_constroi",
+   "invencao": "Primeiras redes com Edison (1882, corrente contínua) e Tesla e Westinghouse (corrente alternada, anos 1890)",
+   "conceitos": [
+    "fio comprido esquenta e perde energia",
+    "alta tensão nas torres",
+    "transformador que abaixa a tensão",
+    "poste e fio até a casa"
+   ],
+   "gancho": "A energia viaja nas torres com milhares de volts e só baixa para 127 ou 220 no transformador do poste.",
+   "status": "pendente"
+  },
+  {
+   "n": 74,
+   "id": "air-fryer",
+   "nome": "Air fryer",
+   "curto": "AIR FRYER",
+   "framework": "laboratorio",
+   "invencao": "Fred van der Weij, Holanda; lançada pela Philips em 2010",
+   "conceitos": [
+    "resistência que esquenta o ar",
+    "ventilador que faz o ar girar",
+    "cesto furado",
+    "pouco óleo só na superfície"
+   ],
+   "gancho": "A air fryer não frita nada: ela é um forninho com um ventilador muito forte.",
+   "estilo": "mito",
+   "status": "pendente"
+  },
+  {
+   "n": 75,
+   "id": "piscina",
+   "nome": "Piscina",
+   "curto": "PISCINA",
+   "framework": "voce_constroi",
+   "invencao": "Banhos públicos desde a Roma antiga; piscinas com filtro e cloro a partir do começo do século XX",
+   "conceitos": [
+    "filtro de areia",
+    "bomba que faz a água circular",
+    "cloro",
+    "ralo de fundo",
+    "borda que recolhe a sujeira de cima"
+   ],
+   "gancho": "Água parada fica verde em poucos dias: a piscina só fica azul porque passa pelo filtro todo dia.",
+   "status": "pendente"
+  },
+  {
+   "n": 76,
+   "id": "detector-de-metais",
+   "nome": "Detector de metais",
+   "curto": "DETECTOR",
+   "framework": "laboratorio",
+   "invencao": "Gerhard Fischer patenteou o detector portátil nos EUA em 1931; antes, em 1881, Graham Bell improvisou um para achar a bala no presidente Garfield",
+   "conceitos": [
+    "bobina que cria um campo magnético",
+    "o metal responde com outro campo",
+    "o aparelho ouve a resposta e apita",
+    "por que plástico não apita"
+   ],
+   "gancho": "Em 1881, Graham Bell tentou achar a bala no presidente americano com um detector. Não achou: a cama tinha molas de metal.",
+   "estilo": "dúvida comum",
+   "status": "pendente"
+  },
+  {
+   "n": 77,
+   "id": "satelite",
+   "nome": "Satélite",
+   "curto": "SATÉLITE",
+   "framework": "voce_constroi",
+   "invencao": "Sputnik 1, URSS, 1957; o primeiro satélite brasileiro, o SCD-1, subiu em 1993",
+   "conceitos": [
+    "cair sem nunca chegar ao chão",
+    "velocidade de uns 28 mil km/h",
+    "painéis solares",
+    "antena virada para a Terra",
+    "lado quente e lado frio"
+   ],
+   "gancho": "Um satélite está caindo o tempo todo: ele só é tão rápido que o chão vai fugindo de baixo dele.",
+   "status": "pendente"
+  },
+  {
+   "n": 78,
+   "id": "fralda",
+   "nome": "Fralda descartável",
+   "curto": "FRALDA",
+   "framework": "laboratorio",
+   "invencao": "Marion Donovan, EUA, 1946 (a primeira capa à prova de vazamento foi feita com uma cortina de chuveiro); o gel superabsorvente entrou nos anos 1980",
+   "conceitos": [
+    "gel que vira geleia com água",
+    "camada que deixa passar e não volta",
+    "elásticos nas pernas",
+    "fita que fecha"
+   ],
+   "gancho": "O pozinho de dentro da fralda segura muitas vezes o próprio peso em água.",
+   "estilo": "fato impossível",
+   "status": "pendente"
+  },
+  {
+   "n": 79,
+   "id": "churrasqueira",
+   "nome": "Churrasqueira",
+   "curto": "CHURRAS",
+   "framework": "voce_constroi",
+   "invencao": "Fogo de chão dos tropeiros e gaúchos; churrasqueira de tijolo com chaminé se espalhou pelas casas no século XX",
+   "conceitos": [
+    "braseiro embaixo da grelha",
+    "chaminé que puxa a fumaça",
+    "altura da grelha",
+    "tijolo que guarda o calor"
+   ],
+   "gancho": "A chaminé puxa a fumaça sozinha: o ar quente sobe e arrasta a fumaça junto.",
+   "status": "pendente"
   }
  ]
 }
