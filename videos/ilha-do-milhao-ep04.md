@@ -20,7 +20,7 @@ Um reality numa ilha deserta valendo 1 milhão de reais, e a produção sumiu. N
 
 ILHA DO MILHÃO · Dia 4/7: A tempestade
 
-Contava pros outros ou fingia que não viu? Segue o perfil pra não perder a dia 5.
+Contava pros outros ou fingia que não viu? Segue o perfil pra não perder o dia 5.
 
 #ilhadomilhao #tempestade #ilhadeserta #sobrevivencia #animacao
 
