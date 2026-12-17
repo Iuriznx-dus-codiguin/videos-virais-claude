@@ -870,7 +870,8 @@
     "ralo"
    ],
    "gancho": "O cano da pia é torto de propósito: a água parada na curva segura o cheiro do esgoto.",
-   "status": "roteiro"
+   "status": "produzido",
+   "dia": "2026-12-17"
   },
   {
    "n": 51,
@@ -886,7 +887,7 @@
     "portas e plataforma"
    ],
    "gancho": "O primeiro metrô do mundo era puxado por locomotiva a vapor, debaixo da terra.",
-   "status": "pendente"
+   "status": "roteiro"
   },
   {
    "n": 52,

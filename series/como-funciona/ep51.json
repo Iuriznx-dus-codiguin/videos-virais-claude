@@ -258,7 +258,7 @@
      0.341,
      -0.111
     ],
-    "cor": "#FFB74D"
+    "cor": "#BCAAA4"
    },
    {
     "id": "predio1",
@@ -1029,6 +1029,23 @@
     "oculta": true
    },
    {
+    "id": "terceiro_ponta",
+    "forma": "caixa",
+    "tam": [
+     0.02,
+     0.0072,
+     0.0082
+    ],
+    "pos": [
+     0.1,
+     0,
+     0
+    ],
+    "cor": "#FFB300",
+    "pai": "terceiro",
+    "sem_contorno": true
+   },
+   {
     "id": "trecho_a",
     "forma": "caixa",
     "tam": [
@@ -1247,7 +1264,7 @@
     "pos": [
      0.09,
      0.084,
-     0.06
+     0.088
     ],
     "cor": "#E53935",
     "oculta": true
@@ -1726,7 +1743,39 @@
      0.2,
      -0.116
     ],
-    "cor": "#B0BEC5",
+    "cor": "#37474F",
+    "oculta": true
+   },
+   {
+    "id": "poco_e",
+    "forma": "caixa",
+    "tam": [
+     0.005,
+     0.1,
+     0.12
+    ],
+    "pos": [
+     -0.2975,
+     0.2,
+     -0.06
+    ],
+    "cor": "#90A4AE",
+    "oculta": true
+   },
+   {
+    "id": "poco_d",
+    "forma": "caixa",
+    "tam": [
+     0.005,
+     0.1,
+     0.12
+    ],
+    "pos": [
+     -0.2525,
+     0.2,
+     -0.06
+    ],
+    "cor": "#90A4AE",
     "oculta": true
    },
    {
@@ -2721,7 +2770,7 @@
     "pos": [
      0.068,
      0.011,
-     0.021
+     0.024
     ],
     "cor": "#FFCC80",
     "pai": "trem2"
@@ -2825,7 +2874,7 @@
    "curiosidades"
   ],
   "comentario": "Eu achava que o metrô andava no túnel só com o maquinista olhando para a frente. Você também?",
-  "capa": "f3:chamine"
+  "capa": "f8:bate+0.4"
  },
  "cenas": [
   {
@@ -3595,7 +3644,19 @@
     {
      "peca": "poco_fundo",
      "faz": "crescer",
-     "de": "f7:pocos",
+     "de": "f7:pocos-0.1",
+     "ate": "f7:rua"
+    },
+    {
+     "peca": "poco_e",
+     "faz": "crescer",
+     "de": "f7:pocos-0.1",
+     "ate": "f7:rua"
+    },
+    {
+     "peca": "poco_d",
+     "faz": "crescer",
+     "de": "f7:pocos-0.1",
      "ate": "f7:rua"
     },
     {
@@ -3622,10 +3683,10 @@
      "peca": "metro",
      "faz": "fluxo",
      "tipo": "calor",
-     "quantidade": 14,
+     "quantidade": 16,
      "velocidade": 0.55,
-     "intensidade": 0.13,
-     "de": "f7:quente-0.3",
+     "intensidade": 0.17,
+     "de": "f7:ventiladores",
      "ate": "f8",
      "caminho": [
       [
@@ -3653,8 +3714,8 @@
     {
      "peca": "tunel",
      "faz": "esfriar",
-     "de": "f7:fora-0.2",
-     "ate": "f7:fora+0.8"
+     "de": "f7:pocos",
+     "ate": "f7:quente"
     },
     {
      "peca": "trem2",
@@ -3853,7 +3914,7 @@
      "de": "f10:cai",
      "ate": "f10:cai+0.3",
      "eixo": "x",
-     "angulo": -25
+     "angulo": -35
     },
     {
      "peca": "borda",
@@ -3872,7 +3933,7 @@
      "de": "f11",
      "ate": "f11+0.3",
      "eixo": "x",
-     "angulo": 25
+     "angulo": 35
     },
     {
      "peca": "borda",
@@ -4482,14 +4543,14 @@
      "de": "inicio",
      "tipo": "detalhe",
      "camera": [
-      -0.158,
-      1.415,
-      0.519
+      -0.251,
+      1.345,
+      0.119
      ],
      "alvo": [
-      0.02,
-      1.25,
-      -0.03
+      0.06,
+      1.27,
+      -0.046
      ],
      "movimento": "arco",
      "intensidade": 0.25
@@ -4697,9 +4758,9 @@
      "de": "f7",
      "tipo": "detalhe",
      "camera": [
-      -0.188,
-      1.244,
-      0.359
+      -0.275,
+      1.27,
+      0.445
      ],
      "alvo": [
       -0.275,
@@ -4728,13 +4789,13 @@
      "de": "f7:quente-0.2",
      "tipo": "detalhe",
      "camera": [
-      -0.008,
-      1.385,
-      0.541
+      -0.152,
+      1.383,
+      0.476
      ],
      "alvo": [
-      -0.2,
-      1.23,
+      -0.245,
+      1.25,
       -0.05
      ],
      "movimento": "arco",
@@ -4744,13 +4805,13 @@
      "de": "f8",
      "tipo": "detalhe",
      "camera": [
-      0.078,
-      1.24,
-      0.667
+      -0.096,
+      1.172,
+      0.396
      ],
      "alvo": [
-      -0.02,
-      1.09,
+      0.15,
+      1.085,
       -0.03
      ],
      "movimento": "travelling",
@@ -4779,9 +4840,9 @@
      "de": "f8:bate-0.6",
      "tipo": "detalhe",
      "camera": [
-      -0.024,
+      -0.105,
       1.138,
-      0.212
+      0.146
      ],
      "alvo": [
       0.105,
@@ -4795,13 +4856,13 @@
      "de": "f9",
      "tipo": "detalhe",
      "camera": [
-      -0.075,
-      1.435,
-      0.618
+      -0.03,
+      1.275,
+      0.526
      ],
      "alvo": [
       -0.03,
-      1.06,
+      1.05,
       -0.03
      ],
      "movimento": "arco",
@@ -4878,14 +4939,14 @@
      "de": "f10:energia-0.2",
      "tipo": "detalhe",
      "camera": [
-      0.092,
-      1.133,
+      -0.069,
+      1.12,
       0.204
      ],
      "alvo": [
-      0.17,
-      1.065,
-      0.01
+      0.07,
+      1.06,
+      0.005
      ],
      "movimento": "aproximar"
     },
@@ -4893,14 +4954,14 @@
      "de": "f10:tropeco-0.2",
      "tipo": "detalhe",
      "camera": [
-      0.21,
-      1.127,
-      0.223
+      0.011,
+      1.195,
+      0.121
      ],
      "alvo": [
       0.176,
       1.085,
-      0.03
+      0.026
      ],
      "movimento": "tremer",
      "intensidade": 0.4
@@ -4978,9 +5039,9 @@
      "de": "f12:precisa-0.3",
      "tipo": "detalhe",
      "camera": [
-      0.307,
-      1.118,
-      0.142
+      0.438,
+      1.125,
+      0.061
      ],
      "alvo": [
       0.253,
@@ -5403,7 +5464,7 @@
      "ate": "f9:outro-0.2"
     },
     {
-     "alvo": "terceiro",
+     "alvo": "terceiro_ponta",
      "texto": "Energia",
      "de": "f10:energia",
      "ate": "f10:tropeco-0.2"
