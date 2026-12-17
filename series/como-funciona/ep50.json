@@ -2739,6 +2739,38 @@
      "intensidade": 0.4,
      "de": "f13:rolha",
      "ate": "f14"
+    },
+    {
+     "peca": "pia",
+     "faz": "fluxo",
+     "tipo": "calor",
+     "quantidade": 8,
+     "velocidade": 0.8,
+     "intensidade": 0.16,
+     "de": "f10:oleo-0.2",
+     "ate": "f10:pasta+0.2",
+     "caminho": [
+      [
+       0.03,
+       0.06,
+       -0.025
+      ],
+      [
+       0.03,
+       0.03,
+       -0.025
+      ],
+      [
+       0.06,
+       0.026,
+       -0.025
+      ],
+      [
+       0.14,
+       0.026,
+       -0.025
+      ]
+     ]
     }
    ],
    "acoes": [
