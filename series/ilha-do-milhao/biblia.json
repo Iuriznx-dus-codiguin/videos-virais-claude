@@ -152,6 +152,10 @@
           {
             "tipo": "bigode",
             "cor": "#9A9A9A"
+          },
+          {
+            "tipo": "tala",
+            "lado": "D"
           }
         ]
       },
@@ -169,12 +173,12 @@
     "Dia 3: a Marcela, sem relógio, disse que a maré secava às 15h10 e acertou (seis peixes na armadilha); o Kauã escondeu dois peixes embaixo do tronco da praia, só para ele.",
     "Dia 3, 21h47: o rádio do acampamento falou com a voz do Fábio: 'Tempestade chegando. Saiam da PRAIA.' O rádio só alcança 2 km, então o Fábio está na ilha (luz acesa na casinha da base, ao pé do farol da ilhota).",
     "Noite do dia 3: tempestade. O grupo se abrigou nas raízes da figueira com o fogo levado num galho em brasa; a onda levou o tronco da praia e os dois peixes do Kauã; um raio caiu na ilhota e a luz da base apagou. De manhã (dia 4), os quatro vivos e a brasa acesa.",
-    "Dia 4, 6h44: o Thiago pegou a Marcela falando com o Fábio num rádio escondido no colete ('Fábio, responde. FÁBIO!'); o Fábio não respondeu."
+    "Dia 4, 6h44: o Thiago pegou a Marcela falando com o Fábio num rádio escondido no colete ('Fábio, responde. FÁBIO!'); o Fábio não respondeu.",
+    "Dia 4, 6h50: a Marcela confessou que é produtora do programa; o sumiço foi combinado pelo Fábio para dar audiência, e ele via tudo pelas 40 câmeras; ela disse que o barco voltaria no dia 5, meio-dia, ao vivo.",
+    "Dia 5: meio-dia sem barco, e a água das garrafas acabou. Na maré baixa das 16h50 os quatro atravessaram o canal até a base: apagada, rádio da produção queimado; o Kauã achou um galão de 20 litros inteiro (o outro rachou). Às 17h16, atrás da torre, acharam o Fábio caído com a perna direita machucada, ali fazia dois dias, piscando uma lanterna."
   ],
   "ganchos_abertos": [
-    "Por que o barco da produção foi embora de madrugada, de luz apagada?",
-    "Como a Marcela sabe tanto da ilha, se diz que nunca veio aqui?",
-    "Onde o Fábio está, e por que ele só fala pelo rádio?",
-    "Por que o Fábio não responde desde o raio?"
+    "Por que o barco da produção não voltou no dia 5, meio-dia, como a Marcela disse?",
+    "Como levar o Fábio de volta pelo canal, com a perna machucada, nos 40 minutos de maré baixa?"
   ]
 }

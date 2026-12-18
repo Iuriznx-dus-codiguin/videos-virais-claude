@@ -417,6 +417,15 @@
           "som": "impacto",
           "volume": 0.4
         }
+      ],
+      "rotulos": [
+        {
+          "alvo": "kaua",
+          "texto": "KAUÃ · INFLUENCER, 20",
+          "de": "f3",
+          "ate": "f3:fim",
+          "altura": 0.72
+        }
       ]
     },
     {
@@ -500,13 +509,13 @@
             1.3,
             10.4
           ],
-          "de": "f5:dá"
+          "de": "f4:Marcela"
         },
         {
           "quem": "marcela",
           "faz": "largar",
           "para": "kaua",
-          "de": "f5:dá"
+          "de": "f4:Marcela"
         },
         {
           "quem": "kaua",
@@ -613,18 +622,6 @@
           "intensidade": 0.2
         },
         {
-          "de": "f4:Kauã",
-          "tipo": "medio",
-          "alvo": "kaua",
-          "camera": [
-            -4.2,
-            2.8,
-            12.17
-          ],
-          "movimento": "aproximar",
-          "intensidade": 0.15
-        },
-        {
           "de": "f4:avança",
           "tipo": "aberto",
           "alvo": "kaua",
@@ -637,7 +634,7 @@
           "intensidade": 0.4
         },
         {
-          "de": "f5",
+          "de": "f5:dá",
           "tipo": "close",
           "alvo": "kaua",
           "camera": [
@@ -676,13 +673,6 @@
       ],
       "rotulos": [
         {
-          "alvo": "kaua",
-          "texto": "KAUÃ · INFLUENCER, 20",
-          "de": "f4:Kauã",
-          "ate": "f4:avança",
-          "altura": 0.72
-        },
-        {
           "alvo": "thiago",
           "texto": "THIAGO · ENTREGADOR, 22",
           "de": "f4",
@@ -712,7 +702,7 @@
       },
       "sons": [
         {
-          "de": "f5:dá",
+          "de": "f4:Marcela+0.5",
           "som": "clique",
           "volume": 0.4
         },
@@ -2467,6 +2457,6 @@
       "animacao"
     ],
     "comentario": "Eu ficava: na base tem água e o Fábio não anda. E você: ficava ou voltava antes da maré?",
-    "capa": "f5:ALÔ+0.2"
+    "capa": "f5:ALÔ+0.6"
   }
 }
