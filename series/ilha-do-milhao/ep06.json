@@ -260,14 +260,14 @@
           "de": "inicio",
           "tipo": "geral",
           "alvo": [
-            0.0,
-            0.5,
-            -6.4
+            0.1,
+            0.4,
+            -6.3
           ],
           "camera": [
-            2.0,
-            4.6,
-            -15.0
+            0.5,
+            4.8,
+            -13.6
           ],
           "movimento": "arco",
           "intensidade": 0.2
@@ -550,14 +550,14 @@
           "de": "f6:encheu",
           "tipo": "detalhe",
           "alvo": [
-            4.0,
-            0.0,
-            22.0
+            3.0,
+            -1.2,
+            26.0
           ],
           "camera": [
-            0.8,
-            1.4,
-            9.0
+            1.5,
+            4.5,
+            7.0
           ],
           "movimento": "aproximar",
           "intensidade": 0.2
@@ -727,23 +727,12 @@
           "tipo": "close",
           "alvo": "marcela",
           "camera": [
-            3.77,
-            1.15,
-            0.93
+            4.55,
+            1.4,
+            0.3
           ],
           "movimento": "zoom_rapido",
           "intensidade": 0.2
-        },
-        {
-          "de": "f8:Fábio",
-          "tipo": "close",
-          "alvo": "fabio",
-          "camera": [
-            4.24,
-            1.2,
-            0.77
-          ],
-          "movimento": "fixo"
         }
       ],
       "rotulos": [
@@ -753,15 +742,6 @@
           "de": "f7:Marcela",
           "ate": "f7:fim+0.2",
           "altura": 0.72
-        }
-      ],
-      "efeitos": [
-        {
-          "de": "f7",
-          "ate": "f7:perna",
-          "efeito": "letreiro",
-          "texto": "NOITE NA BASE",
-          "altura": 0.3
         }
       ],
       "manchetes": [
@@ -1188,13 +1168,13 @@
           "tipo": "medio",
           "alvo": [
             2.62,
-            0.95,
+            1.45,
             0.32
           ],
           "camera": [
-            4.2,
-            1.4,
-            3.1
+            4.6,
+            1.7,
+            3.8
           ],
           "movimento": "arco",
           "intensidade": 0.15
@@ -1495,6 +1475,15 @@
       "acoes": [
         {
           "quem": "lurdes",
+          "olhar": [
+            4.08,
+            1.4,
+            -0.27
+          ],
+          "de": "f17"
+        },
+        {
+          "quem": "lurdes",
           "expressao": "feliz",
           "de": "f17:VIVA"
         },
@@ -1593,7 +1582,7 @@
           "alvo": "lurdes",
           "camera": [
             4.08,
-            1.7,
+            1.4,
             -0.27
           ],
           "movimento": "zoom_rapido",
