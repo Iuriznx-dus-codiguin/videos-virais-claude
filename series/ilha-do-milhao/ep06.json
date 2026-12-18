@@ -1,0 +1,1947 @@
+{
+  "serie": "ilha-do-milhao",
+  "parte": 6,
+  "titulo": "A travessia",
+  "musica": "tensao",
+  "falas": [
+    {
+      "id": "f1",
+      "quem": "thiago",
+      "off": true,
+      "texto": "Se quem te largou numa ilha deserta aparecer machucado, não deixe ele pra TRÁS.",
+      "tom": "tenso"
+    },
+    {
+      "id": "f2",
+      "quem": "thiago",
+      "off": true,
+      "texto": "Porque o Fábio é o dono do programa. E sabe o dia do RESGATE."
+    },
+    {
+      "id": "f3",
+      "quem": "thiago",
+      "texto": "Mas só se ninguém fizer igual a ele.",
+      "tom": "serio"
+    },
+    {
+      "id": "f4",
+      "quem": "thiago",
+      "off": true,
+      "texto": "E o Kauã já quer ir embora sem o Fábio."
+    },
+    {
+      "id": "f5",
+      "quem": "kaua",
+      "texto": "Ele largou a gente primeiro. Bora, antes da maré!",
+      "tom": "bravo"
+    },
+    {
+      "id": "f6",
+      "quem": "thiago",
+      "texto": "Não. O canal já encheu, e só seca de novo às quatro.",
+      "tom": "serio"
+    },
+    {
+      "id": "f7",
+      "quem": "thiago",
+      "off": true,
+      "texto": "Primeiro, a perna: a Marcela faz uma tala no Fábio."
+    },
+    {
+      "id": "f8",
+      "quem": "marcela",
+      "texto": "Seu programa quase matou a gente, Fábio.",
+      "tom": "bravo"
+    },
+    {
+      "id": "f9",
+      "quem": "thiago",
+      "off": true,
+      "texto": "Depois, a água. Um galão rachou, e a Dona Lurdes faz a conta."
+    },
+    {
+      "id": "f10",
+      "quem": "lurdes",
+      "texto": "Vinte litros pra cinco bocas. Dá dois dias, se tanto.",
+      "tom": "serio"
+    },
+    {
+      "id": "f11",
+      "quem": "thiago",
+      "off": true,
+      "texto": "E o canal só seca quarenta minutos. Mancando, o Fábio leva uma HORA.",
+      "tom": "tenso"
+    },
+    {
+      "id": "f12",
+      "quem": "kaua",
+      "texto": "Deixa que eu levo. Sou o mais forte daqui.",
+      "tom": "determinado"
+    },
+    {
+      "id": "f13",
+      "quem": "thiago",
+      "off": true,
+      "texto": "O mesmo Kauã que escondia peixe só pra ele."
+    },
+    {
+      "id": "f14",
+      "quem": "thiago",
+      "off": true,
+      "texto": "Quatro da manhã: canal seco, e a gente entra no escuro.",
+      "tom": "tenso"
+    },
+    {
+      "id": "f15",
+      "quem": "thiago",
+      "off": true,
+      "texto": "O Kauã não solta o Fábio nem com água no joelho."
+    },
+    {
+      "id": "f16",
+      "quem": "thiago",
+      "off": true,
+      "texto": "Cinco e meia, todo mundo do lado de cá.",
+      "tom": "aliviado"
+    },
+    {
+      "id": "f17",
+      "quem": "lurdes",
+      "texto": "Olha! A brasa ainda tá VIVA!",
+      "tom": "animado"
+    },
+    {
+      "id": "f18",
+      "quem": "thiago",
+      "off": true,
+      "texto": "Água, fogo e cinco vivos. Agora é só esperar o barco.",
+      "tom": "aliviado"
+    },
+    {
+      "id": "f19",
+      "quem": "thiago",
+      "off": true,
+      "texto": "Só que, quando eu falo em barco, o Fábio abaixa a cabeça."
+    },
+    {
+      "id": "f20",
+      "quem": "fabio",
+      "texto": "Antes da tempestade, eu mudei o dia do barco.",
+      "tom": "triste"
+    },
+    {
+      "id": "f21",
+      "quem": "fabio",
+      "texto": "Ninguém vem antes do dia DEZ.",
+      "tom": "serio"
+    }
+  ],
+  "cenas": [
+    {
+      "cenario": "ilhota_farol",
+      "luz": "entardecer",
+      "ambiente": "mar",
+      "id": "gancho",
+      "de": "inicio",
+      "personagens": {
+        "fabio": {
+          "em": [
+            0.0,
+            -6.0
+          ],
+          "olhando": [
+            0.0,
+            0.9,
+            -8.4
+          ],
+          "expressao": "cansado",
+          "pose": "sentado",
+          "segura": "lanterna",
+          "escala": 0.6
+        },
+        "thiago": {
+          "em": [
+            -1.3,
+            -7.1
+          ],
+          "olhando": [
+            0.0,
+            0.7,
+            -6.0
+          ],
+          "expressao": "desconfiado",
+          "escala": 0.6
+        },
+        "marcela": {
+          "em": [
+            1.3,
+            -7.1
+          ],
+          "olhando": [
+            0.0,
+            0.7,
+            -6.0
+          ],
+          "expressao": "nervoso",
+          "escala": 0.6
+        },
+        "kaua": {
+          "em": [
+            -3.0,
+            -6.2
+          ],
+          "olhando": [
+            0.0,
+            0.7,
+            -6.0
+          ],
+          "expressao": "bravo",
+          "escala": 0.6
+        },
+        "lurdes": {
+          "em": [
+            1.7,
+            -5.7
+          ],
+          "olhando": [
+            0.0,
+            0.7,
+            -6.0
+          ],
+          "expressao": "triste",
+          "escala": 0.6
+        }
+      },
+      "acoes": [
+        {
+          "quem": "fabio",
+          "olhar": [
+            0.0,
+            0.0,
+            -7.4
+          ],
+          "expressao": "nervoso",
+          "de": "f2:RESGATE"
+        },
+        {
+          "quem": "thiago",
+          "faz": "virar",
+          "para": [
+            -2.5,
+            1.68,
+            -4.75
+          ],
+          "de": "f2:RESGATE"
+        },
+        {
+          "quem": "thiago",
+          "olhar": [
+            -2.5,
+            1.68,
+            -4.75
+          ],
+          "expressao": "serio",
+          "de": "f2:RESGATE+0.3"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "farol",
+          "em": [
+            0,
+            -4
+          ],
+          "modo": "apagado",
+          "ilhota": false
+        }
+      ],
+      "planos": [
+        {
+          "de": "inicio",
+          "tipo": "geral",
+          "alvo": [
+            0.0,
+            0.5,
+            -6.4
+          ],
+          "camera": [
+            2.0,
+            4.6,
+            -15.0
+          ],
+          "movimento": "arco",
+          "intensidade": 0.2
+        },
+        {
+          "de": "f1:machucado",
+          "tipo": "close",
+          "alvo": "fabio",
+          "camera": [
+            0.0,
+            1.2,
+            -7.8
+          ],
+          "movimento": "zoom_rapido",
+          "intensidade": 0.25
+        },
+        {
+          "de": "f2",
+          "tipo": "medio",
+          "alvo": "fabio",
+          "camera": [
+            0.0,
+            1.3,
+            -8.64
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.2
+        },
+        {
+          "de": "f2:RESGATE",
+          "tipo": "close",
+          "alvo": "fabio",
+          "camera": [
+            0.0,
+            1.2,
+            -7.8
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.15
+        },
+        {
+          "de": "f3",
+          "tipo": "medio",
+          "alvo": "thiago",
+          "camera": [
+            -2.5,
+            1.68,
+            -4.75
+          ],
+          "movimento": "zoom_rapido",
+          "intensidade": 0.2
+        }
+      ],
+      "rotulos": [
+        {
+          "alvo": "fabio",
+          "texto": "FÁBIO · APRESENTADOR",
+          "de": "f2:Fábio",
+          "ate": "f2:RESGATE",
+          "altura": 0.72
+        },
+        {
+          "alvo": "thiago",
+          "texto": "THIAGO · ENTREGADOR, 22",
+          "de": "f3",
+          "ate": "f3:fim",
+          "altura": 0.72
+        }
+      ],
+      "efeitos": [
+        {
+          "de": "f1:TRÁS",
+          "ate": "f1:TRÁS+0.6",
+          "efeito": "linhas"
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "inicio",
+          "ate": "f2",
+          "texto": "REALITY NA ILHA: *R$ 1 MILHÃO*"
+        },
+        {
+          "de": "f2",
+          "ate": "f3",
+          "texto": "O DONO DO PROGRAMA, *CAÍDO*"
+        },
+        {
+          "de": "f3",
+          "texto": "NINGUÉM *LARGA NINGUÉM*"
+        }
+      ],
+      "relogio": {
+        "de": "inicio",
+        "hora": "17:20"
+      },
+      "sons": [
+        {
+          "de": "f1:TRÁS",
+          "som": "impacto",
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "cenario": "ilhota_farol",
+      "luz": "entardecer",
+      "ambiente": "mar",
+      "id": "instinto",
+      "de": "f4",
+      "personagens": {
+        "fabio": {
+          "em": [
+            0.0,
+            -6.0
+          ],
+          "olhando": [
+            -3.0,
+            0.9,
+            -6.2
+          ],
+          "expressao": "triste",
+          "pose": "sentado",
+          "segura": "lanterna",
+          "escala": 0.6
+        },
+        "thiago": {
+          "em": [
+            -1.3,
+            -7.1
+          ],
+          "olhando": [
+            -3.0,
+            1.4,
+            -6.2
+          ],
+          "expressao": "serio",
+          "escala": 0.6
+        },
+        "marcela": {
+          "em": [
+            1.3,
+            -7.1
+          ],
+          "olhando": [
+            0.0,
+            0.7,
+            -6.0
+          ],
+          "expressao": "nervoso",
+          "escala": 0.6
+        },
+        "kaua": {
+          "em": [
+            -3.0,
+            -6.2
+          ],
+          "olhando": [
+            -5.0,
+            1.0,
+            0.0
+          ],
+          "expressao": "bravo",
+          "escala": 0.6
+        },
+        "lurdes": {
+          "em": [
+            1.7,
+            -5.7
+          ],
+          "olhando": [
+            0.0,
+            0.7,
+            -6.0
+          ],
+          "expressao": "triste",
+          "escala": 0.6
+        }
+      },
+      "acoes": [
+        {
+          "quem": "kaua",
+          "faz": "apontar",
+          "para": [
+            -6.5,
+            1.0,
+            -5.4
+          ],
+          "de": "f4:embora"
+        },
+        {
+          "quem": "fabio",
+          "olhar": [
+            -3.0,
+            1.0,
+            -6.2
+          ],
+          "de": "f4:embora"
+        },
+        {
+          "quem": "kaua",
+          "faz": "virar",
+          "para": [
+            -0.2,
+            1.2,
+            -6.6
+          ],
+          "de": "f5"
+        },
+        {
+          "quem": "kaua",
+          "olhar": [
+            -0.2,
+            1.2,
+            -6.6
+          ],
+          "de": "f5"
+        },
+        {
+          "quem": "thiago",
+          "expressao": "bravo",
+          "de": "f6"
+        },
+        {
+          "quem": "kaua",
+          "expressao": "surpreso",
+          "de": "f6:encheu"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "farol",
+          "em": [
+            0,
+            -4
+          ],
+          "modo": "apagado",
+          "ilhota": false
+        }
+      ],
+      "planos": [
+        {
+          "de": "f4",
+          "tipo": "medio",
+          "alvo": "kaua",
+          "camera": [
+            -2.64,
+            1.68,
+            -3.58
+          ],
+          "movimento": "travelling",
+          "intensidade": 0.2
+        },
+        {
+          "de": "f5",
+          "tipo": "close",
+          "alvo": "kaua",
+          "camera": [
+            -1.2,
+            1.68,
+            -6.08
+          ],
+          "movimento": "zoom_rapido",
+          "intensidade": 0.2
+        },
+        {
+          "de": "f6",
+          "tipo": "close",
+          "alvo": "thiago",
+          "camera": [
+            -2.18,
+            1.68,
+            -5.53
+          ],
+          "movimento": "zoom_rapido",
+          "intensidade": 0.2,
+          "transicao": "chicote"
+        },
+        {
+          "de": "f6:encheu",
+          "tipo": "detalhe",
+          "alvo": [
+            4.0,
+            0.0,
+            22.0
+          ],
+          "camera": [
+            0.8,
+            1.4,
+            9.0
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.2
+        }
+      ],
+      "rotulos": [
+        {
+          "alvo": "kaua",
+          "texto": "KAUÃ · INFLUENCER, 20",
+          "de": "f4:Kauã",
+          "ate": "f4:embora",
+          "altura": 0.72
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f4",
+          "ate": "f5",
+          "texto": "O KAUÃ QUER *IR EMBORA*"
+        },
+        {
+          "de": "f5",
+          "ate": "f6",
+          "texto": "\"ELE LARGOU *A GENTE*\""
+        },
+        {
+          "de": "f6",
+          "texto": "CANAL CHEIO *ATÉ AS 4H*"
+        }
+      ],
+      "relogio": {
+        "de": "f4",
+        "hora": "17:21"
+      },
+      "sons": [
+        {
+          "de": "f6:encheu",
+          "som": "agua",
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "cenario": "ilhota_farol",
+      "luz": "noite",
+      "ambiente": "noite",
+      "id": "perna",
+      "de": "f7",
+      "personagens": {
+        "fabio": {
+          "em": [
+            3.2,
+            -0.7
+          ],
+          "olhando": [
+            3.2,
+            0.9,
+            1.4
+          ],
+          "expressao": "cansado",
+          "pose": "sentado",
+          "escala": 0.6
+        },
+        "marcela": {
+          "em": [
+            2.3,
+            -0.1
+          ],
+          "olhando": [
+            3.3,
+            0.2,
+            0.5
+          ],
+          "expressao": "serio",
+          "pose": "arrumar",
+          "escala": 0.6
+        }
+      },
+      "acoes": [
+        {
+          "quem": "marcela",
+          "olhar": [
+            3.2,
+            1.0,
+            -0.7
+          ],
+          "expressao": "bravo",
+          "de": "f8"
+        },
+        {
+          "quem": "fabio",
+          "olhar": [
+            2.3,
+            0.7,
+            -0.1
+          ],
+          "expressao": "triste",
+          "de": "f8:Fábio"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "farol",
+          "em": [
+            0,
+            -4
+          ],
+          "modo": "apagado",
+          "ilhota": false
+        },
+        {
+          "tipo": "lanterna",
+          "em": [
+            2.9,
+            0.5
+          ]
+        },
+        {
+          "tipo": "feixe_luz",
+          "de": [
+            2.9,
+            0.15,
+            0.5
+          ],
+          "em": [
+            3.4,
+            -0.3
+          ],
+          "alt": 0.3,
+          "largura": 0.6,
+          "cor": "#FFE2A8",
+          "intensidade": 0.3
+        }
+      ],
+      "planos": [
+        {
+          "de": "f7",
+          "tipo": "medio",
+          "alvo": [
+            2.75,
+            0.5,
+            -0.4
+          ],
+          "camera": [
+            5.2,
+            1.3,
+            3.3
+          ],
+          "movimento": "arco",
+          "intensidade": 0.15,
+          "transicao": "desfoque"
+        },
+        {
+          "de": "f7:Marcela",
+          "tipo": "medio",
+          "alvo": "marcela",
+          "camera": [
+            4.46,
+            1.3,
+            1.41
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.15
+        },
+        {
+          "de": "f8",
+          "tipo": "close",
+          "alvo": "marcela",
+          "camera": [
+            3.77,
+            1.15,
+            0.93
+          ],
+          "movimento": "zoom_rapido",
+          "intensidade": 0.2
+        },
+        {
+          "de": "f8:Fábio",
+          "tipo": "close",
+          "alvo": "fabio",
+          "camera": [
+            4.24,
+            1.2,
+            0.77
+          ],
+          "movimento": "fixo"
+        }
+      ],
+      "rotulos": [
+        {
+          "alvo": "marcela",
+          "texto": "MARCELA · PRODUTORA, 33",
+          "de": "f7:Marcela",
+          "ate": "f7:fim+0.2",
+          "altura": 0.72
+        }
+      ],
+      "efeitos": [
+        {
+          "de": "f7",
+          "ate": "f7:perna",
+          "efeito": "letreiro",
+          "texto": "NOITE NA BASE",
+          "altura": 0.3
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f7:perna",
+          "ate": "f8",
+          "texto": "UMA TALA *NA PERNA*"
+        },
+        {
+          "de": "f8",
+          "texto": "\"QUASE *MATOU A GENTE*\""
+        }
+      ],
+      "relogio": {
+        "de": "f7",
+        "hora": "20:12"
+      }
+    },
+    {
+      "cenario": "ilhota_farol",
+      "luz": "noite",
+      "ambiente": "noite",
+      "id": "agua",
+      "de": "f9",
+      "personagens": {
+        "fabio": {
+          "em": [
+            3.2,
+            -0.7
+          ],
+          "olhando": [
+            3.2,
+            0.9,
+            1.4
+          ],
+          "expressao": "cansado",
+          "pose": "sentado",
+          "escala": 0.6
+        },
+        "marcela": {
+          "em": [
+            2.3,
+            -0.1
+          ],
+          "olhando": [
+            3.3,
+            0.2,
+            0.5
+          ],
+          "expressao": "serio",
+          "pose": "arrumar",
+          "escala": 0.6
+        },
+        "lurdes": {
+          "em": [
+            1.0,
+            0.8
+          ],
+          "olhando": [
+            2.4,
+            1.0,
+            2.4
+          ],
+          "expressao": "cansado",
+          "segura": "garrafa",
+          "escala": 0.6
+        }
+      },
+      "acoes": [
+        {
+          "quem": "lurdes",
+          "expressao": "serio",
+          "de": "f10"
+        },
+        {
+          "quem": "lurdes",
+          "faz": "erguer",
+          "para": [
+            2.0,
+            1.4,
+            2.6
+          ],
+          "de": "f10:litros"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "farol",
+          "em": [
+            0,
+            -4
+          ],
+          "modo": "apagado",
+          "ilhota": false
+        },
+        {
+          "tipo": "garrafa",
+          "em": [
+            4.2,
+            -1.1
+          ]
+        },
+        {
+          "tipo": "lanterna",
+          "em": [
+            2.9,
+            0.5
+          ]
+        }
+      ],
+      "planos": [
+        {
+          "de": "f9",
+          "tipo": "medio",
+          "alvo": "lurdes",
+          "camera": [
+            2.74,
+            1.68,
+            2.79
+          ],
+          "movimento": "travelling",
+          "intensidade": 0.2
+        },
+        {
+          "de": "f9:rachou",
+          "tipo": "detalhe",
+          "alvo": [
+            4.2,
+            0.3,
+            -1.1
+          ],
+          "camera": [
+            4.6,
+            0.9,
+            0.6
+          ],
+          "movimento": "zoom_rapido",
+          "intensidade": 0.2
+        },
+        {
+          "de": "f9:Lurdes",
+          "tipo": "medio",
+          "alvo": "lurdes",
+          "camera": [
+            2.74,
+            1.68,
+            2.79
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.15
+        },
+        {
+          "de": "f10",
+          "tipo": "close",
+          "alvo": "lurdes",
+          "camera": [
+            2.19,
+            1.68,
+            2.15
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.2
+        }
+      ],
+      "rotulos": [
+        {
+          "alvo": "lurdes",
+          "texto": "DONA LURDES · 61 ANOS",
+          "de": "f9:Lurdes",
+          "ate": "f10",
+          "altura": 0.72
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f9",
+          "ate": "f10",
+          "texto": "2 GALÕES, *1 RACHADO*"
+        },
+        {
+          "de": "f10",
+          "texto": "ÁGUA PRA *2 DIAS*"
+        }
+      ],
+      "relogio": {
+        "de": "f9",
+        "hora": "20:31"
+      },
+      "sons": [
+        {
+          "de": "f9:rachou",
+          "som": "impacto",
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "cenario": "ilhota_farol",
+      "luz": "noite",
+      "ambiente": "noite",
+      "id": "hora",
+      "de": "f11",
+      "personagens": {
+        "fabio": {
+          "em": [
+            3.0,
+            -1.0
+          ],
+          "olhando": [
+            3.0,
+            1.0,
+            3.5
+          ],
+          "expressao": "cansado",
+          "escala": 0.6
+        },
+        "kaua": {
+          "em": [
+            1.0,
+            1.4
+          ],
+          "olhando": [
+            3.0,
+            1.2,
+            0.1
+          ],
+          "expressao": "serio",
+          "escala": 0.6
+        }
+      },
+      "acoes": [
+        {
+          "quem": "fabio",
+          "faz": "mancar",
+          "para": [
+            3.0,
+            0.1
+          ],
+          "de": "f11:Mancando",
+          "velocidade": 0.6
+        },
+        {
+          "quem": "fabio",
+          "faz": "susto",
+          "de": "f11:HORA"
+        },
+        {
+          "quem": "fabio",
+          "expressao": "triste",
+          "de": "f11:HORA"
+        },
+        {
+          "quem": "kaua",
+          "expressao": "determinado",
+          "de": "f12"
+        },
+        {
+          "quem": "fabio",
+          "olhar": [
+            1.0,
+            1.2,
+            1.4
+          ],
+          "expressao": "surpreso",
+          "de": "f12:levo"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "farol",
+          "em": [
+            0,
+            -4
+          ],
+          "modo": "apagado",
+          "ilhota": false
+        },
+        {
+          "tipo": "lanterna",
+          "em": [
+            2.9,
+            0.5
+          ]
+        }
+      ],
+      "planos": [
+        {
+          "de": "f11",
+          "tipo": "medio",
+          "alvo": "fabio",
+          "camera": [
+            3.0,
+            1.68,
+            2.74
+          ],
+          "movimento": "travelling",
+          "intensidade": 0.2
+        },
+        {
+          "de": "f11:HORA",
+          "tipo": "medio",
+          "alvo": "fabio",
+          "camera": [
+            3.0,
+            1.68,
+            2.74
+          ],
+          "movimento": "zoom_rapido",
+          "intensidade": 0.2
+        },
+        {
+          "de": "f12",
+          "tipo": "close",
+          "alvo": "kaua",
+          "camera": [
+            2.78,
+            1.68,
+            1.12
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.2
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f11",
+          "ate": "f11:Mancando",
+          "texto": "CANAL SECO: *40 MIN*"
+        },
+        {
+          "de": "f11:Mancando",
+          "ate": "f12",
+          "texto": "MANCANDO: *1 HORA*"
+        },
+        {
+          "de": "f12",
+          "texto": "QUEM LEVA *O FÁBIO*?"
+        }
+      ],
+      "relogio": {
+        "de": "f11",
+        "hora": "20:48"
+      },
+      "sons": [
+        {
+          "de": "f11:HORA",
+          "som": "impacto",
+          "volume": 0.35
+        }
+      ]
+    },
+    {
+      "cenario": "ilhota_farol",
+      "luz": "noite",
+      "ambiente": "noite",
+      "id": "kaua_leva",
+      "de": "f13",
+      "personagens": {
+        "fabio": {
+          "em": [
+            3.0,
+            0.1
+          ],
+          "olhando": [
+            2.25,
+            1.2,
+            0.55
+          ],
+          "expressao": "surpreso",
+          "escala": 0.6
+        },
+        "kaua": {
+          "em": [
+            2.25,
+            0.55
+          ],
+          "olhando": [
+            3.0,
+            1.2,
+            0.1
+          ],
+          "expressao": "determinado",
+          "escala": 0.6
+        }
+      },
+      "acoes": [
+        {
+          "quem": "kaua",
+          "faz": "estender_mao",
+          "para": [
+            2.9,
+            1.35,
+            0.15
+          ],
+          "de": "f13+0.3"
+        },
+        {
+          "quem": "fabio",
+          "expressao": "aliviado",
+          "de": "f13:peixe"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "farol",
+          "em": [
+            0,
+            -4
+          ],
+          "modo": "apagado",
+          "ilhota": false
+        },
+        {
+          "tipo": "lanterna",
+          "em": [
+            2.9,
+            0.5
+          ]
+        }
+      ],
+      "planos": [
+        {
+          "de": "f13",
+          "tipo": "medio",
+          "alvo": [
+            2.62,
+            0.95,
+            0.32
+          ],
+          "camera": [
+            4.2,
+            1.4,
+            3.1
+          ],
+          "movimento": "arco",
+          "intensidade": 0.15
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f13",
+          "texto": "DE EGOÍSTA *A CARREGADOR*",
+          "cor": "#2FD27A"
+        }
+      ],
+      "relogio": {
+        "de": "f13",
+        "hora": "20:50"
+      }
+    },
+    {
+      "cenario": "praia",
+      "luz": "noite",
+      "ambiente": "noite",
+      "id": "travessia",
+      "de": "f14",
+      "personagens": {
+        "thiago": {
+          "em": [
+            -2.6,
+            12.9
+          ],
+          "olhando": [
+            30.0,
+            1.6,
+            12.9
+          ],
+          "expressao": "determinado",
+          "segura": "lanterna"
+        },
+        "kaua": {
+          "em": [
+            -5.6,
+            12.3
+          ],
+          "olhando": [
+            30.0,
+            1.6,
+            12.3
+          ],
+          "expressao": "determinado"
+        },
+        "fabio": {
+          "em": [
+            -6.5,
+            13.4
+          ],
+          "olhando": [
+            30.0,
+            1.6,
+            13.4
+          ],
+          "expressao": "cansado"
+        },
+        "marcela": {
+          "em": [
+            -9.4,
+            12.8
+          ],
+          "olhando": [
+            30.0,
+            1.6,
+            12.8
+          ],
+          "expressao": "nervoso"
+        },
+        "lurdes": {
+          "em": [
+            -11.0,
+            13.1
+          ],
+          "olhando": [
+            30.0,
+            1.6,
+            13.1
+          ],
+          "expressao": "cansado"
+        }
+      },
+      "acoes": [
+        {
+          "quem": "thiago",
+          "faz": "acender",
+          "de": "f14"
+        },
+        {
+          "quem": "thiago",
+          "faz": "andar",
+          "para": [
+            4.8,
+            12.9
+          ],
+          "de": "f14+0.3",
+          "velocidade": 0.55
+        },
+        {
+          "quem": "kaua",
+          "faz": "andar",
+          "para": [
+            2.0,
+            12.3
+          ],
+          "de": "f14+0.3",
+          "velocidade": 0.53
+        },
+        {
+          "quem": "fabio",
+          "faz": "mancar",
+          "para": [
+            1.1,
+            13.4
+          ],
+          "de": "f14+0.3"
+        },
+        {
+          "quem": "marcela",
+          "faz": "andar",
+          "para": [
+            -1.8,
+            12.8
+          ],
+          "de": "f14+0.3",
+          "velocidade": 0.55
+        },
+        {
+          "quem": "lurdes",
+          "faz": "andar",
+          "para": [
+            -3.4,
+            13.1
+          ],
+          "de": "f14+0.3",
+          "velocidade": 0.55
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "farol",
+          "em": [
+            -16.0,
+            50.0
+          ],
+          "modo": "apagado"
+        }
+      ],
+      "planos": [
+        {
+          "de": "f14",
+          "tipo": "geral",
+          "alvo": [
+            -5.0,
+            1.0,
+            12.8
+          ],
+          "camera": [
+            -2.0,
+            8.0,
+            -4.0
+          ],
+          "movimento": "travelling",
+          "intensidade": 0.25,
+          "transicao": "desfoque"
+        },
+        {
+          "de": "f15",
+          "tipo": "medio",
+          "alvo": "kaua",
+          "camera": [
+            3.4,
+            2.6,
+            21.0
+          ],
+          "movimento": "acompanhar",
+          "intensidade": 0.3
+        }
+      ],
+      "insercoes": [
+        {
+          "de": "f14:canal",
+          "ate": "f14:fim+0.2",
+          "tipo": "cctv",
+          "titulo": "CAM 12 · BEIRA",
+          "hora": "04:07"
+        }
+      ],
+      "efeitos": [
+        {
+          "de": "f14",
+          "ate": "f14:canal",
+          "efeito": "letreiro",
+          "texto": "DIA 6",
+          "altura": 0.3
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f14:canal",
+          "ate": "f15",
+          "texto": "40 MINUTOS *NO ESCURO*"
+        },
+        {
+          "de": "f15",
+          "texto": "O KAUÃ *NÃO SOLTA*",
+          "cor": "#2FD27A"
+        }
+      ],
+      "relogio": {
+        "de": "f14",
+        "hora": "04:00",
+        "ate_hora": "04:09"
+      },
+      "sons": [
+        {
+          "de": "f14",
+          "som": "agua",
+          "volume": 0.35
+        }
+      ]
+    },
+    {
+      "cenario": "praia",
+      "luz": "por_do_sol",
+      "ambiente": "mar",
+      "id": "acampamento",
+      "de": "f16",
+      "filtro": "quente",
+      "personagens": {
+        "fabio": {
+          "em": [
+            4.0,
+            3.4
+          ],
+          "olhando": [
+            5.4,
+            0.4,
+            0.6
+          ],
+          "expressao": "cansado",
+          "pose": "sentado"
+        },
+        "lurdes": {
+          "em": [
+            6.8,
+            1.0
+          ],
+          "olhando": [
+            5.4,
+            0.4,
+            0.6
+          ],
+          "expressao": "cansado",
+          "pose": "arrumar"
+        },
+        "thiago": {
+          "em": [
+            6.4,
+            3.9
+          ],
+          "olhando": [
+            5.4,
+            0.4,
+            0.6
+          ],
+          "expressao": "cansado"
+        },
+        "kaua": {
+          "em": [
+            2.2,
+            1.4
+          ],
+          "olhando": [
+            5.4,
+            0.4,
+            0.6
+          ],
+          "expressao": "cansado"
+        },
+        "marcela": {
+          "em": [
+            8.2,
+            -0.2
+          ],
+          "olhando": [
+            5.4,
+            0.4,
+            0.6
+          ],
+          "expressao": "cansado"
+        }
+      },
+      "acoes": [
+        {
+          "quem": "lurdes",
+          "expressao": "feliz",
+          "de": "f17:VIVA"
+        },
+        {
+          "quem": "thiago",
+          "expressao": "feliz",
+          "de": "f18"
+        },
+        {
+          "quem": "kaua",
+          "expressao": "feliz",
+          "de": "f18"
+        },
+        {
+          "quem": "marcela",
+          "expressao": "aliviado",
+          "de": "f18"
+        },
+        {
+          "quem": "fabio",
+          "expressao": "aliviado",
+          "de": "f18"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "farol",
+          "em": [
+            -16.0,
+            50.0
+          ],
+          "modo": "apagado"
+        },
+        {
+          "tipo": "fogueira",
+          "em": [
+            5.4,
+            0.6
+          ],
+          "fogo": "brasas",
+          "acende": "f17:VIVA"
+        },
+        {
+          "tipo": "particulas",
+          "particula": "fagulhas",
+          "em": [
+            5.4,
+            0.6
+          ],
+          "alt": 0.3,
+          "raio": 0.5,
+          "altura": 2.0,
+          "quantas": 18,
+          "aparece": "f17:VIVA+0.6"
+        },
+        {
+          "tipo": "radio",
+          "em": [
+            3.8,
+            1.9
+          ],
+          "ligado": true
+        },
+        {
+          "tipo": "mantimentos",
+          "em": [
+            7.9,
+            1.0
+          ],
+          "garrafas": 5,
+          "pacotes": 0,
+          "inicial": 5
+        }
+      ],
+      "planos": [
+        {
+          "de": "f16",
+          "tipo": "aberto",
+          "alvo": [
+            5.9,
+            0.8,
+            1.5
+          ],
+          "camera": [
+            14.6,
+            5.2,
+            11.6
+          ],
+          "movimento": "arco",
+          "intensidade": 0.2,
+          "transicao": "desfoque"
+        },
+        {
+          "de": "f17",
+          "tipo": "close",
+          "alvo": "lurdes",
+          "camera": [
+            4.08,
+            1.7,
+            -0.27
+          ],
+          "movimento": "zoom_rapido",
+          "intensidade": 0.2
+        },
+        {
+          "de": "f18",
+          "tipo": "aberto",
+          "alvo": [
+            5.7,
+            1.0,
+            1.6
+          ],
+          "camera": [
+            13.0,
+            4.0,
+            15.5
+          ],
+          "movimento": "travelling",
+          "intensidade": 0.2
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f16",
+          "ate": "f17",
+          "texto": "OS 5 *DO LADO DE CÁ*",
+          "cor": "#2FD27A"
+        },
+        {
+          "de": "f17",
+          "ate": "f18",
+          "texto": "O FOGO *NÃO APAGOU*",
+          "cor": "#2FD27A"
+        },
+        {
+          "de": "f18",
+          "texto": "AGORA É *SÓ ESPERAR*",
+          "cor": "#2FD27A"
+        }
+      ],
+      "relogio": {
+        "de": "f16",
+        "hora": "05:30"
+      },
+      "sons": [
+        {
+          "de": "f17:VIVA",
+          "som": "fogo",
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "cenario": "praia",
+      "luz": "por_do_sol",
+      "ambiente": "mar",
+      "id": "virada",
+      "de": "f19",
+      "filtro": "dramatico",
+      "personagens": {
+        "fabio": {
+          "em": [
+            4.0,
+            3.4
+          ],
+          "olhando": [
+            3.6,
+            1.6,
+            7.0
+          ],
+          "expressao": "triste",
+          "pose": "sentado"
+        },
+        "lurdes": {
+          "em": [
+            6.8,
+            1.0
+          ],
+          "olhando": [
+            4.0,
+            1.6,
+            3.4
+          ],
+          "expressao": "desconfiado",
+          "pose": "arrumar"
+        },
+        "thiago": {
+          "em": [
+            6.4,
+            3.9
+          ],
+          "olhando": [
+            4.0,
+            1.6,
+            3.4
+          ],
+          "expressao": "desconfiado"
+        },
+        "kaua": {
+          "em": [
+            2.2,
+            1.4
+          ],
+          "olhando": [
+            4.0,
+            1.6,
+            3.4
+          ],
+          "expressao": "serio"
+        },
+        "marcela": {
+          "em": [
+            8.2,
+            -0.2
+          ],
+          "olhando": [
+            4.0,
+            1.6,
+            3.4
+          ],
+          "expressao": "serio"
+        }
+      },
+      "acoes": [
+        {
+          "quem": "fabio",
+          "olhar": [
+            3.4,
+            0.0,
+            5.0
+          ],
+          "de": "f19:abaixa"
+        },
+        {
+          "quem": "fabio",
+          "olhar": [
+            3.6,
+            1.8,
+            7.0
+          ],
+          "de": "f20"
+        },
+        {
+          "quem": "thiago",
+          "expressao": "surpreso",
+          "de": "f20:mudei"
+        },
+        {
+          "quem": "thiago",
+          "expressao": "medo",
+          "de": "f21:DEZ"
+        },
+        {
+          "quem": "thiago",
+          "olhar": [
+            4.63,
+            2.8,
+            1.48
+          ],
+          "de": "f21:fim+0.3"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "farol",
+          "em": [
+            -16.0,
+            50.0
+          ],
+          "modo": "apagado"
+        },
+        {
+          "tipo": "fogueira",
+          "em": [
+            5.4,
+            0.6
+          ],
+          "fogo": "chamas"
+        },
+        {
+          "tipo": "particulas",
+          "particula": "fagulhas",
+          "em": [
+            5.4,
+            0.6
+          ],
+          "alt": 0.3,
+          "raio": 0.5,
+          "altura": 2.0,
+          "quantas": 18
+        },
+        {
+          "tipo": "radio",
+          "em": [
+            3.8,
+            1.9
+          ],
+          "ligado": true
+        },
+        {
+          "tipo": "mantimentos",
+          "em": [
+            7.9,
+            1.0
+          ],
+          "garrafas": 5,
+          "pacotes": 0,
+          "inicial": 5
+        }
+      ],
+      "planos": [
+        {
+          "de": "f19",
+          "tipo": "close",
+          "alvo": "fabio",
+          "camera": [
+            3.51,
+            2.0,
+            6.36
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.2,
+          "transicao": "zoom"
+        },
+        {
+          "de": "f20",
+          "tipo": "medio",
+          "alvo": "fabio",
+          "camera": [
+            3.31,
+            2.2,
+            7.54
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.15
+        },
+        {
+          "de": "f20:mudei",
+          "tipo": "close",
+          "alvo": "thiago",
+          "camera": [
+            4.63,
+            2.8,
+            1.48
+          ],
+          "movimento": "dolly_zoom",
+          "intensidade": 0.8
+        },
+        {
+          "de": "f21",
+          "tipo": "close",
+          "alvo": "fabio",
+          "camera": [
+            3.51,
+            2.0,
+            6.36
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.15
+        },
+        {
+          "de": "f21:DEZ",
+          "tipo": "close",
+          "alvo": "fabio",
+          "camera": [
+            3.51,
+            2.0,
+            6.36
+          ],
+          "movimento": "zoom_rapido",
+          "intensidade": 0.25
+        },
+        {
+          "de": "f21:fim+0.3",
+          "tipo": "close",
+          "alvo": "thiago",
+          "camera": [
+            4.63,
+            2.8,
+            1.48
+          ],
+          "movimento": "aproximar",
+          "intensidade": 0.15
+        }
+      ],
+      "efeitos": [
+        {
+          "de": "f19",
+          "ate": "fim",
+          "efeito": "barras"
+        },
+        {
+          "de": "f20",
+          "ate": "f20:mudei",
+          "efeito": "destacar",
+          "alvo": "fabio"
+        }
+      ],
+      "manchetes": [
+        {
+          "de": "f19",
+          "ate": "f20",
+          "texto": "O FÁBIO *ESCONDE ALGO*"
+        },
+        {
+          "de": "f20",
+          "ate": "f21:DEZ",
+          "texto": "ELE *MUDOU O BARCO*"
+        },
+        {
+          "de": "f21:DEZ",
+          "texto": "ÁGUA PRA 2 DIAS, *BARCO NO 10*"
+        }
+      ],
+      "relogio": {
+        "de": "f19",
+        "hora": "05:41"
+      },
+      "sons": [
+        {
+          "de": "f19:abaixa",
+          "som": "tensao_sobe",
+          "volume": 0.3
+        },
+        {
+          "de": "f21:DEZ",
+          "som": "impacto",
+          "volume": 0.45
+        }
+      ]
+    }
+  ],
+  "chamada": {
+    "pergunta": "Perdoava o Fábio ou deixava ele fora do grupo?",
+    "texto": "COMENTA",
+    "destaque": "DIA 7"
+  },
+  "postagem": {
+    "titulo": "Carregaram o homem que largou eles na ilha",
+    "descricao": "Um reality numa ilha deserta valendo 1 milhão de reais, e a produção sumiu. No dia 6, eles atravessam o canal no escuro levando o apresentador machucado.",
+    "hashtags": [
+      "realityshow",
+      "ilhadeserta",
+      "sobrevivencia",
+      "animacao"
+    ],
+    "comentario": "Eu perdoava, mas ficava de olho nele. E você: perdoava o Fábio ou deixava ele de fora?",
+    "capa": "f5:primeiro+0.2"
+  }
+}
