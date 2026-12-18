@@ -20,7 +20,7 @@ Um reality numa ilha deserta valendo 1 milhão de reais, e a produção sumiu. N
 
 ILHA DO MILHÃO · Dia 5/7: A infiltrada
 
-Ficavam com o Fábio ou voltavam antes da maré? Segue o perfil pra não perder a dia 6.
+Ficavam com o Fábio ou voltavam antes da maré? Segue o perfil pra não perder o dia 6.
 
 #ilhadomilhao #realityshow #ilhadeserta #sobrevivencia #animacao
 
