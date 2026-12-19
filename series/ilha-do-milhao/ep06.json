@@ -27,7 +27,8 @@
       "id": "f4",
       "quem": "thiago",
       "off": true,
-      "texto": "E o Kauã já quer ir embora sem o Fábio."
+      "texto": "E o Kauã já quer ir embora sem o Fábio.",
+      "semente": 102
     },
     {
       "id": "f5",
@@ -82,7 +83,8 @@
       "id": "f13",
       "quem": "thiago",
       "off": true,
-      "texto": "O mesmo Kauã que escondia peixe só pra ele."
+      "texto": "O mesmo Kauã que escondia peixe só pra ele.",
+      "semente": 102
     },
     {
       "id": "f14",
@@ -146,11 +148,11 @@
       "personagens": {
         "fabio": {
           "em": [
-            0.0,
-            -6.0
+            0,
+            -6
           ],
           "olhando": [
-            0.0,
+            0,
             0.9,
             -8.4
           ],
@@ -165,9 +167,9 @@
             -7.1
           ],
           "olhando": [
-            0.0,
+            0,
             0.7,
-            -6.0
+            -6
           ],
           "expressao": "desconfiado",
           "escala": 0.6
@@ -178,22 +180,22 @@
             -7.1
           ],
           "olhando": [
-            0.0,
+            0,
             0.7,
-            -6.0
+            -6
           ],
           "expressao": "nervoso",
           "escala": 0.6
         },
         "kaua": {
           "em": [
-            -3.0,
+            -3,
             -6.2
           ],
           "olhando": [
-            0.0,
+            0,
             0.7,
-            -6.0
+            -6
           ],
           "expressao": "bravo",
           "escala": 0.6
@@ -204,9 +206,9 @@
             -5.7
           ],
           "olhando": [
-            0.0,
+            0,
             0.7,
-            -6.0
+            -6
           ],
           "expressao": "triste",
           "escala": 0.6
@@ -216,8 +218,8 @@
         {
           "quem": "fabio",
           "olhar": [
-            0.0,
-            0.0,
+            0,
+            0,
             -7.4
           ],
           "expressao": "nervoso",
@@ -277,7 +279,7 @@
           "tipo": "close",
           "alvo": "fabio",
           "camera": [
-            0.0,
+            0,
             1.2,
             -7.8
           ],
@@ -289,7 +291,7 @@
           "tipo": "medio",
           "alvo": "fabio",
           "camera": [
-            0.0,
+            0,
             1.3,
             -8.64
           ],
@@ -301,7 +303,7 @@
           "tipo": "close",
           "alvo": "fabio",
           "camera": [
-            0.0,
+            0,
             1.2,
             -7.8
           ],
@@ -381,11 +383,11 @@
       "personagens": {
         "fabio": {
           "em": [
-            0.0,
-            -6.0
+            0,
+            -6
           ],
           "olhando": [
-            -3.0,
+            -3,
             0.9,
             -6.2
           ],
@@ -400,7 +402,7 @@
             -7.1
           ],
           "olhando": [
-            -3.0,
+            -3,
             1.4,
             -6.2
           ],
@@ -413,22 +415,22 @@
             -7.1
           ],
           "olhando": [
-            0.0,
+            0,
             0.7,
-            -6.0
+            -6
           ],
           "expressao": "nervoso",
           "escala": 0.6
         },
         "kaua": {
           "em": [
-            -3.0,
+            -3,
             -6.2
           ],
           "olhando": [
-            -5.0,
-            1.0,
-            0.0
+            -5,
+            1,
+            0
           ],
           "expressao": "bravo",
           "escala": 0.6
@@ -439,9 +441,9 @@
             -5.7
           ],
           "olhando": [
-            0.0,
+            0,
             0.7,
-            -6.0
+            -6
           ],
           "expressao": "triste",
           "escala": 0.6
@@ -453,7 +455,7 @@
           "faz": "apontar",
           "para": [
             -6.5,
-            1.0,
+            1,
             -5.4
           ],
           "de": "f4:embora"
@@ -461,8 +463,8 @@
         {
           "quem": "fabio",
           "olhar": [
-            -3.0,
-            1.0,
+            -3,
+            1,
             -6.2
           ],
           "de": "f4:embora"
@@ -550,14 +552,14 @@
           "de": "f6:encheu",
           "tipo": "detalhe",
           "alvo": [
-            3.0,
+            3,
             -1.2,
-            26.0
+            26
           ],
           "camera": [
             1.5,
             4.5,
-            7.0
+            7
           ],
           "movimento": "aproximar",
           "intensidade": 0.2
@@ -641,7 +643,7 @@
           "quem": "marcela",
           "olhar": [
             3.2,
-            1.0,
+            1,
             -0.7
           ],
           "expressao": "bravo",
@@ -797,12 +799,12 @@
         },
         "lurdes": {
           "em": [
-            1.0,
+            1,
             0.8
           ],
           "olhando": [
             2.4,
-            1.0,
+            1,
             2.4
           ],
           "expressao": "cansado",
@@ -820,7 +822,7 @@
           "quem": "lurdes",
           "faz": "erguer",
           "para": [
-            2.0,
+            2,
             1.4,
             2.6
           ],
@@ -947,12 +949,12 @@
       "personagens": {
         "fabio": {
           "em": [
-            3.0,
-            -1.0
+            3,
+            -1
           ],
           "olhando": [
-            3.0,
-            1.0,
+            3,
+            1,
             3.5
           ],
           "expressao": "cansado",
@@ -960,11 +962,11 @@
         },
         "kaua": {
           "em": [
-            1.0,
+            1,
             1.4
           ],
           "olhando": [
-            3.0,
+            3,
             1.2,
             0.1
           ],
@@ -977,7 +979,7 @@
           "quem": "fabio",
           "faz": "mancar",
           "para": [
-            3.0,
+            3,
             0.1
           ],
           "de": "f11:Mancando",
@@ -1001,7 +1003,7 @@
         {
           "quem": "fabio",
           "olhar": [
-            1.0,
+            1,
             1.2,
             1.4
           ],
@@ -1033,7 +1035,7 @@
           "tipo": "medio",
           "alvo": "fabio",
           "camera": [
-            3.0,
+            3,
             1.68,
             2.74
           ],
@@ -1045,7 +1047,7 @@
           "tipo": "medio",
           "alvo": "fabio",
           "camera": [
-            3.0,
+            3,
             1.68,
             2.74
           ],
@@ -1102,7 +1104,7 @@
       "personagens": {
         "fabio": {
           "em": [
-            3.0,
+            3,
             0.1
           ],
           "olhando": [
@@ -1119,7 +1121,7 @@
             0.55
           ],
           "olhando": [
-            3.0,
+            3,
             1.2,
             0.1
           ],
@@ -1205,7 +1207,7 @@
             12.9
           ],
           "olhando": [
-            30.0,
+            30,
             1.6,
             12.9
           ],
@@ -1218,7 +1220,7 @@
             12.3
           ],
           "olhando": [
-            30.0,
+            30,
             1.6,
             12.3
           ],
@@ -1230,7 +1232,7 @@
             13.4
           ],
           "olhando": [
-            30.0,
+            30,
             1.6,
             13.4
           ],
@@ -1242,7 +1244,7 @@
             12.8
           ],
           "olhando": [
-            30.0,
+            30,
             1.6,
             12.8
           ],
@@ -1250,11 +1252,11 @@
         },
         "lurdes": {
           "em": [
-            -11.0,
+            -11,
             13.1
           ],
           "olhando": [
-            30.0,
+            30,
             1.6,
             13.1
           ],
@@ -1281,7 +1283,7 @@
           "quem": "kaua",
           "faz": "andar",
           "para": [
-            2.0,
+            2,
             12.3
           ],
           "de": "f14+0.3",
@@ -1321,8 +1323,8 @@
         {
           "tipo": "farol",
           "em": [
-            -16.0,
-            50.0
+            -16,
+            50
           ],
           "modo": "apagado"
         }
@@ -1332,14 +1334,14 @@
           "de": "f14",
           "tipo": "geral",
           "alvo": [
-            -5.0,
-            1.0,
+            -5,
+            1,
             12.8
           ],
           "camera": [
-            -2.0,
-            8.0,
-            -4.0
+            -2,
+            8,
+            -4
           ],
           "movimento": "travelling",
           "intensidade": 0.25,
@@ -1352,7 +1354,7 @@
           "camera": [
             3.4,
             2.6,
-            21.0
+            21
           ],
           "movimento": "acompanhar",
           "intensidade": 0.3
@@ -1411,7 +1413,7 @@
       "personagens": {
         "fabio": {
           "em": [
-            4.0,
+            4,
             3.4
           ],
           "olhando": [
@@ -1425,7 +1427,7 @@
         "lurdes": {
           "em": [
             6.8,
-            1.0
+            1
           ],
           "olhando": [
             5.4,
@@ -1512,8 +1514,8 @@
         {
           "tipo": "farol",
           "em": [
-            -16.0,
-            50.0
+            -16,
+            50
           ],
           "modo": "apagado"
         },
@@ -1535,7 +1537,7 @@
           ],
           "alt": 0.3,
           "raio": 0.5,
-          "altura": 2.0,
+          "altura": 2,
           "quantas": 18,
           "aparece": "f17:VIVA+0.6"
         },
@@ -1551,7 +1553,7 @@
           "tipo": "mantimentos",
           "em": [
             7.9,
-            1.0
+            1
           ],
           "garrafas": 5,
           "pacotes": 0,
@@ -1593,12 +1595,12 @@
           "tipo": "aberto",
           "alvo": [
             5.7,
-            1.0,
+            1,
             1.6
           ],
           "camera": [
-            13.0,
-            4.0,
+            13,
+            4,
             15.5
           ],
           "movimento": "travelling",
@@ -1646,13 +1648,13 @@
       "personagens": {
         "fabio": {
           "em": [
-            4.0,
+            4,
             3.4
           ],
           "olhando": [
             3.6,
             1.6,
-            7.0
+            7
           ],
           "expressao": "triste",
           "pose": "sentado"
@@ -1660,10 +1662,10 @@
         "lurdes": {
           "em": [
             6.8,
-            1.0
+            1
           ],
           "olhando": [
-            4.0,
+            4,
             1.6,
             3.4
           ],
@@ -1676,7 +1678,7 @@
             3.9
           ],
           "olhando": [
-            4.0,
+            4,
             1.6,
             3.4
           ],
@@ -1688,7 +1690,7 @@
             1.4
           ],
           "olhando": [
-            4.0,
+            4,
             1.6,
             3.4
           ],
@@ -1700,7 +1702,7 @@
             -0.2
           ],
           "olhando": [
-            4.0,
+            4,
             1.6,
             3.4
           ],
@@ -1712,8 +1714,8 @@
           "quem": "fabio",
           "olhar": [
             3.4,
-            0.0,
-            5.0
+            0,
+            5
           ],
           "de": "f19:abaixa"
         },
@@ -1722,7 +1724,7 @@
           "olhar": [
             3.6,
             1.8,
-            7.0
+            7
           ],
           "de": "f20"
         },
@@ -1750,8 +1752,8 @@
         {
           "tipo": "farol",
           "em": [
-            -16.0,
-            50.0
+            -16,
+            50
           ],
           "modo": "apagado"
         },
@@ -1772,7 +1774,7 @@
           ],
           "alt": 0.3,
           "raio": 0.5,
-          "altura": 2.0,
+          "altura": 2,
           "quantas": 18
         },
         {
@@ -1787,7 +1789,7 @@
           "tipo": "mantimentos",
           "em": [
             7.9,
-            1.0
+            1
           ],
           "garrafas": 5,
           "pacotes": 0,
@@ -1801,7 +1803,7 @@
           "alvo": "fabio",
           "camera": [
             3.51,
-            2.0,
+            2,
             6.36
           ],
           "movimento": "aproximar",
@@ -1838,7 +1840,7 @@
           "alvo": "fabio",
           "camera": [
             3.51,
-            2.0,
+            2,
             6.36
           ],
           "movimento": "aproximar",
@@ -1850,7 +1852,7 @@
           "alvo": "fabio",
           "camera": [
             3.51,
-            2.0,
+            2,
             6.36
           ],
           "movimento": "zoom_rapido",
