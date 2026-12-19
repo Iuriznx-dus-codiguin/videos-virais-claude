@@ -20,7 +20,7 @@ Um reality numa ilha deserta valendo 1 milhão de reais, e a produção sumiu. N
 
 ILHA DO MILHÃO · Dia 6/7: A travessia
 
-Perdoava o Fábio ou deixava ele fora do grupo? Segue o perfil pra não perder a dia 7.
+Perdoava o Fábio ou deixava ele fora do grupo? Segue o perfil pra não perder o dia 7.
 
 #ilhadomilhao #realityshow #ilhadeserta #sobrevivencia #animacao
 
