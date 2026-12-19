@@ -477,7 +477,7 @@
             1.2,
             -6.6
           ],
-          "de": "f5"
+          "de": "f4:fim"
         },
         {
           "quem": "kaua",
@@ -486,7 +486,7 @@
             1.2,
             -6.6
           ],
-          "de": "f5"
+          "de": "f4:fim"
         },
         {
           "quem": "thiago",
@@ -813,6 +813,15 @@
         }
       },
       "acoes": [
+        {
+          "quem": "lurdes",
+          "olhar": [
+            2.74,
+            1.68,
+            2.79
+          ],
+          "de": "f9"
+        },
         {
           "quem": "lurdes",
           "expressao": "serio",
