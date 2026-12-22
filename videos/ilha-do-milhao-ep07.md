@@ -11,7 +11,7 @@ ILHA DO MILHÃO · Dia 7/7 (final): O sinal
 
 Quem merecia o milhão: a Dona Lurdes ou o Thiago?
 
-Último episódio! Comenta o que você achou do final. Amanhã começa uma história nova.
+Último episódio! Comenta o que você achou do final. Na quinta (24/12) começa uma história nova: um mistério de Natal.
 
 #ilhadomilhao #realityshow #ilhadeserta #sobrevivencia #animacao #shorts
 
