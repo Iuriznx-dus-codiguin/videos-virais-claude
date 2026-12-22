@@ -1,177 +1,177 @@
 {
- "serie": "plantao-de-natal",
- "titulo": "PLANTÃO DE NATAL",
- "genero": "mistério de Natal (regras e contradição)",
- "partes": 7,
- "rotulo_parte": "PARTE",
- "sinopse": "Você é a Nina, 19 anos, porteira substituta no plantão de Natal do Edifício Aurora. Quase todo mundo viajou e três famílias deixaram a chave com você. À meia-noite um Papai Noel entra no prédio, e o Papai Noel de verdade está de cama. Até o dia 4 você precisa provar quem roubou os três apartamentos, porque as chaves estavam com você.",
- "narrador": "narradora",
- "personagens": {
-  "narradora": {
-   "nome": "Narradora",
-   "papel": "voz em off que conta a história falando com quem assiste: VOCÊ é a Nina",
-   "personalidade": "direta, tensa, com opinião; conta como quem conta um causo de suspense pra uma amiga",
-   "voz": {
-    "descricao": "mulher brasileira de uns 30 anos, voz firme e grave, de narradora de suspense",
-    "instruct": "female, young adult, low pitch",
-    "amostra": "Imagine que é noite de Natal e você está sozinha no prédio. De repente, o portão abre. Só que ninguém tocou o interfone!",
-    "realce": true
-   },
-   "visual": {
-    "corpo": "#5A2A6B",
-    "cabeca": "#F2EEE6",
-    "olhos": "redondos",
-    "sobrancelhas": "finas"
-   },
-   "cor_legenda": "#FFD60A"
+  "serie": "plantao-de-natal",
+  "titulo": "PLANTÃO DE NATAL",
+  "genero": "mistério de Natal (regras e contradição)",
+  "partes": 7,
+  "rotulo_parte": "PARTE",
+  "sinopse": "Você é a Nina, 19 anos, porteira substituta no plantão de Natal do Edifício Aurora. Quase todo mundo viajou e três famílias deixaram a chave com você. À meia-noite um Papai Noel entra no prédio, e o Papai Noel de verdade está de cama. Até o dia 4 você precisa provar quem roubou os três apartamentos, porque as chaves estavam com você.",
+  "narrador": "narradora",
+  "personagens": {
+    "narradora": {
+      "nome": "Narradora",
+      "papel": "voz em off que conta a história falando com quem assiste: VOCÊ é a Nina",
+      "personalidade": "direta, tensa, com opinião; conta como quem conta um causo de suspense pra uma amiga",
+      "voz": {
+        "descricao": "mulher brasileira de uns 30 anos, voz firme e grave, de narradora de suspense",
+        "instruct": "female, young adult, low pitch",
+        "amostra": "Imagine que é noite de Natal e você está sozinha no prédio. De repente, o portão abre. Só que ninguém tocou o interfone!",
+        "realce": true
+      },
+      "visual": {
+        "corpo": "#5A2A6B",
+        "cabeca": "#F2EEE6",
+        "olhos": "redondos",
+        "sobrancelhas": "finas"
+      },
+      "cor_legenda": "#FFD60A"
+    },
+    "nina": {
+      "nome": "Nina",
+      "papel": "protagonista (VOCÊ): porteira substituta do plantão de fim de ano; precisa do dinheiro do plantão pra pagar a matrícula da faculdade; fala pouco (2 ou 3 falas curtas por parte)",
+      "personalidade": "esperta, educada, tem medo mas não larga a portaria",
+      "voz": {
+        "descricao": "moça brasileira de 19 anos, voz jovem e clara",
+        "instruct": "female, young adult, high pitch"
+      },
+      "visual": {
+        "corpo": "#1F4E79",
+        "cabeca": "#C68E5E",
+        "olhos": "redondos",
+        "sobrancelhas": "finas",
+        "cilios": true,
+        "acessorios": [
+          {
+            "tipo": "rabo_de_cavalo",
+            "cor": "#2B1B12"
+          },
+          {
+            "tipo": "colete",
+            "cor": "#16324F"
+          }
+        ]
+      },
+      "cor_legenda": "#7CC4FF"
+    },
+    "teresa": {
+      "nome": "Dona Teresa",
+      "papel": "síndica nova do Edifício Aurora; passou a ceia em outra cidade; manda as regras do plantão por áudio; quer trocar o porteiro da noite por portaria virtual em janeiro (suspeita falsa da parte 4)",
+      "personalidade": "mandona, desconfiada, fala rápido, mas é honesta",
+      "voz": {
+        "descricao": "mulher brasileira de uns 52 anos, voz firme e apressada",
+        "instruct": "female, middle-aged, moderate pitch"
+      },
+      "visual": {
+        "corpo": "#7A1F3D",
+        "cabeca": "#EAD2B8",
+        "olhos": "ovais",
+        "sobrancelhas": "finas",
+        "cilios": true,
+        "acessorios": [
+          {
+            "tipo": "oculos",
+            "cor": "#3A2A2A"
+          },
+          {
+            "tipo": "cabelo_curto",
+            "cor": "#9C6B3E"
+          }
+        ]
+      },
+      "cor_legenda": "#FF8FA3",
+      "etiqueta": "ÁUDIO · SÍNDICA"
+    },
+    "leo": {
+      "nome": "Léo",
+      "papel": "morador do 304, 29 anos, o vizinho que ajuda todo mundo; É O PAPAI NOEL (nunca revele antes da parte 5): deve 80 mil em aposta no celular, trocou as três chaves da caixa quando levou o prato da ceia, pegou a fantasia e o controle do Seu Osvaldo e esconde tudo no 304",
+      "personalidade": "simpático, prestativo, calmo demais quando é acusado",
+      "voz": {
+        "descricao": "homem brasileiro de uns 29 anos, voz simpática e tranquila",
+        "instruct": "male, young adult, moderate pitch"
+      },
+      "visual": {
+        "altura": 1.1,
+        "corpo": "#2E7D32",
+        "cabeca": "#F0C8A0",
+        "olhos": "ovais",
+        "sobrancelhas": "grossas",
+        "acessorios": [
+          {
+            "tipo": "oculos",
+            "cor": "#222222"
+          },
+          {
+            "tipo": "cabelo_curto",
+            "cor": "#3B2416"
+          }
+        ]
+      },
+      "cor_legenda": "#7CFFB2"
+    },
+    "osvaldo": {
+      "nome": "Seu Osvaldo",
+      "papel": "morador do 1201, 70 anos, faz o Papai Noel das crianças do prédio há 15 anos; em 2026 ficou de cama com gripe desde o dia 22; dono da fantasia e do controle roubados (suspeito falso, preso por engano na parte 6)",
+      "personalidade": "ranzinza, resmungão, coração mole",
+      "voz": {
+        "descricao": "senhor brasileiro de uns 70 anos, voz grave, rouca de gripe",
+        "instruct": "male, elderly, low pitch"
+      },
+      "visual": {
+        "altura": 0.88,
+        "corpo": "#6D4C41",
+        "cabeca": "#EADFCB",
+        "olhos": "sonolentos",
+        "sobrancelhas": "grossas",
+        "acessorios": [
+          {
+            "tipo": "bigode",
+            "cor": "#EDEDED"
+          },
+          {
+            "tipo": "oculos",
+            "cor": "#4A3A2A"
+          }
+        ]
+      },
+      "cor_legenda": "#FFB020",
+      "etiqueta": "INTERFONE · 1201"
+    },
+    "noel": {
+      "nome": "Papai Noel",
+      "papel": "o Papai Noel que entra às 23h50 e sai à 0h40 pela garagem: é o Léo fantasiado (mesma altura, 1.1); não fala até a revelação; se precisar falar, copie vozes/leo.pt para vozes/noel.pt em vez de criar outra voz",
+      "personalidade": "mudo, acena pra câmera",
+      "voz": {
+        "descricao": "a mesma voz do Léo",
+        "instruct": "male, young adult, moderate pitch"
+      },
+      "visual": {
+        "altura": 1.1,
+        "corpo": "#C8102E",
+        "cabeca": "#F0C8A0",
+        "olhos": "ovais",
+        "sobrancelhas": "grossas",
+        "acessorios": [
+          {
+            "tipo": "capuz",
+            "cor": "#C8102E"
+          },
+          {
+            "tipo": "bigode",
+            "cor": "#FFFFFF"
+          }
+        ]
+      },
+      "cor_legenda": "#FFFFFF"
+    }
   },
-  "nina": {
-   "nome": "Nina",
-   "papel": "protagonista (VOCÊ): porteira substituta do plantão de fim de ano; precisa do dinheiro do plantão pra pagar a matrícula da faculdade; fala pouco (2 ou 3 falas curtas por parte)",
-   "personalidade": "esperta, educada, tem medo mas não larga a portaria",
-   "voz": {
-    "descricao": "moça brasileira de 19 anos, voz jovem e clara",
-    "instruct": "female, young adult, high pitch"
-   },
-   "visual": {
-    "corpo": "#1F4E79",
-    "cabeca": "#C68E5E",
-    "olhos": "redondos",
-    "sobrancelhas": "finas",
-    "cilios": true,
-    "acessorios": [
-     {
-      "tipo": "rabo_de_cavalo",
-      "cor": "#2B1B12"
-     },
-     {
-      "tipo": "colete",
-      "cor": "#16324F"
-     }
-    ]
-   },
-   "cor_legenda": "#7CC4FF"
-  },
-  "teresa": {
-   "nome": "Dona Teresa",
-   "papel": "síndica nova do Edifício Aurora; passou a ceia em outra cidade; manda as regras do plantão por áudio; quer trocar o porteiro da noite por portaria virtual em janeiro (suspeita falsa da parte 4)",
-   "personalidade": "mandona, desconfiada, fala rápido, mas é honesta",
-   "voz": {
-    "descricao": "mulher brasileira de uns 52 anos, voz firme e apressada",
-    "instruct": "female, middle-aged, moderate pitch"
-   },
-   "visual": {
-    "corpo": "#7A1F3D",
-    "cabeca": "#EAD2B8",
-    "olhos": "ovais",
-    "sobrancelhas": "finas",
-    "cilios": true,
-    "acessorios": [
-     {
-      "tipo": "oculos",
-      "cor": "#3A2A2A"
-     },
-     {
-      "tipo": "cabelo_curto",
-      "cor": "#9C6B3E"
-     }
-    ]
-   },
-   "cor_legenda": "#FF8FA3",
-   "etiqueta": "ÁUDIO · SÍNDICA"
-  },
-  "leo": {
-   "nome": "Léo",
-   "papel": "morador do 304, 29 anos, o vizinho que ajuda todo mundo; É O PAPAI NOEL (nunca revele antes da parte 5): deve 80 mil em aposta no celular, trocou as três chaves da caixa quando levou o prato da ceia, pegou a fantasia e o controle do Seu Osvaldo e esconde tudo no 304",
-   "personalidade": "simpático, prestativo, calmo demais quando é acusado",
-   "voz": {
-    "descricao": "homem brasileiro de uns 29 anos, voz simpática e tranquila",
-    "instruct": "male, young adult, moderate pitch"
-   },
-   "visual": {
-    "altura": 1.1,
-    "corpo": "#2E7D32",
-    "cabeca": "#F0C8A0",
-    "olhos": "ovais",
-    "sobrancelhas": "grossas",
-    "acessorios": [
-     {
-      "tipo": "oculos",
-      "cor": "#222222"
-     },
-     {
-      "tipo": "cabelo_curto",
-      "cor": "#3B2416"
-     }
-    ]
-   },
-   "cor_legenda": "#7CFFB2"
-  },
-  "osvaldo": {
-   "nome": "Seu Osvaldo",
-   "papel": "morador do 1201, 70 anos, faz o Papai Noel das crianças do prédio há 15 anos; em 2026 ficou de cama com gripe desde o dia 22; dono da fantasia e do controle roubados (suspeito falso, preso por engano na parte 6)",
-   "personalidade": "ranzinza, resmungão, coração mole",
-   "voz": {
-    "descricao": "senhor brasileiro de uns 70 anos, voz grave, rouca de gripe",
-    "instruct": "male, elderly, low pitch"
-   },
-   "visual": {
-    "altura": 0.88,
-    "corpo": "#6D4C41",
-    "cabeca": "#EADFCB",
-    "olhos": "sonolentos",
-    "sobrancelhas": "grossas",
-    "acessorios": [
-     {
-      "tipo": "bigode",
-      "cor": "#EDEDED"
-     },
-     {
-      "tipo": "oculos",
-      "cor": "#4A3A2A"
-     }
-    ]
-   },
-   "cor_legenda": "#FFB020",
-   "etiqueta": "INTERFONE · 1201"
-  },
-  "noel": {
-   "nome": "Papai Noel",
-   "papel": "o Papai Noel que entra às 23h50 e sai à 0h40 pela garagem: é o Léo fantasiado (mesma altura, 1.1); não fala até a revelação; se precisar falar, copie vozes/leo.pt para vozes/noel.pt em vez de criar outra voz",
-   "personalidade": "mudo, acena pra câmera",
-   "voz": {
-    "descricao": "a mesma voz do Léo",
-    "instruct": "male, young adult, moderate pitch"
-   },
-   "visual": {
-    "altura": 1.1,
-    "corpo": "#C8102E",
-    "cabeca": "#F0C8A0",
-    "olhos": "ovais",
-    "sobrancelhas": "grossas",
-    "acessorios": [
-     {
-      "tipo": "capuz",
-      "cor": "#C8102E"
-     },
-     {
-      "tipo": "bigode",
-      "cor": "#FFFFFF"
-     }
-    ]
-   },
-   "cor_legenda": "#FFFFFF"
-  }
- },
- "fatos": [
-  "Edifício Aurora: 12 andares, 48 apartamentos; no Natal quase todo mundo viajou.",
-  "As três famílias que viajaram deixaram a chave na caixa da guarita: 302, 701 e 1002.",
-  "Regras da síndica (áudio): 1) as chaves não saem da caixa; 2) depois da meia-noite, ninguém sobe; 3) às 23h50 chega o Papai Noel do Seu Osvaldo, deixa subir.",
-  "A câmera 4, da garagem, queimou no dia 23.",
-  "O Léo (304) levou um prato da ceia às 23h40 e ficou um minuto na porta da guarita.",
-  "O Papai Noel chegou às 23h50, alto, sem falar, acenou pra câmera e abriu o portão com controle."
- ],
- "ganchos_abertos": [
-  "Quem é o Papai Noel, se o Seu Osvaldo está de cama?"
- ]
+  "fatos": [
+    "Edifício Aurora: 12 andares, 48 apartamentos; no Natal quase todo mundo viajou.",
+    "As três famílias que viajaram deixaram a chave na caixa da guarita: 302, 701 e 1002.",
+    "Regras da síndica (áudio): 1) as chaves não saem da caixa; 2) depois da meia-noite, ninguém sobe; 3) às 23h50 chega o Papai Noel do Seu Osvaldo, deixa subir.",
+    "A câmera 4, da garagem, queimou no dia 23.",
+    "O Léo (304) levou um prato da ceia às 23h40 e ficou um minuto na porta da guarita.",
+    "O Papai Noel chegou às 23h50, alto, sem falar, acenou pra câmera e abriu o portão com controle."
+  ],
+  "ganchos_abertos": [
+    "Quem é o Papai Noel, se o Seu Osvaldo está de cama?"
+  ]
 }

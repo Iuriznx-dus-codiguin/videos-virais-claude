@@ -254,9 +254,9 @@
      "tipo": "close",
      "alvo": "nina",
      "camera": [
-      -4.35,
-      1.45,
-      5.55
+      -4.6,
+      1.4,
+      7.2
      ],
      "movimento": "zoom_rapido",
      "intensidade": 0.3
@@ -395,9 +395,9 @@
      "tipo": "close",
      "alvo": "nina",
      "camera": [
-      -4.35,
-      1.45,
-      5.55
+      -4.6,
+      1.4,
+      7.2
      ],
      "movimento": "orbitar",
      "intensidade": 0.2
@@ -539,9 +539,9 @@
      "tipo": "medio",
      "alvo": "nina",
      "camera": [
-      -2.5,
-      1.5,
-      4.9
+      -3.4,
+      1.55,
+      7.9
      ],
      "movimento": "travelling",
      "intensidade": 0.25
@@ -784,8 +784,8 @@
     },
     "leo": {
      "em": [
-      0.6,
-      -3.6
+      -0.9,
+      1.2
      ],
      "olhando": [
       -3.35,
@@ -1117,8 +1117,8 @@
    "personagens": {
     "noel": {
      "em": [
-      -0.8,
-      3.9
+      -0.6,
+      2.4
      ],
      "olhando": [
       0.0,
@@ -1180,13 +1180,18 @@
     {
      "de": "f15:CONTROLE",
      "tipo": "aberto",
-     "alvo": "noel",
-     "camera": [
-      2.6,
-      1.6,
-      2.4
+     "alvo": [
+      -0.4,
+      1.3,
+      -1.5
      ],
-     "movimento": "acompanhar"
+     "camera": [
+      -0.9,
+      1.9,
+      4.7
+     ],
+     "movimento": "aproximar",
+     "intensidade": 0.3
     },
     {
      "de": "f16",
@@ -1313,9 +1318,9 @@
      "tipo": "close",
      "alvo": "nina",
      "camera": [
-      -4.35,
-      1.45,
-      5.55
+      -3.4,
+      1.5,
+      7.6
      ],
      "movimento": "fixo",
      "transicao": "desfoque"
@@ -1464,9 +1469,9 @@
      "tipo": "close",
      "alvo": "nina",
      "camera": [
-      -4.35,
-      1.45,
-      5.55
+      -4.6,
+      1.4,
+      7.2
      ],
      "movimento": "tremer",
      "intensidade": 0.2
@@ -1476,9 +1481,9 @@
      "tipo": "close",
      "alvo": "nina",
      "camera": [
-      -2.5,
-      1.5,
-      4.9
+      -3.9,
+      1.45,
+      7.2
      ],
      "movimento": "dolly_zoom",
      "intensidade": 0.8
